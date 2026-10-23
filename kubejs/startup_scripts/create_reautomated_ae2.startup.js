@@ -19,6 +19,7 @@ StartupEvents.registry('block', event => {
       .requiresTool(true)
       .tagBlock('minecraft:mineable/pickaxe')
       .tagBlock('minecraft:needs_iron_tool')
+      .tagBlock('kubejs:guarded_nodes')
   })
 })
 
