@@ -28,3 +28,6 @@
 !config/defaultoptions-common.toml
 !config/defaultoptions/
 !config/defaultoptions/*.txt
+!README.md
+!LICENSE
+!CHANGELOG.md
