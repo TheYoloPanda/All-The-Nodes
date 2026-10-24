@@ -25,3 +25,6 @@
 !config/ftbquests/
 !config/ftbquests/quests/
 !config/ftbquests/quests/**
+!config/defaultoptions-common.toml
+!config/defaultoptions/
+!config/defaultoptions/*.txt
