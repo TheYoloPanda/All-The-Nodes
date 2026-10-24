@@ -1,0 +1,118 @@
+{
+	chapter.B811BC58CF6902F0.title: "The Last Quarry"
+	chapter.B811BC58CF6902F0.chapter_subtitle: [
+		"Learning to read a broken world"
+	]
+	quest.76EF27D801AF0140.title: "A World Picked Clean"
+	quest.76EF27D801AF0140.quest_subtitle: "Read this first"
+	quest.76EF27D801AF0140.quest_desc: [
+		"The old world has been mined out. Ordinary ores still form only in The Last Quarry, a 192 by 192 block square around spawn. Beyond it, digging finds stone and nothing else."
+		""
+		"The quarry is not rich either: the miners before you took everything of value. Coal, iron, copper and zinc are left, enough to start Create, not enough to live on."
+		""
+		"Use it to build your first machines, then leave."
+	]
+	quest.F89AC6B6CA012E0D.title: "What the Quarry Gives"
+	quest.F89AC6B6CA012E0D.quest_subtitle: "Coal, iron, copper, zinc"
+	quest.F89AC6B6CA012E0D.quest_desc: [
+		"Mine what the quarry still holds. There is no gold, redstone, lapis or diamond ore here, and none anywhere else in the world."
+		""
+		"Do not strip it bare in a hurry: what you take now has to carry you to your first Node."
+	]
+	quest.0DEBC22903059854.title: "Andesite Alloy"
+	quest.0DEBC22903059854.quest_subtitle: "The base of every machine"
+	quest.0DEBC22903059854.quest_desc: [
+		"Andesite and iron nuggets (or zinc) make Andesite Alloy, the frame of Create's machines: shafts, cogwheels, a hand crank or a water wheel to start turning things."
+	]
+	quest.1EDCBA32F3566DC0.title: "The Old Iron Node"
+	quest.1EDCBA32F3566DC0.quest_subtitle: "Look under the Extractor"
+	quest.1EDCBA32F3566DC0.quest_desc: [
+		"Somewhere in the quarry an Extractor with a hand crank sits on an old Iron Node, almost spent. Find it and look at the Node."
+		""
+		"Nodes are the new mines. An Extractor with a drill works them a little at a time, and they slowly deplete: the cracks on the block show how much is left."
+	]
+	quest.1D09B8D76977535B.title: "Extractor and Iron Drill"
+	quest.1D09B8D76977535B.quest_subtitle: "Your first mine"
+	quest.1D09B8D76977535B.quest_desc: [
+		"The Extractor needs rotation and a drill. At 256 RPM it asks for 8192 stress units."
+		""
+		"Place it over a Node, put the Iron Drill in, and feed it power. The drill wears out: keep spares."
+	]
+	quest.A674EAE3DF84AFC7.title: "Wind for the Outpost"
+	quest.A674EAE3DF84AFC7.quest_subtitle: "One windmill, one Extractor"
+	quest.A674EAE3DF84AFC7.quest_desc: [
+		"In Create speed is free, stress is what costs. A large windmill gives enough stress for one Extractor; gears turn its speed into 256 RPM."
+		""
+		"Sails yield half the usual amount here, and rotation does not travel without shafts: every outpost needs its own power source."
+	]
+	quest.D53EE972D26D2347.title: "Reading Traces"
+	quest.D53EE972D26D2347.quest_subtitle: "The world points at its Nodes"
+	quest.D53EE972D26D2347.quest_desc: [
+		"Out in the world, Nodes show themselves with Traces: a few ore-like blocks near the surface. Dig below a Trace to find its Node, and look at it."
+		""
+		"For coal, iron, copper and zinc a Trace is real ore. For every other family it is an Outcrop: it looks like the ore under a cracked crust and only drops a couple of bits."
+	]
+	quest.CFE00DB1D41FAD57.title: "Trace Finder"
+	quest.CFE00DB1D41FAD57.quest_subtitle: "Beams over the Nodes"
+	quest.CFE00DB1D41FAD57.quest_desc: [
+		"Copper, andesite alloy, a cogwheel and a spyglass. Hold the Trace Finder to see a beam over every Node within 12 chunks, coloured by family."
+		""
+		"It is the only way to spot the Nodes inside Dragon Roosts, which leave no Traces."
+	]
+	quest.E559C5BFC79BED64.title: "Gold, Redstone and Lapis"
+	quest.E559C5BFC79BED64.quest_subtitle: "Bits into ingots"
+	quest.E559C5BFC79BED64.quest_desc: [
+		"Gold, Redstone and Lapis Nodes work with the Iron Drill. An Extractor gives bits; nine bits press into one ingot, dust or gem."
+		""
+		"Redstone and lapis come only from their Nodes: villagers do not sell them here."
+	]
+	quest.49EAB4DD48B93612.title: "Brass and the Nether"
+	quest.49EAB4DD48B93612.quest_subtitle: "Heat for the mixer"
+	quest.49EAB4DD48B93612.quest_desc: [
+		"Brass needs a heated Mixer, so a Blaze Burner, so a trip to the Nether."
+		""
+		"Near spawn the Nether keeps its quartz, but its gold, ancient debris, crimson iron and Draconium are gone, as in the Overworld."
+	]
+	quest.8C45F064532376D5.title: "Source, a Bonus"
+	quest.8C45F064532376D5.quest_subtitle: "Magic that helps the machines"
+	quest.8C45F064532376D5.quest_desc: [
+		"The way into Ars Nouveau passes through Create: the Imbuement Chamber needs andesite alloy and a cogwheel besides its gold."
+		""
+		"Liquid Source in an Advanced Extractor makes Gold, Redstone and Lapis Nodes faster and richer. It is a bonus, never a requirement."
+	]
+	quest.C7CEE28070FE0711.title: "First Diamonds"
+	quest.C7CEE28070FE0711.quest_subtitle: "An Iron Drill on a Diamond Node"
+	quest.C7CEE28070FE0711.quest_desc: [
+		"There is no diamond ore. An Iron Drill can still work a Diamond Node, slowly and wearing out fast: 27 bits make the 3 diamonds of a Diamond Drill."
+		""
+		"The Diamond Drill opens tier 2: faster diamonds and the Nodes that need it."
+	]
+	quest.FEF4C102FFC66E45.title: "Dragon Roosts"
+	quest.FEF4C102FFC66E45.quest_subtitle: "Elemental Nodes"
+	quest.FEF4C102FFC66E45.quest_desc: [
+		"Each Dragon Roost hides an elemental Node: fire, ice or lightning. It needs a Diamond Drill, and its cluster crushes into many kinds of bits."
+		""
+		"You do not have to kill the dragon: sneak in, build a temporary outpost, or come back better equipped."
+	]
+	quest.8917B168D16F9B24.title: "Stabilizer"
+	quest.8917B168D16F9B24.quest_subtitle: "Taking a Node with you"
+	quest.8917B168D16F9B24.quest_desc: [
+		"A Node broken by hand is lost. A Stabilizer, made from node fragments and a nether star, lets you pick a Node up with what it has left."
+		""
+		"Contraptions, drills, deployers and gadgets cannot move or break Nodes."
+	]
+	quest.BC7A58C5C9709FED.title: "Meteorites"
+	quest.BC7A58C5C9709FED.quest_subtitle: "Certus where it fell"
+	quest.BC7A58C5C9709FED.quest_desc: [
+		"Applied Energistics meteorites hold budding certus quartz. It only grows where it fell: broken, it gives a quartz block, and nothing can move it."
+		""
+		"Certus Nodes can be crafted later; they run out like natural ones."
+	]
+	quest.7DAAB5341216BBFF.title: "The Atelier"
+	quest.7DAAB5341216BBFF.quest_subtitle: "Writing new veins"
+	quest.7DAAB5341216BBFF.quest_desc: [
+		"The end goal is to write new veins into the world. A Compact Crafting field around a Node that was never mined, the right blocks of its family and a Vein Schema turn it into an infinite Node."
+		""
+		"Each Vein Schema passes through Create, Ars Nouveau and the dragons."
+	]
+}

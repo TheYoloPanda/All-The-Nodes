@@ -1,0 +1,9 @@
+{
+  "type": "tipsmod:simple",
+  "title": {
+    "translate": "tip.wrench_hat_atelier.title"
+  },
+  "text": {
+    "translate": "tip.wrench_hat_atelier.iron_drill_diamonds.text"
+  }
+}

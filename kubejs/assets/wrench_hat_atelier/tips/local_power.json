@@ -1,0 +1,9 @@
+{
+  "type": "tipsmod:simple",
+  "title": {
+    "translate": "tip.wrench_hat_atelier.title"
+  },
+  "text": {
+    "translate": "tip.wrench_hat_atelier.local_power.text"
+  }
+}

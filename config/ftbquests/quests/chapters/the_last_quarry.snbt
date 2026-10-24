@@ -1,0 +1,480 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "the_last_quarry"
+	group: ""
+	icon: {
+		id: "createreautomated:extractor"
+		count: 1
+	}
+	id: "B811BC58CF6902F0"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "76EF27D801AF0140"
+			x: 0.0d
+			y: 0.0d
+			tasks: [
+				{
+					id: "98DF0FD3225DBE92"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "E4C67CBD249F29FD"
+					type: "item"
+					item: {
+						id: "minecraft:bread"
+						count: 8
+					}
+				}
+			]
+		}
+		{
+			id: "F89AC6B6CA012E0D"
+			x: 2.0d
+			y: 0.0d
+			dependencies: [
+				"76EF27D801AF0140"
+			]
+			tasks: [
+				{
+					id: "45CBDD0309BA88BC"
+					type: "item"
+					item: {
+						id: "minecraft:raw_iron"
+						count: 1
+					}
+					count: 8
+				}
+				{
+					id: "B57CEE907BF1D5F5"
+					type: "item"
+					item: {
+						id: "minecraft:raw_copper"
+						count: 1
+					}
+					count: 8
+				}
+				{
+					id: "7BB77B0E9C500D48"
+					type: "item"
+					item: {
+						id: "create:raw_zinc"
+						count: 1
+					}
+					count: 4
+				}
+				{
+					id: "86B6C037EB04268F"
+					type: "item"
+					item: {
+						id: "minecraft:coal"
+						count: 1
+					}
+					count: 8
+				}
+			]
+			rewards: [
+				{
+					id: "555FA3400963F170"
+					type: "item"
+					item: {
+						id: "minecraft:torch"
+						count: 16
+					}
+				}
+			]
+		}
+		{
+			id: "0DEBC22903059854"
+			x: 4.0d
+			y: 0.0d
+			dependencies: [
+				"F89AC6B6CA012E0D"
+			]
+			tasks: [
+				{
+					id: "B63437FE78DC5D1B"
+					type: "item"
+					item: {
+						id: "create:andesite_alloy"
+						count: 1
+					}
+					count: 4
+				}
+			]
+			rewards: [
+				{
+					id: "CBE9583DA8C6862B"
+					type: "item"
+					item: {
+						id: "minecraft:cooked_beef"
+						count: 6
+					}
+				}
+			]
+		}
+		{
+			id: "1EDCBA32F3566DC0"
+			x: 6.0d
+			y: 0.0d
+			dependencies: [
+				"0DEBC22903059854"
+			]
+			tasks: [
+				{
+					id: "60136956EBF23C6F"
+					type: "observation"
+					observation_type: "block"
+					observe_type: 0
+					to_observe: "createreautomated:iron_node"
+					timer: 20
+				}
+			]
+			rewards: [
+				{
+					id: "EDB6EBBF0D280A8D"
+					type: "item"
+					item: {
+						id: "minecraft:oak_log"
+						count: 16
+					}
+				}
+			]
+		}
+		{
+			id: "1D09B8D76977535B"
+			x: 6.0d
+			y: 2.0d
+			dependencies: [
+				"1EDCBA32F3566DC0"
+			]
+			tasks: [
+				{
+					id: "653186571A4C8B1A"
+					type: "item"
+					item: {
+						id: "createreautomated:extractor"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "2883246DC75E36DB"
+					type: "item"
+					item: {
+						id: "createreautomated:iron_drill"
+						count: 1
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "9B825424F0F52F15"
+					type: "item"
+					item: {
+						id: "minecraft:bread"
+						count: 8
+					}
+				}
+			]
+		}
+		{
+			id: "A674EAE3DF84AFC7"
+			x: 4.0d
+			y: 2.0d
+			dependencies: [
+				"1D09B8D76977535B"
+			]
+			tasks: [
+				{
+					id: "C156F10EDE21A616"
+					type: "item"
+					item: {
+						id: "create:windmill_bearing"
+						count: 1
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "4A1831BFCFAE7E5D"
+					type: "item"
+					item: {
+						id: "minecraft:white_wool"
+						count: 8
+					}
+				}
+			]
+		}
+		{
+			id: "D53EE972D26D2347"
+			x: 2.0d
+			y: 2.0d
+			dependencies: [
+				"A674EAE3DF84AFC7"
+			]
+			tasks: [
+				{
+					id: "684EFE8DB4CADDC8"
+					type: "observation"
+					observation_type: "block_tag"
+					observe_type: 1
+					to_observe: "#createreautomated:ore_nodes"
+					timer: 20
+				}
+			]
+			rewards: [
+				{
+					id: "0CFEFD7AADD6CC4E"
+					type: "item"
+					item: {
+						id: "minecraft:cooked_porkchop"
+						count: 6
+					}
+				}
+			]
+		}
+		{
+			id: "CFE00DB1D41FAD57"
+			x: 0.0d
+			y: 2.0d
+			dependencies: [
+				"D53EE972D26D2347"
+			]
+			tasks: [
+				{
+					id: "624257D92C978DCD"
+					type: "item"
+					item: {
+						id: "createreautomatedtraces:trace_finder"
+						count: 1
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "644A05A808931A0C"
+					type: "item"
+					item: {
+						id: "minecraft:torch"
+						count: 16
+					}
+				}
+			]
+		}
+		{
+			id: "E559C5BFC79BED64"
+			x: 0.0d
+			y: 4.0d
+			dependencies: [
+				"CFE00DB1D41FAD57"
+			]
+			tasks: [
+				{
+					id: "E88E17CAA831AD49"
+					type: "item"
+					item: {
+						id: "createreautomated:gold_bit"
+						count: 1
+					}
+					count: 9
+				}
+			]
+			rewards: [
+				{
+					id: "2198815A3612E3FE"
+					type: "item"
+					item: {
+						id: "minecraft:baked_potato"
+						count: 8
+					}
+				}
+			]
+		}
+		{
+			id: "49EAB4DD48B93612"
+			x: 2.0d
+			y: 4.0d
+			dependencies: [
+				"E559C5BFC79BED64"
+			]
+			tasks: [
+				{
+					id: "4339670E5B64A22A"
+					type: "item"
+					item: {
+						id: "create:brass_ingot"
+						count: 1
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "EA7C8781B310BCF0"
+					type: "item"
+					item: {
+						id: "minecraft:oak_log"
+						count: 16
+					}
+				}
+			]
+		}
+		{
+			id: "8C45F064532376D5"
+			x: 4.0d
+			y: 4.0d
+			dependencies: [
+				"49EAB4DD48B93612"
+			]
+			tasks: [
+				{
+					id: "78976052FE3A1437"
+					type: "item"
+					item: {
+						id: "ars_nouveau:imbuement_chamber"
+						count: 1
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "8559A87DF1B9EE90"
+					type: "item"
+					item: {
+						id: "minecraft:cooked_salmon"
+						count: 6
+					}
+				}
+			]
+		}
+		{
+			id: "C7CEE28070FE0711"
+			x: 6.0d
+			y: 4.0d
+			dependencies: [
+				"8C45F064532376D5"
+			]
+			tasks: [
+				{
+					id: "A2DDAC7A2712735B"
+					type: "item"
+					item: {
+						id: "createreautomated:diamond_drill"
+						count: 1
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "863948500B77C6F4"
+					type: "item"
+					item: {
+						id: "minecraft:cooked_chicken"
+						count: 6
+					}
+				}
+			]
+		}
+		{
+			id: "FEF4C102FFC66E45"
+			x: 6.0d
+			y: 6.0d
+			dependencies: [
+				"C7CEE28070FE0711"
+			]
+			tasks: [
+				{
+					id: "0FF38F7259510CFC"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "083F8C52ADF1A4A0"
+					type: "item"
+					item: {
+						id: "minecraft:cooked_beef"
+						count: 8
+					}
+				}
+			]
+		}
+		{
+			id: "8917B168D16F9B24"
+			x: 4.0d
+			y: 6.0d
+			dependencies: [
+				"FEF4C102FFC66E45"
+			]
+			tasks: [
+				{
+					id: "CE14339F25F572FF"
+					type: "item"
+					item: {
+						id: "createreautomated:stabilizer"
+						count: 1
+					}
+					count: 1
+				}
+			]
+			rewards: [
+				{
+					id: "4F6B54CAB51E427F"
+					type: "item"
+					item: {
+						id: "minecraft:torch"
+						count: 32
+					}
+				}
+			]
+		}
+		{
+			id: "BC7A58C5C9709FED"
+			x: 2.0d
+			y: 6.0d
+			dependencies: [
+				"8917B168D16F9B24"
+			]
+			tasks: [
+				{
+					id: "AF986944120B75C7"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "F05CB47F6F9C7246"
+					type: "item"
+					item: {
+						id: "minecraft:bread"
+						count: 8
+					}
+				}
+			]
+		}
+		{
+			id: "7DAAB5341216BBFF"
+			x: 0.0d
+			y: 6.0d
+			dependencies: [
+				"BC7A58C5C9709FED"
+			]
+			tasks: [
+				{
+					id: "FFC69C83FF8BD49C"
+					type: "checkmark"
+				}
+			]
+		}
+	]
+}
