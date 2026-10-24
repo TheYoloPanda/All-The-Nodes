@@ -28,7 +28,7 @@ outsideAllowedBlocks = ["occultism:iesnium_ore", "kubejs:deepslate_silver_node",
 	# Default: 256
 	# Range: > 0
 	range = 256
-	insideBlockedBlocks = []
+	insideBlockedBlocks = ["minecraft:ancient_debris", "minecraft:nether_gold_ore", "silentgear:crimson_iron_ore", "silentgear:blackstone_crimson_iron_ore", "draconicevolution:nether_draconium_ore"]
 
 [end]
 	enabled = true
@@ -42,4 +42,4 @@ outsideAllowedBlocks = ["occultism:iesnium_ore", "kubejs:deepslate_silver_node",
 	# Default: 256
 	# Range: > 0
 	range = 256
-	insideBlockedBlocks = []
+	insideBlockedBlocks = ["draconicevolution:end_draconium_ore", "silentgear:azure_silver_ore"]
