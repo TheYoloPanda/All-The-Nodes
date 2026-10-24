@@ -1,0 +1,22 @@
+// Villagers and wandering traders must not sell limited resources. Trade listings are opaque
+// lambdas, so the offers are filtered once rolled: when a player interacts with a merchant, before
+// its trading screen opens, every offer whose result is denied is removed. Iron, copper, coal and
+// emeralds pass, like the zombie's iron and the villagers' own currency.
+const AbstractVillager = Java.loadClass('net.minecraft.world.entity.npc.AbstractVillager')
+
+const DENIED_TRADE_RESULT = /diamond|netherite|golden_|gold_|lapis|quartz|redstone|glistering_melon_slice|bell$|compass|clock|ancient_debris/
+
+// Shared with the server side through global, so a test command can run the same rule.
+global.stripLimitedOffers = merchant => {
+  const offers = merchant.getOffers()
+  const before = offers.size()
+  offers.removeIf(offer => DENIED_TRADE_RESULT.test(String(offer.getResult().id)))
+  return before - offers.size()
+}
+
+NativeEvents.onEvent('net.neoforged.neoforge.event.entity.player.PlayerInteractEvent$EntityInteract', event => {
+  const target = event.getTarget()
+  if (!event.getLevel().isClientSide() && target instanceof AbstractVillager) {
+    global.stripLimitedOffers(target)
+  }
+})
