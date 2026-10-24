@@ -19,7 +19,9 @@ const CUSTOM_NODE_TAGS = {
     'kubejs:deepslate_lapis_node',
     'kubejs:infinite_lapis_node'
   ],
-  'kubejs:ore_nodes/quartz_nodes': [
+  // The pack's quartz node joins Create ReAutomated's quartz family: the native recipes extract it
+  // into the same bits as the native and infinite quartz nodes.
+  'createreautomated:ore_nodes/quartz_nodes': [
     'kubejs:nether_quartz_node'
   ],
   'kubejs:ore_nodes/bort_nodes': [

@@ -32,7 +32,6 @@ const CUSTOM_NODE_ITEMS = [
   { id: 'tiny_pile_of_redstone_dust', displayName: 'Tiny Pile of Redstone Dust' },
   { id: 'emerald_bit', displayName: 'Emerald Bit' },
   { id: 'lapis_bit', displayName: 'Lapis Bit' },
-  { id: 'nether_quartz_bit', displayName: 'Quartz Bit' },
   { id: 'bort_bit', displayName: 'Bort Bit' },
   { id: 'mithril_bit', displayName: 'Mithril Bit' },
   { id: 'silver_bit', displayName: 'Silver Bit' },

@@ -121,7 +121,7 @@ const ELEMENTAL_NODES = [
       { id: 'createreautomated:copper_bit' },
       { chance: 0.5, id: 'createreautomated:zinc_bit' },
       { chance: 0.35, count: 2, id: 'kubejs:tiny_pile_of_redstone_dust' },
-      { chance: 0.4, id: 'kubejs:nether_quartz_bit' },
+      { chance: 0.4, id: 'createreautomated:quartz_bit' },
       { chance: 0.15, id: 'minecraft:amethyst_shard' },
       { chance: 0.1, id: 'iceandfire:dragonscales_electric' },
       { chance: 0.1, id: 'iceandfire:dragonscales_amethyst' }
@@ -183,16 +183,6 @@ ServerEvents.recipes(event => {
       output: 'kubejs:lapis_bit',
       outputCount: 6,
       durabilityCost: 8
-    },
-    {
-      id: 'quartz_bits',
-      drillTag: 'createreautomated:drills/at_least_tier_1',
-      node: '#kubejs:ore_nodes/quartz_nodes',
-      processingTime: 25600,
-      extractionQuantity: 1,
-      output: 'kubejs:nether_quartz_bit',
-      outputCount: 8,
-      durabilityCost: 5
     },
     {
       id: 'bort_bits',
@@ -363,7 +353,6 @@ ServerEvents.recipes(event => {
   addNineToOneCompacting(event, 'redstone', 'kubejs:tiny_pile_of_redstone_dust', 'minecraft:redstone')
   addNineToOneCompacting(event, 'emerald', 'kubejs:emerald_bit', 'minecraft:emerald')
   addNineToOneCompacting(event, 'lapis', 'kubejs:lapis_bit', 'minecraft:lapis_lazuli')
-  addNineToOneCompacting(event, 'quartz', 'kubejs:nether_quartz_bit', 'minecraft:quartz')
   addNineToOneCompacting(event, 'bort', 'kubejs:bort_bit', 'silentgear:bort')
   addNineToOneCompacting(event, 'mithril', 'kubejs:mithril_bit', 'irons_spellbooks:raw_mithril')
   addNineToOneCompacting(event, 'silver', 'kubejs:silver_bit', 'occultism:raw_silver')
