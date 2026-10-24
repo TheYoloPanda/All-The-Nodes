@@ -1,5 +1,6 @@
 // Recipes that turn unlimited materials into resources the pack only gives through Nodes or
-// The Last Quarry. Checked against Create 6.0.10 and Ender IO 8.2.12: re-check after updates.
+// The Last Quarry. Checked against Create 6.0.10, Ender IO 8.2.12 and Ars Nouveau 5.13.3: re-check
+// after updates.
 ;(() => {
   const RECIPE_ROOT = 'kubejs:resource_leaks'
 
@@ -18,7 +19,14 @@
     'create:crushing/diorite_recycling',
     'create:crushing/prismarine_crystals',
     'create:splashing/soul_sand',
-    'create:filling/redstone'
+    'create:filling/redstone',
+    // Ars Nouveau's Alakarkinos sifts renewable sand and gravel through archaeology loot; these
+    // tables hold gold nuggets, coal or diamonds. Desert well and rare trail ruins only give
+    // emeralds, sherds and trims, and stay.
+    'ars_nouveau:alakarkinos/trail_ruins_common',
+    'ars_nouveau:alakarkinos/ocean_ruins_warm',
+    'ars_nouveau:alakarkinos/ocean_ruins_cold',
+    'ars_nouveau:alakarkinos/desert_pyramid'
   ]
 
   function replaceRecipe(event, originalId, name, recipe) {
