@@ -1,8 +1,10 @@
 # Changelog
 
-## 0.1.0-beta
+## 2.0.0-beta
 
-First public beta.
+First public beta of version 2, a new pack for Minecraft 1.21.1 and NeoForge. It keeps the idea
+of the 1.16.5 releases, a Node for every resource, and rebuilds everything else: worlds from
+0.0.x are not compatible.
 
 - **A world without ores.** Ordinary ores generate only in The Last Quarry, a 192 by 192 square
   around spawn, at about a third of the usual density, and only coal, iron, copper and zinc.

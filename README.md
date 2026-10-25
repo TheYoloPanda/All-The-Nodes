@@ -1,10 +1,14 @@
-# Wrench Hat Atelier
+# All The Nodes
 
-A Minecraft 1.21.1 NeoForge modpack about a world that has already been mined out.
+A Minecraft 1.21.1 NeoForge modpack: a Node for every resource, in a world that has already been
+mined out.
 
 > **The world has no ores.** Ordinary ores still form only in The Last Quarry, a 192 by 192 block
 > square around spawn, and even there only coal, iron, copper and zinc are left. Everything else
 > comes from Nodes you find, extract with machines and, in the end, learn to create.
+
+Version 2 is a new pack built on the idea of the 1.16.5 releases (0.0.x): the mods, the world and
+the progression are all new, and worlds from those versions do not load in it.
 
 ## The loop
 
@@ -29,7 +33,8 @@ A quest chapter, The Last Quarry, walks a new player through the first hours.
 
 ## Install
 
-- **Client:** install the pack from the CurseForge app.
+- **Client:** install the pack from the CurseForge app
+  ([All The Nodes](https://www.curseforge.com/minecraft/modpacks/allthenodes)).
 - **Server:** download the server pack, unpack it into an empty folder, accept the Minecraft
   EULA, and start it with `start.bat` or `start.sh` (see its README).
 
