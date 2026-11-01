@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:random_selector",
+  "config": {
+    "features": [
+      {
+        "chance": 0.8888888888888888,
+        "feature": "allthenodes:profiles/gold/main"
+      }
+    ],
+    "default": "allthenodes:profiles/gold/lower"
+  }
+}

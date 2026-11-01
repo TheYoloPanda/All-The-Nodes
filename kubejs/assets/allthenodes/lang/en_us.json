@@ -1,0 +1,14 @@
+{
+  "tip.allthenodes.title": "Atelier Note",
+  "tip.allthenodes.no_ores.text": "Beyond The Last Quarry the world has no ores. Look for Traces near the surface: a Node lies below.",
+  "tip.allthenodes.outcrops.text": "An Outcrop looks like ore under a cracked crust and drops only a couple of bits. Its Node is underneath.",
+  "tip.allthenodes.windmill.text": "One large windmill drives one Extractor at 256 RPM. Speed is free in Create; stress is what costs.",
+  "tip.allthenodes.local_power.text": "Rotation does not travel without shafts, and Nodes cannot be carried: every outpost needs its own power.",
+  "tip.allthenodes.stabilizer.text": "A Node broken without a Stabilizer is gone for good.",
+  "tip.allthenodes.iron_drill_diamonds.text": "An Iron Drill can work a Diamond Node, slowly, until you can afford a Diamond Drill.",
+  "tip.allthenodes.source_bonus.text": "Liquid Source in an Advanced Extractor makes Gold, Redstone and Lapis Nodes faster and richer.",
+  "tip.allthenodes.villagers.text": "Villagers here do not sell redstone, lapis, quartz, gold or diamond goods.",
+  "tip.allthenodes.trace_finder.text": "The Trace Finder shows the Nodes hidden in Dragon Roosts, which leave no Traces.",
+  "tip.allthenodes.nether.text": "Near spawn the Nether keeps its quartz but not its gold, ancient debris or Draconium.",
+  "tip.allthenodes.quest_book.text": "Lost? The quest book's first chapter, The Last Quarry, walks you through the first hours."
+}

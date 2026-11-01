@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:random_selector",
+  "config": {
+    "features": [
+      {
+        "chance": 0.847457627118644,
+        "feature": "allthenodes:profiles/diamond/triangular"
+      }
+    ],
+    "default": "allthenodes:profiles/diamond/medium"
+  }
+}

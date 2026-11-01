@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:random_selector",
+  "config": {
+    "features": [
+      {
+        "chance": 0.5,
+        "feature": "allthenodes:profiles/ancient_debris/large"
+      }
+    ],
+    "default": "allthenodes:profiles/ancient_debris/small"
+  }
+}

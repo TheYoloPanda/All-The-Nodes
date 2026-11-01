@@ -1,0 +1,17 @@
+{
+  "feature": "allthenodes:node_blocks/silver",
+  "placement": [
+    {
+      "type": "minecraft:height_range",
+      "height": {
+        "type": "minecraft:trapezoid",
+        "min_inclusive": {
+          "absolute": 50
+        },
+        "max_inclusive": {
+          "absolute": 200
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "type": "tipsmod:simple",
+  "title": {
+    "translate": "tip.allthenodes.title"
+  },
+  "text": {
+    "translate": "tip.allthenodes.villagers.text"
+  }
+}

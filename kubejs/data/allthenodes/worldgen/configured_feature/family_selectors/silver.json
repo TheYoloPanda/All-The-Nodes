@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:random_selector",
+  "config": {
+    "features": [
+      {
+        "chance": 0.4117647058823529,
+        "feature": "allthenodes:profiles/silver/normal"
+      }
+    ],
+    "default": "allthenodes:profiles/silver/deepslate"
+  }
+}
