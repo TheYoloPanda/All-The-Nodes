@@ -21,7 +21,7 @@ the progression are all new, and worlds from those versions do not load in it.
 - **Machines and magic.** Create is the foundation. Ars Nouveau's way in passes through Create
   parts, and liquid Source makes some Nodes faster and richer.
 - **Dragons.** Dragon Roosts guard elemental Nodes. You do not have to kill the dragon.
-- **The atelier.** The end goal is to write new veins into the world: infinite Nodes, assembled
+- **The Veinwriter.** The end goal is to write new veins for your network: infinite Nodes, assembled
   around a Node that was never mined.
 
 A quest chapter, The Last Quarry, walks a new player through the first hours.
