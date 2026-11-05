@@ -5,12 +5,18 @@
 const AbstractVillager = Java.loadClass('net.minecraft.world.entity.npc.AbstractVillager')
 
 const DENIED_TRADE_RESULT = /diamond|netherite|golden_|gold_|lapis|quartz|fluix|redstone|glistering_melon_slice|bell$|compass|clock|ancient_debris/
+// AE2's meteorite compass only points at meteorites. It is the Fluix Researcher's one level 1
+// trade left, and without it the villager could never level up.
+const ALLOWED_TRADE_RESULT = /^ae2:meteorite_compass$/
 
 // Shared with the server side through global, so a test command can run the same rule.
 global.stripLimitedOffers = merchant => {
   const offers = merchant.getOffers()
   const before = offers.size()
-  offers.removeIf(offer => DENIED_TRADE_RESULT.test(String(offer.getResult().id)))
+  offers.removeIf(offer => {
+    const id = String(offer.getResult().id)
+    return DENIED_TRADE_RESULT.test(id) && !ALLOWED_TRADE_RESULT.test(id)
+  })
   return before - offers.size()
 }
 
