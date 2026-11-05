@@ -4,7 +4,7 @@
 // emeralds pass, like the zombie's iron and the villagers' own currency.
 const AbstractVillager = Java.loadClass('net.minecraft.world.entity.npc.AbstractVillager')
 
-const DENIED_TRADE_RESULT = /diamond|netherite|golden_|gold_|lapis|quartz|redstone|glistering_melon_slice|bell$|compass|clock|ancient_debris/
+const DENIED_TRADE_RESULT = /diamond|netherite|golden_|gold_|lapis|quartz|fluix|redstone|glistering_melon_slice|bell$|compass|clock|ancient_debris/
 
 // Shared with the server side through global, so a test command can run the same rule.
 global.stripLimitedOffers = merchant => {
