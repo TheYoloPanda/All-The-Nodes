@@ -1,0 +1,21 @@
+{
+  "anvil_cost": 10,
+  "description": {
+    "color": "dark_green",
+    "translate": "enchantment.apothic_enchanting.boon_of_the_earth"
+  },
+  "max_cost": {
+    "base": 200,
+    "per_level_above_first": 0
+  },
+  "max_level": 5,
+  "min_cost": {
+    "base": 55,
+    "per_level_above_first": 25
+  },
+  "slots": [
+    "mainhand"
+  ],
+  "supported_items": "#minecraft:pickaxes",
+  "weight": 1
+}
