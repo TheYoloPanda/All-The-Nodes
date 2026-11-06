@@ -24,7 +24,8 @@ the progression are all new, and worlds from those versions do not load in it.
 - **The Veinwriter.** The end goal is to write new veins for your network: infinite Nodes, assembled
   around a Node that was never mined.
 
-A quest chapter, The Last Quarry, walks a new player through the first hours.
+The quest book follows the same path: the Main Questline goes from The Last Quarry to The
+Veinwriter, and side chapters cover the Nodes, the main mods and exploration.
 
 ## Requirements
 

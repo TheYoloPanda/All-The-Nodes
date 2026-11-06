@@ -31,5 +31,7 @@ of the 1.16.5 releases, a Node for every resource, and rebuilds everything else:
 - **No free resources.** Recipes, villager trades, mob drops and bartering that turned renewable
   things into limited resources are closed.
 - **Ars Nouveau through Create:** the Imbuement Chamber needs Create parts.
-- **Onboarding:** a quest chapter, The Last Quarry, and loading-screen tips.
+- **Quest book:** a Main Questline from The Last Quarry to The Veinwriter, side chapters for the
+  Nodes, the main mods and exploration, and Field Notes on how the pack works. Loading-screen tips
+  point new players to it.
 - **Defaults:** 12 chunks of view distance, GUI and font resource packs on, fewer key clashes.
