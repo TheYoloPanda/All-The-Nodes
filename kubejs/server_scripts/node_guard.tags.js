@@ -19,11 +19,14 @@ const NATIVE_NODES = [
 
 // c:relocation_not_supported: Create contraptions, Building Gadgets cut-paste, AE2 Spatial IO,
 // Ars Nouveau. simulated:non_movable: Aeronautics assemblies. create:non_breakable: drills,
-// saws and rollers, still or on contraptions, and the Offroad borehead.
+// saws and rollers, still or on contraptions, and the Offroad borehead. minecraft:wither_immune:
+// the Wither and its skulls. ae2:blacklisted/annihilation_plane: AE2's Annihilation Plane.
 const GUARD_TAGS = [
   'c:relocation_not_supported',
   'simulated:non_movable',
-  'create:non_breakable'
+  'create:non_breakable',
+  'minecraft:wither_immune',
+  'ae2:blacklisted/annihilation_plane'
 ]
 
 ServerEvents.tags('block', event => {
