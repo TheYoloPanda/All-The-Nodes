@@ -1,5 +1,5 @@
 // Occultism keeps its rituals, spirits and miners, but no longer creates the resources the pack
-// gates behind Nodes. Lists checked against Occultism 1.224.4: re-check them after every update.
+// gates behind Nodes. Lists checked against Occultism 1.224.5: re-check them after every update.
 ;(() => {
   // Dimensional Mineshaft results removed per tier (recipe IDs occultism:miner/<tier>/<name>).
   // Kept: every basic_resources result; ores: clay, crying_obsidian, glowstone, gravel,
