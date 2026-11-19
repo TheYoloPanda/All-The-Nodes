@@ -106,3 +106,6 @@ ignoredStructureCollisions = ["ae2:meteorite", "iceandfire:pixie_village"]
 blendDepthAllowance = 2
 #Whether the template's own grass, and the dirt right under it, take the most common surface and filler of the site, such as sand in a desert, and whether its open tops get snow in a cold biome. When false the template is placed as authored.
 adaptTemplateToSite = true
+#Whether the singleplayer host and operators are told once per world, in chat and in the log, when Radial Resource Gating centers its overworld ore gate on a fixed point.
+#The structure can move the world spawn up to maximumSearchRadius blocks away, so a fixed center can leave the player outside the gated ring. Set its centerMode to world_spawn, or this to false if the fixed center is intended.
+warnAboutFixedOreGateCenter = true
