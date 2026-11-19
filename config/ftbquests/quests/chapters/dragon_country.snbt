@@ -1,0 +1,423 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "dragon_country"
+	group: "310D9B01EC950E5A"
+	icon: {
+		id: "createreautomated:diamond_drill"
+	}
+	id: "648D5B5F26D9D4AF"
+	images: [ ]
+	order_index: 4
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "iceandfire:dragon_skull_fire"
+			}
+			id: "1E3CBFC9CE5AEF96"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "59AAD3ACED52B871"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "314E473240ED36B4"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1E3CBFC9CE5AEF96"]
+			icon: {
+				id: "createreautomated:diamond_node"
+			}
+			id: "100F33A4027ECE07"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7B37193C130BE7C4"
+				type: "xp"
+				xp: 25
+			}]
+			size: 1.25d
+			tasks: [{
+				id: "72D4AF8E2AF0A970"
+				observation_type: "block_tag"
+				observe_type: 1
+				timer: 0L
+				to_observe: "createreautomated:ore_nodes/diamond_nodes"
+				type: "observation"
+			}]
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["100F33A4027ECE07"]
+			id: "14E8496CF437A16F"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "26381063E9B57E54"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "654C9FD78E4A5EDC"
+				item: { count: 1, id: "createreautomated:diamond_bit" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["14E8496CF437A16F"]
+			id: "6CD426F6899619E0"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "19B4CAB2440B6C0F"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "7F2DF71BB5730B1C"
+				item: { count: 1, id: "createreautomated:unbaked_diamond" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["6CD426F6899619E0"]
+			id: "65CEED6822942461"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "33B470A435632AB4"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "64B65758620BF85F"
+				item: { count: 1, id: "minecraft:diamond" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["65CEED6822942461"]
+			id: "1850724DA8745293"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1865182AD08416DC"
+				type: "xp"
+				xp: 25
+			}]
+			size: 1.25d
+			tasks: [{
+				id: "52D3E9172F01FA55"
+				item: { count: 1, id: "createreautomated:diamond_drill" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["1E3CBFC9CE5AEF96"]
+			id: "3CAB832C923566A4"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5315D486EBD607D2"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				count: 8L
+				id: "6C3664774C1E8CCB"
+				item: { count: 1, id: "createreautomated:node_fragment" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["3CAB832C923566A4"]
+			id: "30991744DEB0CF67"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "3940A3F15F94B2F0"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "1F6A80B9F83DD848"
+				item: { count: 1, id: "minecraft:nether_star" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["30991744DEB0CF67"]
+			id: "705A02145E8E3A88"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2122496D7FC32B30"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "58EDA9E5E53BC35C"
+				item: { count: 1, id: "createreautomated:stabilizer" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["1E3CBFC9CE5AEF96"]
+			icon: {
+				id: "iceandfire:dragonscales_red"
+			}
+			id: "5AF756524B7A2904"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "45D8516CE3DEC072"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "3EAB8A6440DFFC5F"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5AF756524B7A2904"]
+			icon: {
+				id: "kubejs:fire_node"
+			}
+			id: "48D582F42ECD239A"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4B0C43AB0A143BBD"
+				type: "xp"
+				xp: 25
+			}]
+			size: 0.75d
+			tasks: [{
+				id: "753326A9021AB920"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "kubejs:fire_node"
+				type: "observation"
+			}]
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["5AF756524B7A2904"]
+			icon: {
+				id: "kubejs:ice_node"
+			}
+			id: "30DCCE4FE62B0A47"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7043BB4E88978A30"
+				type: "xp"
+				xp: 25
+			}]
+			size: 0.75d
+			tasks: [{
+				id: "767AEC737ADB3F06"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "kubejs:ice_node"
+				type: "observation"
+			}]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5AF756524B7A2904"]
+			icon: {
+				id: "kubejs:lightning_node"
+			}
+			id: "26DD598F23A88199"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "758B3CAEAFB0158D"
+				type: "xp"
+				xp: 25
+			}]
+			size: 0.75d
+			tasks: [{
+				id: "3F9719E997BEADDB"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "kubejs:lightning_node"
+				type: "observation"
+			}]
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"48D582F42ECD239A"
+				"30DCCE4FE62B0A47"
+				"26DD598F23A88199"
+			]
+			dependency_requirement: "one_completed"
+			icon: {
+				id: "kubejs:scorched_ore_cluster"
+			}
+			id: "6963AC6584972BFF"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "31781C9638C171BF"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 8
+					id: "1F8376F4535C5120"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "28BC40A565A4FBD6"
+				item: { components: { "ftbfiltersystem:filter": "or(item(kubejs:scorched_ore_cluster)item(kubejs:frozen_ore_cluster)item(kubejs:charged_ore_cluster))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1E3CBFC9CE5AEF96"]
+			icon: {
+				id: "ae2:flawless_budding_quartz"
+			}
+			id: "4643E2D693DDB760"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "68AA864D71A07A28"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "22D822AEFF6DC4B1"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "ae2:flawless_budding_quartz"
+				type: "observation"
+			}]
+			x: 2.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["4643E2D693DDB760"]
+			id: "7FA2F7EBDE3D8DE7"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "29A5AB900143FA56"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "23EFA22C2111594C"
+				item: { count: 1, id: "kubejs:certus_quartz_bit" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["7FA2F7EBDE3D8DE7"]
+			id: "57F85A2A996A1E9C"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "265B362CCE1753EF"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "51E184BC8237D0CB"
+				item: { count: 1, id: "ae2:certus_quartz_crystal" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["57F85A2A996A1E9C"]
+			id: "70E32F96F38B58BA"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "63923A4D929ACBB3"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "2A7F14F2BFDF9902"
+				item: { count: 1, id: "kubejs:certus_growth_matrix" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["70E32F96F38B58BA"]
+			id: "118D672B69650AC9"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2800CB55995622A3"
+				type: "xp"
+				xp: 25
+			}]
+			size: 1.25d
+			tasks: [{
+				id: "10202FC46A12F394"
+				item: { count: 1, id: "kubejs:damaged_certus_node" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 5.5d
+		}
+	]
+}

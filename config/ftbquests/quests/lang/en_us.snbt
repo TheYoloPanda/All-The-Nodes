@@ -1,118 +1,2483 @@
 {
-	chapter.B811BC58CF6902F0.title: "The Last Quarry"
-	chapter.B811BC58CF6902F0.chapter_subtitle: [
-		"Learning to read a broken world"
+	chapter.143452DF986467D6.chapter_subtitle: [
+		"Dragons and myths"
 	]
-	quest.76EF27D801AF0140.title: "A World Picked Clean"
-	quest.76EF27D801AF0140.quest_subtitle: "Read this first"
-	quest.76EF27D801AF0140.quest_desc: [
-		"The old world has been mined out. Ordinary ores still form only in The Last Quarry, a 192 by 192 block square around spawn. Beyond it, digging finds stone and nothing else."
+	chapter.143452DF986467D6.title: "Ice and Fire"
+	chapter.1672F92909E3864F.chapter_subtitle: [
+		"And its addons"
+	]
+	chapter.1672F92909E3864F.title: "Ars Nouveau"
+	chapter.1FD7E2ADDD6DD49F.chapter_subtitle: [
+		"The great bosses"
+	]
+	chapter.1FD7E2ADDD6DD49F.title: "Cataclysm"
+	chapter.215FE72003F069E4.chapter_subtitle: [
+		"Machines, drills and bits"
+	]
+	chapter.215FE72003F069E4.title: "Extraction"
+	chapter.228D338A9B04221C.chapter_subtitle: [
+		"Magic that helps the machines"
+	]
+	chapter.228D338A9B04221C.title: "Chapter 4: &6Source"
+	chapter.279A15D698D398E6.chapter_subtitle: [
+		"Draconium, fusion and chaos"
+	]
+	chapter.279A15D698D398E6.title: "Draconic Evolution"
+	chapter.2B058BA6DBDE0D90.chapter_subtitle: [
+		"Gear from parts"
+	]
+	chapter.2B058BA6DBDE0D90.title: "Silent Gear"
+	chapter.2C330CD8C4E432C0.chapter_subtitle: [
+		"Carrying it all home"
+	]
+	chapter.2C330CD8C4E432C0.title: "Storage \\& Travel"
+	chapter.2C33A33931BDF2AF.chapter_subtitle: [
+		"Scrolls, schools and books"
+	]
+	chapter.2C33A33931BDF2AF.title: "Iron's Spells 'n Spellbooks"
+	chapter.2D77DB6416C81EA3.chapter_subtitle: [
+		"What the old world left behind"
+	]
+	chapter.2D77DB6416C81EA3.title: "Chapter 1: &6The Last Quarry"
+	chapter.3218ACE80C232364.chapter_subtitle: [
+		"Apothic and Enchantment Industry"
+	]
+	chapter.3218ACE80C232364.title: "Enchanting"
+	chapter.35CB0B7495091C23.chapter_subtitle: [
+		"Every family, where it lies"
+	]
+	chapter.35CB0B7495091C23.title: "Node Atlas"
+	chapter.3B7C68A918B17EB0.chapter_subtitle: [
+		"Rotation, machines and logistics"
+	]
+	chapter.3B7C68A918B17EB0.title: "Create"
+	chapter.419B8CFE24530521.chapter_subtitle: [
+		"And Simulated and Offroad"
+	]
+	chapter.419B8CFE24530521.title: "Create Aeronautics"
+	chapter.4614AFF00F11C906.chapter_subtitle: [
+		"Where the ore went"
+	]
+	chapter.4614AFF00F11C906.title: "Chapter 2: &6Reading Traces"
+	chapter.49CCB32D95EDFDBC.chapter_subtitle: [
+		"And Farmer's Delight"
+	]
+	chapter.49CCB32D95EDFDBC.title: "Food"
+	chapter.49E9712B0843ACDC.chapter_subtitle: [
+		"Writing endless veins"
+	]
+	chapter.49E9712B0843ACDC.title: "Chapter 6: &6The Veinwriter"
+	chapter.59F6E56D94C73A96.chapter_subtitle: [
+		"A network of Nodes"
+	]
+	chapter.59F6E56D94C73A96.title: "Chapter 3: &6Outposts"
+	chapter.5DD9876C06D75668.chapter_subtitle: [
+		"Creatures old and new"
+	]
+	chapter.5DD9876C06D75668.title: "Wildlife"
+	chapter.5EB6AF73B02FC62C.chapter_subtitle: [
+		"Outposts in minutes"
+	]
+	chapter.5EB6AF73B02FC62C.title: "Building Gadgets"
+	chapter.5FF77B02FE7D998D.chapter_subtitle: [
+		"And Archery, Armory and Arsenal"
+	]
+	chapter.5FF77B02FE7D998D.title: "Truly Modular"
+	chapter.6292A574DD2B89D5.chapter_subtitle: [
+		"And Ars Énergistique"
+	]
+	chapter.6292A574DD2B89D5.title: "Applied Energistics 2"
+	chapter.648D5B5F26D9D4AF.chapter_subtitle: [
+		"Diamonds, dragons and fallen stars"
+	]
+	chapter.648D5B5F26D9D4AF.title: "Chapter 5: &6Dragon Country"
+	chapter.64DA64A5AE04D133.chapter_subtitle: [
+		"Molten metal and cast parts"
+	]
+	chapter.64DA64A5AE04D133.title: "Slag n' Embers"
+	chapter.6688DF48306C8744.chapter_subtitle: [
+		"The other dimensions"
+	]
+	chapter.6688DF48306C8744.title: "Nether \\& End"
+	chapter.6E2BD93FD49E3E4E.title: "Welcome"
+	chapter.6EE4D7746AB9196B.chapter_subtitle: [
+		"How this world works"
+	]
+	chapter.6EE4D7746AB9196B.title: "Field Notes"
+	chapter.71ED741804704813.chapter_subtitle: [
+		"Treasure with a personality"
+	]
+	chapter.71ED741804704813.title: "Artifacts \\& Relics"
+	chapter.7655078E5A43888E.chapter_subtitle: [
+		"Alloys, machines and conduits"
+	]
+	chapter.7655078E5A43888E.title: "Ender IO"
+	chapter.7F95191674AA2E82.chapter_subtitle: [
+		"Spirits, rituals and the Otherworld"
+	]
+	chapter.7F95191674AA2E82.title: "Occultism"
+	chapter_group.1223F9F42F9E6B71.title: "Arcana"
+	chapter_group.142BD1C64E02250F.title: "Nodes"
+	chapter_group.20BB1A07CA22D43D.title: "Engineering"
+	chapter_group.310D9B01EC950E5A.title: "Main Questline"
+	chapter_group.3A6E73BA90668EF9.title: "Exploration"
+	chapter_group.45D2183E4243080A.title: "Gear"
+	file.0000000000000001.title: "All The Nodes"
+	quest.100F33A4027ECE07.quest_desc: [
+		"Diamond Nodes lie in the deepslate, rarer than any family you have mined so far. Their Traces are diamond Outcrops. Find one and look at it."
+	]
+	quest.100F33A4027ECE07.quest_subtitle: "Deep and rare"
+	quest.100F33A4027ECE07.title: "A Diamond Node"
+	quest.10236ECE2DB50AB0.quest_desc: [
+		"The projectors frame a cube nine blocks a side. Four corner pillars run its full height: brass casing for the common families, sourcestone for the rest. In the middle, a three-by-three cube of family blocks with the Node at its heart."
 		""
-		"The quarry is not rich either: the miners before you took everything of value. Coal, iron, copper and zinc are left, enough to start Create, not enough to live on."
+		"The Node must be whole, without a single crack: once an Extractor has worn it down, it no longer counts. Look up the exact layout in EMI, then throw the schema into the field."
+	]
+	quest.10236ECE2DB50AB0.quest_subtitle: "Nine by nine by nine"
+	quest.10236ECE2DB50AB0.title: "The Shape of the Field"
+	quest.1028E5B2C4DE5348.quest_desc: [
+		"The forge is a structure you build to the size you want around a crucible. Heat it, and what you put in melts into a pool of molten metal."
+	]
+	quest.1028E5B2C4DE5348.quest_subtitle: "A multiblock of bricks"
+	quest.1028E5B2C4DE5348.title: "The Forge"
+	quest.10792E475AAF8BE9.quest_desc: [
+		"Shelves of Nether bricks, prismarine, end stone and deepslate push the stats in different ways. Infused shelves push further."
+	]
+	quest.10792E475AAF8BE9.quest_subtitle: "Hell, sea, end, deep"
+	quest.10792E475AAF8BE9.title: "Shelves"
+	quest.10E089C9A2B9AC67.quest_desc: [
+		"Pistons, contraptions, airships, trains, deployers, drills and saws, gadgets, spatial storage, the Annihilation Plane of AE2 and even the Wither cannot move or break a natural Node. Only a player with a pickaxe can, and only a stabilised Node survives it."
+	]
+	quest.10E089C9A2B9AC67.quest_subtitle: "What cannot move them"
+	quest.10E089C9A2B9AC67.title: "Nodes Stay Put"
+	quest.1127DF8FBECD98B8.quest_desc: [
+		"Brass and a precision mechanism make a controller that sets a large cogwheel to any speed up to 256 RPM, as long as the source has the stress to pay for it."
+	]
+	quest.1127DF8FBECD98B8.quest_subtitle: "Exactly the RPM you want"
+	quest.1127DF8FBECD98B8.title: "Rotation Speed Controller"
+	quest.1136BD45C3D79EDE.quest_desc: [
+		"The &aSource Condenser&r of StarbuncleMania pulls Source out of the jars around it and condenses it into a fluid, poured into a tank below. From there pipes take it anywhere."
+	]
+	quest.1136BD45C3D79EDE.quest_subtitle: "Source you can pipe"
+	quest.1136BD45C3D79EDE.title: "Liquid Source"
+	quest.114B1538BFA4870C.quest_desc: [
+		"Feed a &aBlaze Cake&r to a Blaze Burner and it burns blue for a while: superheated. Unbaked diamonds and ancient debris bits only compact over superheat."
+	]
+	quest.114B1538BFA4870C.quest_subtitle: "For diamonds and netherite"
+	quest.114B1538BFA4870C.title: "Superheat"
+	quest.1157E5C0C28C88A2.quest_desc: [
+		"Belts and chutes are fine next door; for an outpost a thousand blocks away, lay track. A train with a station at each end carries the bits home on a schedule while you work elsewhere."
 		""
-		"Use it to build your first machines, then leave."
+		"Power stays local, but ore travels. That is the whole shape of your network."
 	]
-	quest.F89AC6B6CA012E0D.title: "What the Quarry Gives"
-	quest.F89AC6B6CA012E0D.quest_subtitle: "Coal, iron, copper, zinc"
-	quest.F89AC6B6CA012E0D.quest_desc: [
-		"Mine what the quarry still holds. There is no gold, redstone, lapis or diamond ore here, and none anywhere else in the world."
+	quest.1157E5C0C28C88A2.quest_subtitle: "Bringing the ore home"
+	quest.1157E5C0C28C88A2.title: "Rails to the Outposts"
+	quest.118D672B69650AC9.quest_desc: [
+		"Throw a quartz block, a Growth Matrix and nine charged certus crystals into water: they become a &aDamaged Certus Node&r. Nine more charged crystals upgrade it to Chipped, then Flawed, each richer than the last."
 		""
-		"Do not strip it bare in a hurry: what you take now has to carry you to your first Node."
+		"Like every Node it runs dry. A spent one turns back into a quartz block, ready for a new Matrix."
 	]
-	quest.0DEBC22903059854.title: "Andesite Alloy"
-	quest.0DEBC22903059854.quest_subtitle: "The base of every machine"
-	quest.0DEBC22903059854.quest_desc: [
-		"Andesite and iron nuggets (or zinc) make Andesite Alloy, the frame of Create's machines: shafts, cogwheels, a hand crank or a water wheel to start turning things."
+	quest.118D672B69650AC9.quest_subtitle: "Made, not found"
+	quest.118D672B69650AC9.title: "A Certus Node"
+	quest.119F57570837CC9C.quest_desc: [
+		"A dislocator remembers a place and takes you back to it. Handy for the far outposts."
 	]
-	quest.1EDCBA32F3566DC0.title: "The Old Iron Node"
-	quest.1EDCBA32F3566DC0.quest_subtitle: "Look under the Extractor"
-	quest.1EDCBA32F3566DC0.quest_desc: [
-		"Somewhere in the quarry an Extractor with a hand crank sits on an old Iron Node, almost spent. Find it and look at the Node."
+	quest.119F57570837CC9C.quest_subtitle: "Teleport to a marked spot"
+	quest.119F57570837CC9C.title: "Dislocator"
+	quest.124419AD22700B23.quest_desc: [
+		"Press gold, certus or a diamond into a printed circuit, press silicon too, then join each circuit with printed silicon and redstone: logic, calculation and engineering processors."
+	]
+	quest.124419AD22700B23.quest_subtitle: "Gold, certus, diamond"
+	quest.124419AD22700B23.title: "Processors"
+	quest.1246BDDE47FD1C13.quest_desc: [
+		"Signals split the track into sections so that several trains can share it without crashing."
+	]
+	quest.1246BDDE47FD1C13.quest_subtitle: "More than one train"
+	quest.1246BDDE47FD1C13.title: "Signals"
+	quest.12BC8551B779EBCE.quest_desc: [
+		"Eyes of ender lead to a stronghold and its portal. On the other side the Ender Dragon waits."
+	]
+	quest.12BC8551B779EBCE.quest_subtitle: "Through the stronghold"
+	quest.12BC8551B779EBCE.title: "The End"
+	quest.1337833FE5DF2481.quest_desc: [
+		"The &aEnergy Core&r is a multiblock of redstone and Draconium blocks around a core, held by four stabilizers and read through a pylon. Each tier stores vastly more than the last."
+	]
+	quest.1337833FE5DF2481.quest_subtitle: "A battery the size of a room"
+	quest.1337833FE5DF2481.title: "Energy Core"
+	quest.136585A86B00CD43.quest_desc: [
+		"Enchanting runs on lapis and experience. Lapis comes only from Lapis Nodes here; experience you earn, or store as a liquid with Create."
 		""
-		"Nodes are the new mines. An Extractor with a drill works them a little at a time, and they slowly deplete: the cracks on the block show how much is left."
+		"&aApothic Enchanting&r reworks the table, &aCreate: Enchantment Industry&r automates it."
 	]
-	quest.1D09B8D76977535B.title: "Extractor and Iron Drill"
-	quest.1D09B8D76977535B.quest_subtitle: "Your first mine"
-	quest.1D09B8D76977535B.quest_desc: [
-		"The Extractor needs rotation and a drill. At 256 RPM it asks for 8192 stress units."
+	quest.136585A86B00CD43.quest_subtitle: "Lapis from the Nodes"
+	quest.136585A86B00CD43.title: "&aEnchanting"
+	quest.13822C13199135ED.quest_desc: [
+		"An Iron Drill, three diamonds and a precision mechanism. Works the tier-two families and the elemental Nodes."
+	]
+	quest.13822C13199135ED.quest_subtitle: "Tier two"
+	quest.13822C13199135ED.title: "Diamond Drill"
+	quest.13CC82DD03F35C58.quest_desc: [
+		"A golden sheet, glass and string make the goggles. Wear them to read the speed and stress of every machine you look at: the fastest way to tell why an outpost is slow."
+	]
+	quest.13CC82DD03F35C58.quest_subtitle: "See the stress"
+	quest.13CC82DD03F35C58.title: "Engineer's Goggles"
+	quest.13D9FA82BF1F665A.quest_desc: [
+		"Tiny piles of Draconium dust from the Nodes become an unstable blend, then a compressed slug, then an ingot, through mixers and presses over superheat. The Extraction chapter has the recipe."
+	]
+	quest.13D9FA82BF1F665A.quest_subtitle: "Three Create steps"
+	quest.13D9FA82BF1F665A.title: "Draconium Ingot"
+	quest.13E4E0CF520C670D.quest_desc: [
+		"Bindings, grips, tips and coatings add more traits on top. Experiment: the best combinations are rarely the obvious ones."
+	]
+	quest.13E4E0CF520C670D.quest_subtitle: "Optional parts"
+	quest.13E4E0CF520C670D.title: "Bindings and Grips"
+	quest.1447AC425EB96DA7.quest_desc: [
+		"Rare families have too few blocks to fill a cube: eight family blocks sit on its corners and eighteen dragon bone blocks fill the rest."
+	]
+	quest.1447AC425EB96DA7.quest_subtitle: "For the rare cubes"
+	quest.1447AC425EB96DA7.title: "Dragon Bone Blocks"
+	quest.14495145C045F5C2.quest_desc: [
+		"Projectile flies, Touch hits the block or creature you touch, Self lands on you. Every spell starts with one form."
+	]
+	quest.14495145C045F5C2.quest_subtitle: "Where the spell goes"
+	quest.14495145C045F5C2.title: "Forms"
+	quest.14704873E1C90753.quest_desc: [
+		"A &aVibration Chamber&r burns fuel into AE energy. An &aEnergy Acceptor&r takes FE from other mods' generators and cables instead."
+	]
+	quest.14704873E1C90753.quest_subtitle: "Fuel or FE"
+	quest.14704873E1C90753.title: "Power"
+	quest.14CE50BDDA03085E.quest_desc: [
+		"&aEnder IO&r adds powered machines, compact conduits and a family of alloys. It runs on FE, not rotation, so it lives at the Hub where you can afford generators."
 		""
-		"Place it over a Node, put the Iron Drill in, and feed it power. The drill wears out: keep spares."
+		"Its alloys are made of metals from your Nodes: every machine here is paid for by an outpost somewhere."
 	]
-	quest.A674EAE3DF84AFC7.title: "Wind for the Outpost"
-	quest.A674EAE3DF84AFC7.quest_subtitle: "One windmill, one Extractor"
-	quest.A674EAE3DF84AFC7.quest_desc: [
-		"In Create speed is free, stress is what costs. A large windmill gives enough stress for one Extractor; gears turn its speed into 256 RPM."
+	quest.14CE50BDDA03085E.quest_subtitle: "Machines on FE"
+	quest.14CE50BDDA03085E.title: "&aEnder IO"
+	quest.14D62A35529CA89C.quest_desc: [
+		"Armour is built like tools: a main part from a blueprint, a lining if you want one. The material decides protection and traits."
+	]
+	quest.14D62A35529CA89C.quest_subtitle: "Plates and linings"
+	quest.14D62A35529CA89C.title: "Silent Armour"
+	quest.14E4D5B17689D567.quest_desc: [
+		"Redstone Nodes sit near the bottom of the world. They give tiny piles of redstone dust; nine press into one redstone."
 		""
-		"Sails yield half the usual amount here, and rotation does not travel without shafts: every outpost needs its own power source."
+		"Witches drop none here, and villagers sell none. Every circuit you build comes from these Nodes."
 	]
-	quest.D53EE972D26D2347.title: "Reading Traces"
-	quest.D53EE972D26D2347.quest_subtitle: "The world points at its Nodes"
-	quest.D53EE972D26D2347.quest_desc: [
-		"Out in the world, Nodes show themselves with Traces: a few ore-like blocks near the surface. Dig below a Trace to find its Node, and look at it."
+	quest.14E4D5B17689D567.quest_subtitle: "Tiny piles, nine to a dust"
+	quest.14E4D5B17689D567.title: "Redstone from the Deep"
+	quest.14E8496CF437A16F.quest_desc: [
+		"A Diamond Node wants a Diamond Drill, and that costs three diamonds. Break the circle with an &aIron Drill&r: on a Diamond Node it brings up one bit every 20 seconds at 256 RPM and breaks after about fifteen cycles."
 		""
-		"For coal, iron, copper and zinc a Trace is real ore. For every other family it is an Outcrop: it looks like the ore under a cracked crust and only drops a couple of bits."
+		"Slow and expensive, but it works, and it only has to work once."
 	]
-	quest.CFE00DB1D41FAD57.title: "Trace Finder"
-	quest.CFE00DB1D41FAD57.quest_subtitle: "Beams over the Nodes"
-	quest.CFE00DB1D41FAD57.quest_desc: [
-		"Copper, andesite alloy, a cogwheel and a spyglass. Hold the Trace Finder to see a beam over every Node within 12 chunks, coloured by family."
+	quest.14E8496CF437A16F.quest_subtitle: "An Iron Drill on a Diamond Node"
+	quest.14E8496CF437A16F.title: "Diamond Bits the Hard Way"
+	quest.15143D9176803EE7.quest_desc: [
+		"End cities beyond the dragon's island keep elytra on their ships. Fireworks need gunpowder and paper, both renewable."
+	]
+	quest.15143D9176803EE7.quest_subtitle: "From the End cities"
+	quest.15143D9176803EE7.title: "Elytra"
+	quest.15CD5C6FC296E782.quest_desc: [
+		"Ferrets, otters, red pandas, koi, dragonflies, sea bunnies and more. Some can be tamed; some give silk, pearls or wings."
+	]
+	quest.15CD5C6FC296E782.quest_subtitle: "Small friends"
+	quest.15CD5C6FC296E782.title: "Critters and Companions"
+	quest.16B70ECDC69F7277.quest_desc: [
+		"Wither skeletons in the fortresses sometimes drop their skull. Three of them, on soul sand, summon the Wither, the only source of nether stars."
+	]
+	quest.16B70ECDC69F7277.quest_subtitle: "For the Wither"
+	quest.16B70ECDC69F7277.title: "Three Skulls"
+	quest.16D73A346E149FB4.quest_desc: [
+		"Build a craft that can fly to a far Node with an Extractor, a drill and a power source on board, and come back with the bits. Then you can open an outpost anywhere."
+	]
+	quest.16D73A346E149FB4.quest_subtitle: "Supply by air"
+	quest.16D73A346E149FB4.title: "&6An Outpost on the Move"
+	quest.1730A8CF13F6A0B2.quest_desc: [
+		"Smelt the raw gold. Golden sheets, precision mechanisms, the Imbuement Chamber of Ars Nouveau and half of Create's brass parts all start here."
+		""
+		"Villagers do not sell gold goods in this world, and nothing turns cheap blocks into gold. The Node is the only way."
+	]
+	quest.1730A8CF13F6A0B2.quest_subtitle: "The first precious metal"
+	quest.1730A8CF13F6A0B2.title: "Gold at Last"
+	quest.17AB09C576AB396B.quest_desc: [
+		"Copy a structure and paste it somewhere else, using the blocks in your inventory. Build the perfect outpost once and paste it next to every new Node."
+	]
+	quest.17AB09C576AB396B.quest_subtitle: "One outpost, many copies"
+	quest.17AB09C576AB396B.title: "Copy-Paste Gadget"
+	quest.17E0EE96AAE9724C.quest_desc: [
+		"A field needs four &aField Projectors&r facing each other around it. Their base takes a precision mechanism, two source gem blocks, a brass casing and three sturdy sheets; the dish takes glass panes, three dragonbones and an eye of ender."
+	]
+	quest.17E0EE96AAE9724C.quest_subtitle: "Late-game parts"
+	quest.17E0EE96AAE9724C.title: "Four Field Projectors"
+	quest.1850724DA8745293.quest_desc: [
+		"An Iron Drill, three diamonds and a precision mechanism make the &aDiamond Drill&r. It mines Diamond Nodes at full pace and opens the tier-two families: emerald, sapphire, mithril, crimson iron, azure silver and the elemental Nodes."
+	]
+	quest.1850724DA8745293.quest_subtitle: "Tier two"
+	quest.1850724DA8745293.title: "The Diamond Drill"
+	quest.18B2F5B4FDEE5883.quest_desc: [
+		"Amphitheres fly over jungles. Tame one for a fast flying mount."
+	]
+	quest.18B2F5B4FDEE5883.quest_subtitle: "A jungle flyer"
+	quest.18B2F5B4FDEE5883.title: "Amphithere"
+	quest.18DD9B236624B301.quest_desc: [
+		"Cyclopes keep sheep in caves on the coast. Their eye is a trophy and a reagent."
+	]
+	quest.18DD9B236624B301.quest_subtitle: "Shepherds of the hills"
+	quest.18DD9B236624B301.title: "Cyclops"
+	quest.18F187C83D568419.quest_desc: [
+		"Six copper ingots, a spyglass, an andesite alloy and a cogwheel make the &aTrace Finder&r. Hold it, and a coloured beam rises over every &6Node&r within 12 chunks, one colour per family."
+		""
+		"The quarry has given you what it can. The next chapter takes the Trace Finder out into the empty world, to the first Node you will mine yourself."
+	]
+	quest.18F187C83D568419.quest_subtitle: "Beams over the Nodes"
+	quest.18F187C83D568419.title: "&6The Trace Finder"
+	quest.18F317E3A0FA733B.quest_desc: [
+		"Put the head and the rod together in the crafting grid and you have a Silent Gear pickaxe. Hover over it to read the traits its materials gave it."
+	]
+	quest.18F317E3A0FA733B.quest_subtitle: "Head plus rod"
+	quest.18F317E3A0FA733B.title: "Your First Gear"
+	quest.194A3244D751E778.quest_desc: [
+		"Draconium and gold around a diamond make the &aDraconium Core&r, part of most Draconic machines."
+	]
+	quest.194A3244D751E778.quest_subtitle: "The basic component"
+	quest.194A3244D751E778.title: "Draconium Core"
+	quest.195B7A77492A5668.quest_desc: [
+		"Each school of magic has an essence, made in the Imbuement Chamber from a Source gem with items of its element on pedestals around it. Glyphs, gear and rituals need them."
+	]
+	quest.195B7A77492A5668.quest_subtitle: "Elements in a bottle"
+	quest.195B7A77492A5668.title: "Essences"
+	quest.19B29D86D3150DBD.quest_desc: [
+		"Common at every height, with a band high in the mountains. Trace: real iron ore. Nine iron bits press into one raw iron."
+	]
+	quest.19B29D86D3150DBD.quest_subtitle: "Overworld, everywhere"
+	quest.19B29D86D3150DBD.title: "Iron"
+	quest.1A17034436571132.quest_desc: [
+		"A terminal shows and fetches everything in the network. The crafting terminal adds a crafting grid that pulls straight from storage."
+	]
+	quest.1A17034436571132.quest_subtitle: "Everything, searchable"
+	quest.1A17034436571132.title: "Terminals"
+	quest.1A5D35CDF88FCA77.quest_desc: [
+		"Iron's Spellbooks' mithril, close to bedrock. Trace: mithril Outcrop. Nine mithril bits press into one raw mithril."
+	]
+	quest.1A5D35CDF88FCA77.quest_subtitle: "Very deep"
+	quest.1A5D35CDF88FCA77.title: "Mithril"
+	quest.1A69565F47E0230F.quest_desc: [
+		"A Mechanical Press over a basin compacts nine bits into one raw ore, dust or gem. Quartz bits want a lit Blaze Burner under the basin."
+	]
+	quest.1A69565F47E0230F.quest_subtitle: "Nine to one"
+	quest.1A69565F47E0230F.title: "Compacting Bits"
+	quest.1A7C67B9187B3AF0.quest_desc: [
+		"Create trains for the regular routes, airships for the far Nodes, a horse for the first weeks. An elytra from the End cities changes everything again."
+		""
+		"Mark every Node and every outpost on the map: you will come back to them for a long time."
+	]
+	quest.1A7C67B9187B3AF0.quest_subtitle: "Rails, wings and horses"
+	quest.1A7C67B9187B3AF0.title: "Getting Around"
+	quest.1AB1839091467C60.quest_desc: [
+		"In other packs, Create grinds and washes stone into ore. Here the decorative stones, tuff, gravel, red sand and soul sand give no metal or gems, and washing crushed iron gives no redstone."
+		""
+		"Ore comes from Nodes. Create works it, it does not make it."
+	]
+	quest.1AB1839091467C60.quest_subtitle: "What changed here"
+	quest.1AB1839091467C60.title: "No Ore from Stone"
+	quest.1ABADEF3F8C6F9B7.quest_desc: [
+		"The second book holds longer spells and lets you craft the glyphs of the second tier."
+	]
+	quest.1ABADEF3F8C6F9B7.quest_subtitle: "More glyphs, more mana"
+	quest.1ABADEF3F8C6F9B7.title: "Apprentice Spell Book"
+	quest.1ABBD1A211980C9F.quest_desc: [
+		"The &aSAG Mill&r grinds items into dusts and powders, with byproducts. Grinding balls make it better at it."
+	]
+	quest.1ABBD1A211980C9F.quest_subtitle: "Grinding"
+	quest.1ABBD1A211980C9F.title: "SAG Mill"
+	quest.1AEDD5572795EFF4.quest_desc: [
+		"Select a group of blocks with super glue or honey glue, then pull the lever of a &aPhysics Assembler&r: the blocks become a simulated contraption with weight and momentum. Any assembler can take it apart again."
+	]
+	quest.1AEDD5572795EFF4.quest_subtitle: "From blocks to a vehicle"
+	quest.1AEDD5572795EFF4.title: "Physics Assembler"
+	quest.1B3EF43937CA1C2F.quest_desc: [
+		"Iron's spells are not crafted from glyphs: they come on scrolls, found in loot, bought from wizards or made at the scroll forge, and they are inscribed into spell books. Each spell belongs to a school: fire, ice, lightning, holy, ender, blood, evocation, nature."
+		""
+		"With &aArs 'n Spells&r the mana of both magic mods works together."
+	]
+	quest.1B3EF43937CA1C2F.quest_subtitle: "Spells you find"
+	quest.1B3EF43937CA1C2F.title: "&aIron's Spells 'n Spellbooks"
+	quest.1B48C3569C96988C.quest_desc: [
+		"Now and then an Extractor gives a &aNode Fragment&r along with the ore, about once in a hundred cycles. Keep every one: a Stabilizer takes eight, and the first Vein Schema twelve."
+	]
+	quest.1B48C3569C96988C.quest_subtitle: "Rare and needed"
+	quest.1B48C3569C96988C.title: "Node Fragments"
+	quest.1B64D9FD7C7B0C56.quest_desc: [
+		"Destroy the crystals on the pillars, then the dragon. In this pack it also drops a dragon heart for Draconic Evolution."
+	]
+	quest.1B64D9FD7C7B0C56.quest_subtitle: "The old final boss"
+	quest.1B64D9FD7C7B0C56.title: "The Ender Dragon"
+	quest.1B7A9E4280B0DE34.quest_desc: [
+		"Choose the Node for your first field and never put an Extractor on it. Then clear the space around it and build the field where it lies."
+	]
+	quest.1B7A9E4280B0DE34.quest_subtitle: "Leave this one alone"
+	quest.1B7A9E4280B0DE34.title: "An Untouched Node"
+	quest.1B91DAF9B5FEDEED.quest_desc: [
+		"You start inside &6The Last Quarry&r, the last dig of the miners who emptied this world. It is the only place in the Overworld where coal, iron, copper and zinc still form, and even here they are thin."
+		""
+		"This chapter turns that leftover ore into your first &aCreate&r machines, and ends with a tool that points at &6Nodes&r, where everything else comes from."
+	]
+	quest.1B91DAF9B5FEDEED.quest_subtitle: "Where the ore still is"
+	quest.1B91DAF9B5FEDEED.title: "&6The Last Quarry"
+	quest.1BE176AD44C4E909.quest_desc: [
+		"The &aNovice Spell Book&r lets you write spells from glyphs. The Ars Nouveau chapter in the Arcana group walks through it; here it is enough to have one."
+	]
+	quest.1BE176AD44C4E909.quest_subtitle: "Your first spells"
+	quest.1BE176AD44C4E909.title: "A Novice Spell Book"
+	quest.1C081B0E0DC756B2.quest_desc: [
+		"Under a balloon the &aHot Air Burner&r fills it with hot air. More air, more lift."
+	]
+	quest.1C081B0E0DC756B2.quest_subtitle: "Lift on demand"
+	quest.1C081B0E0DC756B2.title: "Hot Air Burner"
+	quest.1C1CED42EE297124.quest_desc: [
+		"Attack speed goes up."
+	]
+	quest.1C1CED42EE297124.quest_subtitle: "Faster attacks"
+	quest.1C1CED42EE297124.title: "Feral Claws"
+	quest.1C2A0BF04A798EF1.quest_desc: [
+		"Put a miner spirit in the &aDimensional Mineshaft&r and it brings up blocks from other worlds. Here that means stone, clay, gravel, glowstone and Otherworld blocks: no ore, no gems."
+	]
+	quest.1C2A0BF04A798EF1.quest_subtitle: "Spirits that mine"
+	quest.1C2A0BF04A798EF1.title: "Dimensional Mineshaft"
+	quest.1C3AC0DE38695F81.quest_desc: [
+		"Hippogryphs nest on mountains. Hatch an egg and you have a flying mount long before you have a dragon."
+	]
+	quest.1C3AC0DE38695F81.quest_subtitle: "A mount with wings"
+	quest.1C3AC0DE38695F81.title: "Hippogryph"
+	quest.1C59A8793E330691.quest_desc: [
+		"Outposts are far apart, and every trip out and back is a trip with full pockets. Backpacks carry more, chests at the Hub hold more, and there are no waystones here: getting around is part of the game."
+	]
+	quest.1C59A8793E330691.quest_subtitle: "Long trips, full bags"
+	quest.1C59A8793E330691.title: "&aStorage \\& Travel"
+	quest.1C7046B6A46286A1.quest_desc: [
+		"Every Dragon Roost hides one elemental Node: fire, ice or lightning, after its dragon. It needs at least a Diamond Drill, and its ore cluster crushes into several kinds of bits."
+		""
+		"You do not have to kill the dragon. Sneak in, build a temporary outpost, or come back better equipped."
+	]
+	quest.1C7046B6A46286A1.quest_subtitle: "Elemental Nodes"
+	quest.1C7046B6A46286A1.title: "Dragon Roosts"
+	quest.1C7DCC1C1EF97FCC.quest_desc: [
+		"A starbuncle carries items between the chests and jars you show it with the dominion wand. Cheap, cute logistics."
+	]
+	quest.1C7DCC1C1EF97FCC.quest_subtitle: "The item courier"
+	quest.1C7DCC1C1EF97FCC.title: "Starbuncle"
+	quest.1C99B62E9F430011.quest_desc: [
+		"Rituals are drawn on the ground in chalk, each pattern a pentacle. White chalk comes first, gold, purple and red follow for the stronger spirits."
+	]
+	quest.1C99B62E9F430011.quest_subtitle: "Drawing pentacles"
+	quest.1C99B62E9F430011.title: "Chalk"
+	quest.1CE2255D9DB0347F.quest_desc: [
+		"A drain in the forge wall pours molten metal out to the casting blocks; the interface lets pipes and hoppers reach the crucible."
+	]
+	quest.1CE2255D9DB0347F.quest_subtitle: "Getting metal out"
+	quest.1CE2255D9DB0347F.title: "Drains and Interfaces"
+	quest.1D5877ADDE5CCD1F.quest_desc: [
+		"Four iron ingots and an andesite alloy. Works every tier-one family, and Diamond Nodes very slowly."
+	]
+	quest.1D5877ADDE5CCD1F.quest_subtitle: "Tier one"
+	quest.1D5877ADDE5CCD1F.title: "Iron Drill"
+	quest.1D63D11C048B05E0.quest_desc: [
+		"Endermen come in many kinds too, from caves to deserts. Pearls are still pearls."
+	]
+	quest.1D63D11C048B05E0.quest_subtitle: "Strangers in every biome"
+	quest.1D63D11C048B05E0.title: "Enderman Overhaul"
+	quest.1D6BF0DA5BC495BE.quest_desc: [
+		"Dig to the centre of a meteorite: the &aMysterious Cube&r there gives the four inscriber presses when you break it. You need them all, and only meteorites have them."
+	]
+	quest.1D6BF0DA5BC495BE.quest_subtitle: "At the heart of a meteorite"
+	quest.1D6BF0DA5BC495BE.title: "The Mysterious Cube"
+	quest.1D6E76F5AF4BA467.quest_desc: [
+		"The apparatus sits on an arcane core, surrounded by pedestals. Put the main item in the apparatus, the rest on the pedestals, and Source from nearby jars does the crafting."
+	]
+	quest.1D6E76F5AF4BA467.quest_subtitle: "Source-powered crafting"
+	quest.1D6E76F5AF4BA467.title: "Enchanting Apparatus"
+	quest.1D877B40310EE70A.quest_desc: [
+		"Some Nodes lie across oceans, on mountain tops or deep in dragon country, where no track will go. &aCreate Aeronautics&r builds airships and ground vehicles from Create parts that move with real physics."
+		""
+		"An airship can carry an Extractor, drills and a power source to a new Node, and bring the bits home. It cannot lift the Node itself."
+	]
+	quest.1D877B40310EE70A.quest_subtitle: "Reaching the far outposts"
+	quest.1D877B40310EE70A.title: "&aCreate Aeronautics"
+	quest.1DC7B5DABCF06277.quest_desc: [
+		"A spout pours fluid into the item under it, a drain empties items into a tank. Bottles, buckets and many recipes go through them."
+	]
+	quest.1DC7B5DABCF06277.quest_subtitle: "Filling and emptying"
+	quest.1DC7B5DABCF06277.title: "Spout and Drain"
+	quest.1E137F897D875E86.quest_desc: [
+		"Around an untouched iron, copper, coal or zinc Node, with brass pillars and twenty-six blocks of its family, the Common schema writes an infinite Node in sixty seconds."
+		""
+		"Infinite Nodes can be picked up and moved: put it at the heart of your Hub."
+	]
+	quest.1E137F897D875E86.quest_subtitle: "Iron, copper, coal or zinc"
+	quest.1E137F897D875E86.title: "An Endless Common Node"
+	quest.1E1ED2803D1D1CBF.quest_desc: [
+		"The Extractor needs rotation where it stands, and there are no wires: build the power next to it. A river or a dug channel with a few water wheels is the cheapest start."
+		""
+		"Slow power still works. The Extractor turns the speed it gets into cycles, so a small wheel means a slow outpost, not a broken one."
+	]
+	quest.1E1ED2803D1D1CBF.quest_subtitle: "Rotation does not travel"
+	quest.1E1ED2803D1D1CBF.title: "Power on Site"
+	quest.1E3CBFC9CE5AEF96.quest_desc: [
+		"The richest Nodes are deep, rare or guarded. This chapter takes you from your first diamond to the Dragon Roosts, where each dragon sits on an elemental Node, and to the meteorites that carry certus quartz."
+	]
+	quest.1E3CBFC9CE5AEF96.quest_subtitle: "Where the best Nodes are"
+	quest.1E3CBFC9CE5AEF96.title: "&6Dragon Country"
+	quest.1EF8439DA1A00CEF.quest_desc: [
+		"Dragonsteel tools and armour beat netherite. The Draconic Vein Schema takes one ingot of each kind."
+	]
+	quest.1EF8439DA1A00CEF.quest_subtitle: "The strongest metal of the myths"
+	quest.1EF8439DA1A00CEF.title: "Dragonsteel"
+	quest.1F638590433D7A19.quest_desc: [
+		"A mechanical bearing turns the structure glued to its face. Windmills work the same way on a windmill bearing."
+	]
+	quest.1F638590433D7A19.quest_subtitle: "Moving structures"
+	quest.1F638590433D7A19.title: "Bearings and Glue"
+	quest.1F670310215F3628.quest_desc: [
+		"A &aWindmill Bearing&r turns the sails glued to it into rotation. Build it high, in open air, and it runs day and night without fuel."
+		""
+		"Speed is free in Create; stress is what costs. An Extractor at full speed, 256 RPM, asks for 8192 stress units, and a full windmill gives about that much."
+	]
+	quest.1F670310215F3628.quest_subtitle: "Power that needs no fuel"
+	quest.1F670310215F3628.title: "Wind for the Outpost"
+	quest.1FFB1B77C2720404.quest_desc: [
+		"At the very bottom of the Overworld and very rare, low in the Nether, and more common in the End. Trace: Draconium Outcrop. Tiny piles of Draconium dust, turned into ingots by a three-step Create chain."
+	]
+	quest.1FFB1B77C2720404.quest_subtitle: "All three dimensions"
+	quest.1FFB1B77C2720404.title: "Draconium"
+	quest.2006BE110A92440E.quest_desc: [
+		"The arcane anvil fits upgrade orbs into gear and combines two scrolls of the same spell into a stronger one."
+	]
+	quest.2006BE110A92440E.quest_subtitle: "Upgrades and combining"
+	quest.2006BE110A92440E.title: "Arcane Anvil"
+	quest.202BEF9AFF120308.quest_desc: [
+		"Fill a repair kit with material and use it on worn gear in the crafting grid. Better kits hold more."
+	]
+	quest.202BEF9AFF120308.quest_subtitle: "Keeping gear alive"
+	quest.202BEF9AFF120308.title: "Repair Kits"
+	quest.2053A67AC19D309C.quest_desc: [
+		"Golem Overhaul adds new golems. The ones that would drop metal or netherite elsewhere do not drop it here."
+	]
+	quest.2053A67AC19D309C.quest_subtitle: "New golems"
+	quest.2053A67AC19D309C.title: "Golem Overhaul"
+	quest.206EF4367B9DF2C1.quest_desc: [
+		"A Gold Node gives four bits a cycle and is slower than the base families. Nine bits press into one raw gold."
+	]
+	quest.206EF4367B9DF2C1.quest_subtitle: "Four at a time"
+	quest.206EF4367B9DF2C1.title: "Gold Bits"
+	quest.208C697C4B087DEC.quest_desc: [
+		"Sprint faster and step up full blocks."
+	]
+	quest.208C697C4B087DEC.quest_subtitle: "Faster on your feet"
+	quest.208C697C4B087DEC.title: "Running Shoes"
+	quest.2108B20164805919.quest_desc: [
+		"Envelope blocks enclose a volume that lifts when it is filled with hot air. The air fills from the top down and must stay inside airtight blocks; blocks inside the balloon take up volume. Dye paints them."
+	]
+	quest.2108B20164805919.quest_subtitle: "A balloon"
+	quest.2108B20164805919.title: "Envelopes"
+	quest.217015FE11ED8C16.quest_desc: [
+		"Tier one: everything an Iron Drill can work. These are the Nodes of your first outposts."
+	]
+	quest.217015FE11ED8C16.quest_subtitle: "Column"
+	quest.217015FE11ED8C16.title: "&6Iron Drill"
+	quest.221B6DA697BB6587.quest_desc: [
+		"Bastions are full of piglins and their treasure. Their chests still hold gold: a lucky find. Piglins here no longer barter quartz or iron nuggets."
+	]
+	quest.221B6DA697BB6587.quest_subtitle: "Piglin fortresses"
+	quest.221B6DA697BB6587.title: "Bastions"
+	quest.221EE64346BD05FA.quest_desc: [
+		"Some chests in dungeons and caves are mimics. Kill one: they always carry an artifact."
+	]
+	quest.221EE64346BD05FA.quest_subtitle: "The chest that bites"
+	quest.221EE64346BD05FA.title: "Mimic"
+	quest.224A10B49981C278.quest_desc: [
+		"Silent Gear's End metal, common in the outer islands. Trace: azure silver Outcrop. Nine bits press into one raw azure silver."
+	]
+	quest.224A10B49981C278.quest_subtitle: "The End"
+	quest.224A10B49981C278.title: "Azure Silver"
+	quest.224EC3BEC45DDF99.quest_desc: [
+		"Pipe liquid Source into an Advanced Extractor on a Gold, Redstone or Lapis Node. Each cycle drinks 50 mB, and the same Node gives 80% more gold, or 60% more redstone and lapis, per minute."
+		""
+		"Without Source those Nodes still work at the old pace. With it, a single outpost does the work of almost two."
+	]
+	quest.224EC3BEC45DDF99.quest_subtitle: "More gold, more redstone, more lapis"
+	quest.224EC3BEC45DDF99.title: "&6Source Is a Bonus"
+	quest.227F405A90D77A45.quest_desc: [
+		"Below height 32 in the Overworld, higher up in the badlands, and as Nether Gold Nodes in the Nether. Trace: gold Outcrop. Four gold bits a cycle; Source makes it faster."
+	]
+	quest.227F405A90D77A45.quest_subtitle: "Lower Overworld, badlands, Nether"
+	quest.227F405A90D77A45.title: "Gold"
+	quest.2282AE2B603F9E85.quest_desc: [
+		"The salvager takes gear apart and gives back some of its parts."
+	]
+	quest.2282AE2B603F9E85.quest_subtitle: "Parts back from old gear"
+	quest.2282AE2B603F9E85.title: "Salvager"
+	quest.22DD75967FEA101F.quest_desc: [
+		"Draconium cores and a nether star make the &aWyvern Core&r, the step into tier two."
+	]
+	quest.22DD75967FEA101F.quest_subtitle: "A nether star at the centre"
+	quest.22DD75967FEA101F.title: "Wyvern Core"
+	quest.22FF6592C8C970F2.quest_desc: [
+		"Arcane essence goes into runes, upgrade orbs, inks and gear. Wizards and loot chests give it."
+	]
+	quest.22FF6592C8C970F2.quest_subtitle: "The base of everything"
+	quest.22FF6592C8C970F2.title: "Arcane Essence"
+	quest.2318D20073269180.quest_desc: [
+		"A library absorbs enchanted books and stores their enchantments as points, to be taken out as books of any level up to its limit."
+	]
+	quest.2318D20073269180.quest_subtitle: "Storing enchantments"
+	quest.2318D20073269180.title: "Library"
+	quest.232E72747D3EEFF6.quest_desc: [
+		"Use it on a Node, then break the Node: it drops with what it had left, ready to be placed elsewhere. Without a Stabilizer a broken Node is lost."
+	]
+	quest.232E72747D3EEFF6.quest_subtitle: "Eight fragments and a nether star"
+	quest.232E72747D3EEFF6.title: "Stabilizer"
+	quest.2392E1EE45AAA43B.quest_desc: [
+		"Mage armour raises your mana and its regeneration, and takes thread upgrades for more."
+	]
+	quest.2392E1EE45AAA43B.quest_subtitle: "Mana and regeneration"
+	quest.2392E1EE45AAA43B.title: "Mage Armour"
+	quest.23959399FEB04E74.quest_desc: [
+		"A &aPropeller Bearing&r spins the propeller in front of it and pushes the contraption. Any structure with at least two sail-like blocks works as a propeller, and more sails give more thrust. Reverse the rotation to reverse the thrust."
+	]
+	quest.23959399FEB04E74.quest_subtitle: "Thrust"
+	quest.23959399FEB04E74.title: "Propellers"
+	quest.23ABDD82B3B8728E.quest_desc: [
+		"Items blown through a fan's stream are processed in bulk: through water they are washed, through lava blasted like in a furnace, through fire smoked, through soul fire haunted."
+	]
+	quest.23ABDD82B3B8728E.quest_subtitle: "Bulk processing in the air"
+	quest.23ABDD82B3B8728E.title: "Encased Fan"
+	quest.23F79316456286F3.quest_desc: [
+		"A steering wheel and a throttle lever let you drive what you built from the seat, instead of switching shafts by hand."
+	]
+	quest.23F79316456286F3.quest_subtitle: "Steering and throttle"
+	quest.23F79316456286F3.title: "At the Helm"
+	quest.23FB5FC21F038EA6.quest_desc: [
+		"Deep and rare. Trace: diamond Outcrop. Diamond bits become diamonds through deployers and superheated compacting. An Iron Drill works it too, slowly, for the first diamonds."
+	]
+	quest.23FB5FC21F038EA6.quest_subtitle: "Deepslate, rare"
+	quest.23FB5FC21F038EA6.title: "Diamond"
+	quest.23FE9795096BB208.quest_desc: [
+		"A mixer over a basin combines ingredients and fluids: brass over heat, and andesite alloy from half the iron."
+	]
+	quest.23FE9795096BB208.quest_subtitle: "Over a basin"
+	quest.23FE9795096BB208.title: "Mechanical Mixer"
+	quest.240D2039EE4602E0.quest_desc: [
+		"Common from just below zero to the hills. Trace: real copper ore. Nine copper bits press into one raw copper."
+	]
+	quest.240D2039EE4602E0.quest_subtitle: "Overworld, mid heights"
+	quest.240D2039EE4602E0.title: "Copper"
+	quest.242E735312F983C9.quest_desc: [
+		"A satchel holds far more than its size suggests."
+	]
+	quest.242E735312F983C9.quest_subtitle: "A bag with a spirit"
+	quest.242E735312F983C9.title: "Surprisingly Substantial Satchel"
+	quest.243A778A6BDD9114.quest_desc: [
+		"Takes a fluid every cycle and works faster. Water speeds up the base families, liquid Source boosts gold, redstone and lapis, lava is required for ancient debris. It draws 64 stress units per RPM."
+	]
+	quest.243A778A6BDD9114.quest_subtitle: "Faster, and it drinks"
+	quest.243A778A6BDD9114.title: "Advanced Extractor"
+	quest.246B1DD7B882C884.quest_desc: [
+		"A &aPackager&r wraps items into an addressed cardboard package. Frogports send packages along chain conveyors and catch them at the other end, so goods find their way across the Hub on their own."
+	]
+	quest.246B1DD7B882C884.quest_subtitle: "Mail for your Hub"
+	quest.246B1DD7B882C884.title: "Packages"
+	quest.24A12BB17B1BD36E.quest_desc: [
+		"In the Nether and the End, ore still forms inside a square of 512 by 512 blocks centred on the spawn coordinates. The Nether keeps its quartz there but loses its gold, ancient debris, crimson iron and Draconium; the End loses its Draconium and azure silver."
+		""
+		"Outside that square both dimensions follow the Overworld rule: Nodes only."
+	]
+	quest.24A12BB17B1BD36E.quest_subtitle: "Same rules, wider square"
+	quest.24A12BB17B1BD36E.title: "The Nether and the End"
+	quest.24AF672FE0FC871A.quest_desc: [
+		"The first generator burns solid fuel into FE. Charcoal from a tree farm keeps it running without touching your coal Nodes."
+	]
+	quest.24AF672FE0FC871A.quest_subtitle: "FE from fuel"
+	quest.24AF672FE0FC871A.title: "Stirling Generator"
+	quest.24D8784C947C9DC8.quest_desc: [
+		"A whirlisprig makes plants around it grow and gives Source from the growth it causes."
+	]
+	quest.24D8784C947C9DC8.quest_subtitle: "The gardener"
+	quest.24D8784C947C9DC8.title: "Whirlisprig"
+	quest.24E6C4F4ED21AB4C.quest_desc: [
+		"Soularium, a soul vial and the &aSoul Binder&r: capture a mob's soul and bind it into items and machines."
+	]
+	quest.24E6C4F4ED21AB4C.quest_subtitle: "Captured mobs"
+	quest.24E6C4F4ED21AB4C.title: "Souls"
+	quest.24FC52C5E4DBD0EB.quest_desc: [
+		"Natural Nodes always run out. The Veinwriter writes an endless one for your network: a &aCompact Crafting&r field around a Node that was never mined, blocks of its family and a &aVein Schema&r."
+		""
+		"The three Vein Schemas build on each other through Create, Ars Nouveau and Occultism, with a boss and the dragons along the way. The Main Questline ends there."
+	]
+	quest.24FC52C5E4DBD0EB.quest_subtitle: "The long goal"
+	quest.24FC52C5E4DBD0EB.title: "Writing New Veins"
+	quest.25E026DB3E971BC8.quest_desc: [
+		"A gyroscopic propeller bearing tries to keep its propeller upright, which keeps a helicopter steady. Facing down, it steadies a top-heavy structure."
+	]
+	quest.25E026DB3E971BC8.quest_subtitle: "For helicopters"
+	quest.25E026DB3E971BC8.title: "Gyroscopic Propeller"
+	quest.25E446739C1526B4.quest_desc: [
+		"Use train casing on the track to make a bogey, build the train on it with controls, and assemble it at a station."
+	]
+	quest.25E446739C1526B4.quest_subtitle: "Station, controls, casing"
+	quest.25E446739C1526B4.title: "A Train"
+	quest.25E584003E3D9904.quest_desc: [
+		"Blueprint paper, crafted from paper, becomes any blueprint. Blueprints are kept; templates, made from a template board, are the cheaper alternative."
+	]
+	quest.25E584003E3D9904.quest_subtitle: "The start of every part"
+	quest.25E584003E3D9904.title: "Blueprint Paper"
+	quest.2690BDAD767A0126.quest_desc: [
+		"Sea serpents hunt in the open ocean. Their scales make tide armour for fighting in water."
+	]
+	quest.2690BDAD767A0126.quest_subtitle: "Scales from the deep"
+	quest.2690BDAD767A0126.title: "Sea Serpent"
+	quest.2699B22A2C782029.quest_desc: [
+		"A cycle at 256 RPM takes between five and ten seconds for most families. At half the speed it takes twice as long, and the stress halves too."
+		""
+		"There is no penalty for slow power: an outpost on a small water wheel gives the same bits per drill, only later."
+	]
+	quest.2699B22A2C782029.quest_subtitle: "Faster spins, sooner bits"
+	quest.2699B22A2C782029.title: "Speed and Cycle Time"
+	quest.26DD598F23A88199.quest_desc: [
+		"The Lightning Node sits in the crackled ground of a lightning dragon roost."
+	]
+	quest.26DD598F23A88199.quest_subtitle: "In a lightning dragon roost"
+	quest.26DD598F23A88199.title: "Lightning Node"
+	quest.2714C91A438D9826.quest_desc: [
+		"The bestiary fills with pages as you add manuscripts found in the world. Read the dragon pages before you go near one."
+	]
+	quest.2714C91A438D9826.quest_subtitle: "Know your enemy"
+	quest.2714C91A438D9826.title: "The Bestiary"
+	quest.2721AAD9A4EF1576.quest_desc: [
+		"With rock cutting wheels and a storage container, a &aBorehead Bearing&r becomes a drill that cuts a wide tunnel and collects what it breaks. The more it breaks at once, the slower it goes."
+		""
+		"It cuts stone, never Nodes."
+	]
+	quest.2721AAD9A4EF1576.quest_subtitle: "A tunnel boring machine"
+	quest.2721AAD9A4EF1576.title: "Borehead"
+	quest.273648DBBEF71A1C.quest_desc: [
+		"Sourcelinks fill nearby jars: the agronomic one from growing crops, the volcanic one from burning wood, the mycelial one from food, the vitalic one from animals and mobs, the alchemical one from potions."
+		""
+		"An agronomic sourcelink next to a farm you already run is the easiest start."
+	]
+	quest.273648DBBEF71A1C.quest_subtitle: "Five ways to feed the jars"
+	quest.273648DBBEF71A1C.title: "Making Source"
+	quest.275000E7B8EE16A5.quest_desc: [
+		"With patterns, providers and a CPU, the terminal crafts on request: ask for a precision mechanism and the network does the rest, as long as the raw bits are in storage."
+	]
+	quest.275000E7B8EE16A5.quest_subtitle: "Ask, and it is made"
+	quest.275000E7B8EE16A5.title: "&6Autocrafting"
+	quest.278B7D940577F300.quest_desc: [
+		"The magic mirror takes you back to your respawn point: the bed at your Hub."
+	]
+	quest.278B7D940577F300.quest_subtitle: "Home in a flash"
+	quest.278B7D940577F300.title: "Magic Mirror"
+	quest.28116E5D97719748.quest_desc: [
+		"Gold, Redstone and Lapis Nodes work with a plain Extractor. Pipe &6Source&r as a liquid into an &aAdvanced Extractor&r instead and the same Nodes give more, faster: 80% more gold and 60% more redstone and lapis per minute."
+		""
+		"&aStarbuncleMania&r turns Source into a fluid you can store and pipe. Each cycle drinks 50 mB."
+	]
+	quest.28116E5D97719748.quest_subtitle: "A boost, not a gate"
+	quest.28116E5D97719748.title: "&6Source Is a Bonus"
+	quest.28679E6BC8DF0415.quest_desc: [
+		"Caves and deep Node shafts stay bright."
+	]
+	quest.28679E6BC8DF0415.quest_subtitle: "See in the dark"
+	quest.28679E6BC8DF0415.title: "Night Vision Goggles"
+	quest.2868CC5CD800E363.quest_desc: [
+		"Infinite Nodes never empty. They are written by a Vein Schema in a Compact Crafting field, as the Veinwriter chapter of the Main Questline explains, and unlike natural Nodes they can be picked up and moved."
+	]
+	quest.2868CC5CD800E363.quest_subtitle: "The end of depletion"
+	quest.2868CC5CD800E363.title: "&6Infinite Nodes"
+	quest.286E71847BD3621D.quest_desc: [
+		"Pixies live in mushroom houses and steal what you drop. Their dust is a reagent."
+	]
+	quest.286E71847BD3621D.quest_subtitle: "Small thieves"
+	quest.286E71847BD3621D.title: "Pixies"
+	quest.287C51290A82D487.quest_desc: [
+		"Called with burning ashes on the altar of its arena. Its ignitium ingots go into the Common Vein Schema; it can be called again."
+	]
+	quest.287C51290A82D487.quest_subtitle: "The Burning Arena, in the Nether"
+	quest.287C51290A82D487.title: "Ignis"
+	quest.28ADF7B023180415.quest_desc: [
+		"Wild crops grow in the world: harvest them for seeds. Rice grows in shallow water."
+	]
+	quest.28ADF7B023180415.quest_subtitle: "Tomato, cabbage, onion, rice"
+	quest.28ADF7B023180415.title: "New Crops"
+	quest.28D36C6AB90A6B87.quest_desc: [
+		"The weakest spirits, foliots, are bound first. They carry items, tidy up and are the first workers of a ritual base."
+	]
+	quest.28D36C6AB90A6B87.quest_subtitle: "Your first spirit"
+	quest.28D36C6AB90A6B87.title: "A Foliot"
+	quest.28DB65364C0FC0AB.quest_desc: [
+		"A controller links the sophisticated storage around it, through storage connectors, into one inventory you can open from one place."
+	]
+	quest.28DB65364C0FC0AB.quest_subtitle: "One face for many chests"
+	quest.28DB65364C0FC0AB.title: "Storage Controller"
+	quest.292C12894DE1E924.quest_desc: [
+		"The Ender Dragon drops a &aDragon Heart&r when it dies. Respawn it with end crystals for another."
+	]
+	quest.292C12894DE1E924.quest_subtitle: "From the Ender Dragon"
+	quest.292C12894DE1E924.title: "Dragon Heart"
+	quest.29365D7C4E89FA41.quest_desc: [
+		"Choose the item type, then each module and its material in the workbench screen. The preview shows the stats before you craft."
+	]
+	quest.29365D7C4E89FA41.quest_subtitle: "Where everything is built"
+	quest.29365D7C4E89FA41.title: "Modular Workbench"
+	quest.295DEC2122025E15.quest_desc: [
+		"Iron, copper, gold and redstone from your Nodes become the three working alloys: conductive for conduits, energetic for power, redstone for circuits."
+	]
+	quest.295DEC2122025E15.quest_subtitle: "Conductive, energetic, redstone"
+	quest.295DEC2122025E15.title: "The First Alloys"
+	quest.297273576661F766.quest_desc: [
+		"Four echo shards go into each Common Vein Schema. They are found only in the chests of the ancient cities, deep under the Overworld."
+	]
+	quest.297273576661F766.quest_subtitle: "From the ancient cities"
+	quest.297273576661F766.title: "Echo Shards"
+	quest.297575EFB70879D7.quest_desc: [
+		"Hearty meals give Nourishment, which stops hunger from draining while you are fed, or Comfort, which helps you heal."
+	]
+	quest.297575EFB70879D7.quest_subtitle: "Nourishment and comfort"
+	quest.297575EFB70879D7.title: "A Proper Meal"
+	quest.29925DF1061CA296.quest_desc: [
+		"Pick a blade, a guard and a handle. Heavier blades hit harder and swing slower."
+	]
+	quest.29925DF1061CA296.quest_subtitle: "Sword, longsword, katana"
+	quest.29925DF1061CA296.title: "A Blade"
+	quest.299D9AC686FCA584.quest_desc: [
+		"Mithril comes only from Mithril Nodes, close to bedrock, with a Diamond Drill. The best spell books and wizard gear want it."
+	]
+	quest.299D9AC686FCA584.quest_subtitle: "From the deepest Nodes"
+	quest.299D9AC686FCA584.title: "Mithril"
+	quest.2A00A9B68BB26152.quest_desc: [
+		"Djinn need stronger chalk and bigger offerings, and do bigger work: crafting, transporting, mining in the Mineshaft."
+	]
+	quest.2A00A9B68BB26152.quest_subtitle: "Stronger spirits"
+	quest.2A00A9B68BB26152.title: "A Djinni"
+	quest.2A25D5F741E34C3F.quest_desc: [
+		"&aSilent Gear&r builds tools, weapons and armour from parts, and every part takes the traits of its material. Two pickaxes of different metals are two different tools."
+		""
+		"There are no starter blueprints here: you make your own from blueprint paper."
+	]
+	quest.2A25D5F741E34C3F.quest_subtitle: "Every material matters"
+	quest.2A25D5F741E34C3F.title: "&aSilent Gear"
+	quest.2A3BD9B8A67F6498.quest_desc: [
+		"Diamond Nodes want a Diamond Drill, which costs three diamonds. To get them, put an &aIron Drill&r on a Diamond Node: it brings up one diamond bit every 20 seconds at 256 RPM and breaks after 15 cycles."
+		""
+		"Nine bits make a diamond through Create ReAutomated's own chain, so two Iron Drills pay for your first Diamond Drill."
+	]
+	quest.2A3BD9B8A67F6498.quest_subtitle: "Iron Drill, Diamond Node"
+	quest.2A3BD9B8A67F6498.title: "First Diamonds"
+	quest.2A658249045CE3DC.quest_desc: [
+		"Every Node you work becomes an outpost, and every outpost a node of your network. The place where all of it comes back, smelted, sorted and stored, is your &6Hub&r."
+		""
+		"Start it wherever you like, in the quarry or beside it. It will grow with every chapter."
+	]
+	quest.2A658249045CE3DC.quest_subtitle: "Bring it home"
+	quest.2A658249045CE3DC.title: "&6The Hub"
+	quest.2A952FA326B9B22C.quest_desc: [
+		"From the bottom of the world up to the low hills. Trace: real zinc ore. Nine zinc bits press into one raw zinc, for brass."
+	]
+	quest.2A952FA326B9B22C.quest_subtitle: "Overworld, deep to mid"
+	quest.2A952FA326B9B22C.title: "Zinc"
+	quest.2B083EA4AA671C1D.quest_desc: [
+		"Gold Nodes lie in the lower half of the Overworld, and the badlands hold extra ones higher up. Their Traces are gold Outcrops."
+		""
+		"An &aIron Drill&r is enough for them. Find one and look at it."
+	]
+	quest.2B083EA4AA671C1D.quest_subtitle: "Richest in the badlands"
+	quest.2B083EA4AA671C1D.title: "Gold Under the Hills"
+	quest.2B29B8A53C66AFF1.quest_desc: [
+		"Certus Nodes are never found: you make them from a quartz block, a Growth Matrix and charged certus. Damaged, Chipped and Flawed, each richer than the last."
+	]
+	quest.2B29B8A53C66AFF1.quest_subtitle: "Made from a meteorite"
+	quest.2B29B8A53C66AFF1.title: "Certus"
+	quest.2BB213B99893AB01.quest_desc: [
+		"Metal poured onto the table takes the shape of the mould on it; poured into the basin it becomes a block."
+	]
+	quest.2BB213B99893AB01.quest_subtitle: "Ingots, plates, blocks"
+	quest.2BB213B99893AB01.title: "Casting Table and Basin"
+	quest.2BF41E04ACD9744E.quest_desc: [
+		"Carry two drills when you leave home. A drill that breaks far from the Hub ends the trip."
+	]
+	quest.2BF41E04ACD9744E.quest_subtitle: "Before you walk out"
+	quest.2BF41E04ACD9744E.title: "Spare Drills"
+	quest.2C5CC1DD7FE7B340.quest_desc: [
+		"&aArs Technica&r ties Ars to Create: technomancer gear, the runic spanner, and glyphs that press, superheat or polish items the way Create machines do."
+	]
+	quest.2C5CC1DD7FE7B340.quest_subtitle: "Magic meets machines"
+	quest.2C5CC1DD7FE7B340.title: "Ars Technica"
+	quest.2C71A9E82271E70B.quest_desc: [
+		"A &aSource Jar&r stores Source and hands it to the magic blocks around it. Keep a few close to whatever needs Source."
+	]
+	quest.2C71A9E82271E70B.quest_subtitle: "Storing magic"
+	quest.2C71A9E82271E70B.title: "A Source Jar"
+	quest.2C95297540F33B19.quest_desc: [
+		"One in every lightning dragon roost, no Trace. Diamond Drill or better. Charged ore clusters, crushed into several kinds of bits."
+	]
+	quest.2C95297540F33B19.quest_subtitle: "Lightning dragon roosts"
+	quest.2C95297540F33B19.title: "Lightning"
+	quest.2CAA234DB8956737.quest_desc: [
+		"Place the ashes on the Altar of Fire in the Burning Arena and Ignis rises. Each kill drops three ignitium ingots, enough for three Common Vein Schemas, and you can call it again."
+		""
+		"&cDo not break the altar.&r It drops nothing and cannot be replaced."
+	]
+	quest.2CAA234DB8956737.quest_subtitle: "The fire under the Nether"
+	quest.2CAA234DB8956737.title: "Ignis"
+	quest.2D10A4DD9E18C8A5.quest_desc: [
+		"A scroll casts its spell once. Read what it holds, then decide: use it, or keep it for a spell book."
+	]
+	quest.2D10A4DD9E18C8A5.quest_subtitle: "Your first spell"
+	quest.2D10A4DD9E18C8A5.title: "A Scroll"
+	quest.2D711FFDB14EA8F2.quest_desc: [
+		"The most common Node of the Nether, at every height. Trace: quartz Outcrop. Quartz bits compact into quartz over heat."
+	]
+	quest.2D711FFDB14EA8F2.quest_subtitle: "Nether, common"
+	quest.2D711FFDB14EA8F2.title: "Nether Quartz"
+	quest.2D8F3431A76F3D4E.quest_desc: [
+		"The wrench rotates Create blocks and picks them up instantly. It needs a golden sheet, so it comes after your first Gold Node."
+	]
+	quest.2D8F3431A76F3D4E.quest_subtitle: "After your first gold"
+	quest.2D8F3431A76F3D4E.title: "Wrench"
+	quest.2D9DD906A66336BB.quest_desc: [
+		"A &aDeployer&r uses the item it holds, like a player would. Lines of deployers over a belt run sequenced assembly: precision mechanisms, unbaked diamonds and more."
+	]
+	quest.2D9DD906A66336BB.quest_subtitle: "A mechanical hand"
+	quest.2D9DD906A66336BB.title: "Deployer"
+	quest.2DA7839E39C17704.quest_desc: [
+		"Tools work the same way: the head material decides what it can mine and how fast."
+	]
+	quest.2DA7839E39C17704.quest_subtitle: "Pickaxe, axe, mattock"
+	quest.2DA7839E39C17704.title: "A Tool"
+	quest.2DAAFEDBF04118AD.quest_desc: [
+		"Draconic tools and armour hold more energy and more modules than Wyvern ones."
+	]
+	quest.2DAAFEDBF04118AD.quest_subtitle: "Tier three"
+	quest.2DAAFEDBF04118AD.title: "Draconic Gear"
+	quest.2E84AFF549EE062C.quest_desc: [
+		"Far out in the End, on a chaos island, the Chaos Guardian waits. It is the hardest fight in the pack, and it drops the shards of the last tier."
+	]
+	quest.2E84AFF549EE062C.quest_subtitle: "From the Chaos Guardian"
+	quest.2E84AFF549EE062C.title: "Chaos Shards"
+	quest.2F2C33DFBCB65874.quest_desc: [
+		"With a captured soul, the powered spawner makes copies of a mob. The loot rules of this world still apply: iron golems drop no iron, witches no redstone."
+	]
+	quest.2F2C33DFBCB65874.quest_subtitle: "Mobs on demand"
+	quest.2F2C33DFBCB65874.title: "Powered Spawner"
+	quest.2F5316F065A4619E.quest_desc: [
+		"The cooking pot cooks soups, stews and meals over a heat source below it: a campfire, a fire or a stove."
+	]
+	quest.2F5316F065A4619E.quest_subtitle: "Over a fire"
+	quest.2F5316F065A4619E.title: "Cooking Pot"
+	quest.2F6E99C8021E9547.quest_desc: [
+		"Chaos shards and awakened cores make the &aChaotic Core&r, the heart of chaotic tools and the largest energy cores."
+	]
+	quest.2F6E99C8021E9547.quest_subtitle: "The top of the tree"
+	quest.2F6E99C8021E9547.title: "&6Chaotic Core"
+	quest.2F82733A772C421F.quest_desc: [
+		"Afrits need more chalk colours and often a sacrifice. They are the last step before the marid."
+	]
+	quest.2F82733A772C421F.quest_subtitle: "Fire spirits"
+	quest.2F82733A772C421F.title: "An Afrit"
+	quest.2FB4FA4251C299FB.quest_desc: [
+		"Lapis Nodes lie below sea level, most of them around the deepslate line. Nine lapis bits press into one lapis lazuli, for enchanting and for the magic that comes later."
+	]
+	quest.2FB4FA4251C299FB.quest_subtitle: "Bits of blue"
+	quest.2FB4FA4251C299FB.title: "Lapis"
+	quest.2FC00F951778BFCB.quest_desc: [
+		"Drills break blocks, harvesters reap crops, ploughs till. A moving contraption full of them clears a hillside or a field."
+		""
+		"They cannot break Nodes, and contraptions cannot move them."
+	]
+	quest.2FC00F951778BFCB.quest_subtitle: "Tools on contraptions"
+	quest.2FC00F951778BFCB.title: "Drills and Harvesters"
+	quest.307A6631CA77A8EC.quest_desc: [
+		"Place an item on the board and use a knife or another tool on it: meat into cuts, logs into bark, cakes into slices."
+	]
+	quest.307A6631CA77A8EC.quest_subtitle: "Slices and cuts"
+	quest.307A6631CA77A8EC.title: "Cutting Board"
+	quest.30991744DEB0CF67.quest_desc: [
+		"The other half of a Stabilizer is a nether star, and only the Wither drops one."
+	]
+	quest.30991744DEB0CF67.quest_subtitle: "From the Wither"
+	quest.30991744DEB0CF67.title: "A Nether Star"
+	quest.30B9C9F85A22BA3F.quest_desc: [
+		"Diamond, emerald, sapphire, mithril, crimson iron, azure silver, Draconium, ancient debris, the three elements and Certus: the Draconic schema writes any of them into an endless Node."
+		""
+		"This is where the Main Questline ends. Your network can now feed itself, one endless Node at a time."
+	]
+	quest.30B9C9F85A22BA3F.quest_subtitle: "A vein that never ends"
+	quest.30B9C9F85A22BA3F.title: "&6Endless"
+	quest.30C7DE497188CCCC.quest_desc: [
+		"Two interfaces facing each other move items between a moving contraption and a stationary inventory: how a train unloads at the Hub."
+	]
+	quest.30C7DE497188CCCC.quest_subtitle: "Loading on the move"
+	quest.30C7DE497188CCCC.title: "Portable Storage Interface"
+	quest.30DCCE4FE62B0A47.quest_desc: [
+		"The Ice Node sits in the frozen ground of an ice dragon roost."
+	]
+	quest.30DCCE4FE62B0A47.quest_subtitle: "In an ice dragon roost"
+	quest.30DCCE4FE62B0A47.title: "Ice Node"
+	quest.314BF6E1B0DDA242.quest_desc: [
+		"With Amplified Nether, the caverns are huge and the lava seas deep. Bring fire resistance and a way to cross gaps."
+	]
+	quest.314BF6E1B0DDA242.quest_subtitle: "Taller than you remember"
+	quest.314BF6E1B0DDA242.title: "The Nether"
+	quest.323956033384E386.quest_desc: [
+		"Save a structure as a schematic, write it at the table, and the schematicannon builds it from your materials. Perfect for an outpost layout you will build twenty times."
+	]
+	quest.323956033384E386.quest_subtitle: "Build once, copy everywhere"
+	quest.323956033384E386.title: "Schematics"
+	quest.328ECB90F9052118.quest_desc: [
+		"Crystals carry FE across the Hub without cables, linked with the crystal binder."
+	]
+	quest.328ECB90F9052118.quest_subtitle: "Wireless power lines"
+	quest.328ECB90F9052118.title: "Energy Crystals"
+	quest.32CBBA6CC8B5F25D.quest_desc: [
+		"Silent Gear's Nether metal, in netherrack and blackstone. Trace: crimson iron Outcrop. Nine bits press into one raw crimson iron."
+	]
+	quest.32CBBA6CC8B5F25D.quest_subtitle: "Nether, common"
+	quest.32CBBA6CC8B5F25D.title: "Crimson Iron"
+	quest.3378E806B4502763.quest_desc: [
+		"&aArs Énergistique&r stores Source on ME cells and lets the network feed it to jars and magic blocks through a source acceptor. Your Source supply joins the rest of the Hub."
+	]
+	quest.3378E806B4502763.quest_subtitle: "Source on the network"
+	quest.3378E806B4502763.title: "Ars Énergistique"
+	quest.337A0932EBB76C72.quest_desc: [
+		"Ignited Berserkers walk every Nether fortress and drop Dying Embers. Four embers make the &aBurning Ashes&r that call Ignis."
+	]
+	quest.337A0932EBB76C72.quest_subtitle: "Embers from the fortresses"
+	quest.337A0932EBB76C72.title: "Burning Ashes"
+	quest.33AF9E05A578FC51.quest_desc: [
+		"Stay under water far longer."
+	]
+	quest.33AF9E05A578FC51.quest_subtitle: "Breathe under water"
+	quest.33AF9E05A578FC51.title: "Snorkel"
+	quest.33B0EE05A2F4E780.quest_desc: [
+		"Stock links connect packagers into one network, and a stock ticker shows everything in it. Order what you need and the packages come to you."
+	]
+	quest.33B0EE05A2F4E780.quest_subtitle: "Ask, and it arrives"
+	quest.33B0EE05A2F4E780.title: "Stock Keeping"
+	quest.33D223F0941B0FCB.quest_desc: [
+		"Brass tunnels split a belt's items evenly across several belts; a smart chute lets only filtered items through."
+	]
+	quest.33D223F0941B0FCB.quest_subtitle: "Sorting and splitting"
+	quest.33D223F0941B0FCB.title: "Brass Logistics"
+	quest.33DB85E08D0CAB58.quest_desc: [
+		"Archwood trees grow in their own forests, in four colours. Their planks build most of the early magic blocks."
+	]
+	quest.33DB85E08D0CAB58.quest_subtitle: "Trees full of colour"
+	quest.33DB85E08D0CAB58.title: "Archwood"
+	quest.33E43FD636AA61FF.quest_desc: [
+		"A &aGearbox&r turns rotation through a corner. A large cogwheel meshed with a small one doubles or halves the speed; the faster a machine turns, the more stress it draws."
+	]
+	quest.33E43FD636AA61FF.quest_subtitle: "Turning corners and speeds"
+	quest.33E43FD636AA61FF.title: "Gears"
+	quest.33F4B970A76E6BEF.quest_desc: [
+		"A storage controller holds items in a pocket dimension, made bigger by stabilizers around it. A spirit-run alternative to an ME network."
+	]
+	quest.33F4B970A76E6BEF.quest_subtitle: "A pocket of space"
+	quest.33F4B970A76E6BEF.title: "Dimensional Storage"
+	quest.34529D5C926622F6.quest_desc: [
+		"Food is the one resource this world gives freely: crops, animals and fish grow back. &aFarmer's Delight&r turns them into meals that fill you longer and give small effects."
+	]
+	quest.34529D5C926622F6.quest_subtitle: "Eating well on long trips"
+	quest.34529D5C926622F6.title: "&aFood"
+	quest.345550511BBA3D81.quest_desc: [
+		"&aArtifacts&r and &aRelics&r are worn items with special powers. You do not craft them: they wait in structure chests, in archaeology and in the mimics that pretend to be chests."
+		""
+		"Relics level up as you use them. With &aReliquified Artifacts&r so do artifacts, and Reliquified Ars Nouveau does the same for the trinkets of Ars."
+	]
+	quest.345550511BBA3D81.quest_subtitle: "Found, never crafted"
+	quest.345550511BBA3D81.title: "&aArtifacts \\& Relics"
+	quest.34A9850D43489D24.quest_desc: [
+		"The crafter runs one crafting-table recipe forever, fed by conduits."
+	]
+	quest.34A9850D43489D24.quest_subtitle: "Automatic crafting"
+	quest.34A9850D43489D24.title: "Crafter"
+	quest.3569AA19AEBA00C6.quest_desc: [
+		"From here on, every resource you need sits in a Node somewhere out in the world. Each one becomes an outpost: an Extractor, a drill, a power source and a way to get the ore back to the &6Hub&r."
+		""
+		"This chapter gives your outposts real power and opens the three families that the quarry never had: gold, redstone and lapis."
+	]
+	quest.3569AA19AEBA00C6.quest_subtitle: "One Node, one outpost"
+	quest.3569AA19AEBA00C6.title: "&6Outposts"
+	quest.357C9204FAD97F17.quest_desc: [
+		"Mechanical pistons push and pull glued structures along a line; gantries carry them along a shaft."
+	]
+	quest.357C9204FAD97F17.quest_subtitle: "Moving in lines"
+	quest.357C9204FAD97F17.title: "Pistons and Gantries"
+	quest.35AE96063D8CB8DA.quest_desc: [
+		"The &aEnchanting Apparatus&r sits on an arcane core and pulls items from the pedestals around it, paying in Source from nearby jars."
+	]
+	quest.35AE96063D8CB8DA.quest_subtitle: "Ars Nouveau crafting"
+	quest.35AE96063D8CB8DA.title: "The Enchanting Apparatus"
+	quest.36D97F92424C5859.quest_desc: [
+		"Young dragons grow on meat and dragon meal. The dragon horn carries a dragon as an item; the flute and staff give it orders."
+	]
+	quest.36D97F92424C5859.quest_subtitle: "Feed it, command it"
+	quest.36D97F92424C5859.title: "Raising a Dragon"
+	quest.372FFB32E0549672.quest_desc: [
+		"Each cycle takes durability from the drill, more on the rarer families. A drill that runs out breaks and the Extractor stops. Keep spares close, or feed new drills in automatically."
+	]
+	quest.372FFB32E0549672.quest_subtitle: "Every cycle costs"
+	quest.372FFB32E0549672.title: "Drill Wear"
+	quest.373B6FBBBEE6B636.quest_desc: [
+		"A &aPrecision Mechanism&r is built on a golden sheet carried along a belt, where deployers add its parts step after step; some attempts end as scrap. It goes into the Advanced Extractor, the Diamond Drill and most late machines."
+		""
+		"With brass, gold and steam in hand, the next chapter opens magic and the Advanced Extractor."
+	]
+	quest.373B6FBBBEE6B636.quest_subtitle: "Brass, gold and patience"
+	quest.373B6FBBBEE6B636.title: "&6Precision"
+	quest.3772121706E2AAE5.quest_desc: [
+		"Fed with water, an Advanced Extractor works iron, copper and zinc Nodes about a quarter faster. A pump on a river or an endless water source keeps it going."
+	]
+	quest.3772121706E2AAE5.quest_subtitle: "For the base families"
+	quest.3772121706E2AAE5.title: "Water Is Enough"
+	quest.378E6717F60944D1.quest_desc: [
+		"The golden bowl in the middle of the pentacle starts the ritual; plain bowls around it hold the ingredients."
+	]
+	quest.378E6717F60944D1.quest_subtitle: "Where rituals happen"
+	quest.378E6717F60944D1.title: "Sacrificial Bowls"
+	quest.37DFA9451B44519C.quest_desc: [
+		"Fire, ice and lightning dragons roam this world, from hatchlings to giants that burn forests. Around them live the creatures of old myths: cyclopes, sea serpents, hydras, gorgons, trolls and more."
+		""
+		"Every Dragon Roost sits on an elemental Node, and the last Vein Schema needs all three dragons."
+	]
+	quest.37DFA9451B44519C.quest_subtitle: "The world has dragons"
+	quest.37DFA9451B44519C.title: "&aIce and Fire"
+	quest.385055027BA63774.quest_desc: [
+		"Mostly around the deepslate line, some buried deeper. Trace: lapis Outcrop. Nine lapis bits press into one lapis; Source makes it faster."
+	]
+	quest.385055027BA63774.quest_subtitle: "Overworld, below sea level"
+	quest.385055027BA63774.title: "Lapis"
+	quest.3874BEA910D7EE63.quest_desc: [
+		"Levitite blend, poured into a mould and heated, crystallises into &aLevitite&r. Enough of it keeps a contraption afloat, but it cannot climb on Levitite alone: it still needs balloons or propellers."
+		""
+		"Once it has set, Levitite cannot be collected again."
+	]
+	quest.3874BEA910D7EE63.quest_subtitle: "Crystal that floats"
+	quest.3874BEA910D7EE63.title: "Levitite"
+	quest.38C5151B51830E03.quest_desc: [
+		"One in every fire dragon roost, no Trace. Diamond Drill or better. Scorched ore clusters, crushed into several kinds of bits."
+	]
+	quest.38C5151B51830E03.quest_subtitle: "Fire dragon roosts"
+	quest.38C5151B51830E03.title: "Fire"
+	quest.391FADC6DD960294.quest_desc: [
+		"Only in mountain biomes, at any height. Trace: emerald Outcrop. Two emerald bits a cycle, nine to one emerald."
+	]
+	quest.391FADC6DD960294.quest_subtitle: "Mountains only"
+	quest.391FADC6DD960294.title: "Emerald"
+	quest.39B273E848996DB6.quest_desc: [
+		"A &6Trace&r is a small patch of ore-like blocks near the surface. A Node lies below it: dig down and look."
+		""
+		"For coal, iron, copper and zinc a Trace is real ore. For every other family it is an &6Outcrop&r, the ore under a cracked crust, and it drops only one or two bits, even with Silk Touch."
+	]
+	quest.39B273E848996DB6.quest_subtitle: "Signs on the surface"
+	quest.39B273E848996DB6.title: "Traces and Outcrops"
+	quest.3AAEB32A6461858B.quest_desc: [
+		"Places blocks from your inventory in lines, walls and surfaces at once."
+	]
+	quest.3AAEB32A6461858B.quest_subtitle: "Lines and walls"
+	quest.3AAEB32A6461858B.title: "Building Gadget"
+	quest.3AFAC4DB9017C217.quest_desc: [
+		"A Diamond Drill and a netherite ingot at a smithing table. Works Draconium, and every lower family."
+	]
+	quest.3AFAC4DB9017C217.quest_subtitle: "Tier three"
+	quest.3AFAC4DB9017C217.title: "Netherite Drill"
+	quest.3C13F844BA21B820.quest_desc: [
+		"&aDraconic Evolution&r stores enormous amounts of FE and builds the strongest tools in the pack. Everything in it starts from Draconium, which in this world comes only from Draconium Nodes and a Netherite Drill."
+	]
+	quest.3C13F844BA21B820.quest_subtitle: "The end of the power curve"
+	quest.3C13F844BA21B820.title: "&aDraconic Evolution"
+	quest.3C8B59A2E6C633E6.quest_desc: [
+		"The queen of the storm, in a temple city by the sea."
+	]
+	quest.3C8B59A2E6C633E6.quest_subtitle: "A storm over the sea"
+	quest.3C8B59A2E6C633E6.title: "Scylla"
+	quest.3CAB832C923566A4.quest_desc: [
+		"Eight Node Fragments, collected from your outposts over many hours, go into a Stabilizer."
+	]
+	quest.3CAB832C923566A4.quest_subtitle: "Saved one by one"
+	quest.3CAB832C923566A4.title: "Eight Fragments"
+	quest.3CB27CE024720AD5.quest_desc: [
+		"Ender pearls give the pulsating and vibrant alloys, for travel, the best panels and the top machines."
+	]
+	quest.3CB27CE024720AD5.quest_subtitle: "Pearls in the metal"
+	quest.3CB27CE024720AD5.title: "Ender Alloys"
+	quest.3CBA5736A639B78B.quest_desc: [
+		"A powered &aCharger&r turns a certus crystal into a &aCharged Certus Quartz Crystal&r. Charged crystals grow Certus Nodes and make fluix."
+	]
+	quest.3CBA5736A639B78B.quest_subtitle: "Charged certus"
+	quest.3CBA5736A639B78B.title: "Charger"
+	quest.3D1F0202D3D9AC77.quest_desc: [
+		"A shaft, an andesite casing and a block of iron make a &aMechanical Press&r; five alloy make a &aBasin&r. Put the basin under a turning press and it squeezes what you drop in: nine bits come out as one raw ore."
+		""
+		"That block of iron is nine quarry ingots, the dearest part of this chapter. It pays for itself."
+	]
+	quest.3D1F0202D3D9AC77.quest_subtitle: "Nine bits, one ore"
+	quest.3D1F0202D3D9AC77.title: "Press and Basin"
+	quest.3DD8BCA529C6D358.quest_desc: [
+		"Storage cells hold items as data, by number of types and total bytes; a &aDrive&r holds ten cells on the network. Bigger cells come from bigger cell components."
+	]
+	quest.3DD8BCA529C6D358.quest_subtitle: "Where items live"
+	quest.3DD8BCA529C6D358.title: "Drive and Cells"
+	quest.3F34FA3FE646EAC2.quest_desc: [
+		"Nodes you will not find by their Traces: the elemental Nodes under the dragons, and the Certus Nodes you build."
+	]
+	quest.3F34FA3FE646EAC2.quest_subtitle: "Column"
+	quest.3F34FA3FE646EAC2.title: "&6Roosts and Made Nodes"
+	quest.3FD5F6CBD22FFEAC.quest_desc: [
+		"The alloy forge melts its metals into alloys stronger than any of them."
+	]
+	quest.3FD5F6CBD22FFEAC.quest_subtitle: "Silent Gear alloys"
+	quest.3FD5F6CBD22FFEAC.title: "Alloy Forge"
+	quest.3FD6D119FFD69E7C.quest_desc: [
+		"Cast iron is the forge's own iron alloy, and what cast iron moulds are made of."
+	]
+	quest.3FD6D119FFD69E7C.quest_subtitle: "The first alloy"
+	quest.3FD6D119FFD69E7C.title: "Cast Iron"
+	quest.3FE66342C645AA64.quest_desc: [
+		"The printer copies written and enchanted books, paid in ink and experience."
+	]
+	quest.3FE66342C645AA64.quest_subtitle: "Copies of books"
+	quest.3FE66342C645AA64.title: "Printer"
+	quest.3FFBD4D1CF99FA11.quest_desc: [
+		"An arm moves items between the inputs and outputs you select for it, within reach. It feeds machines that belts cannot reach."
+	]
+	quest.3FFBD4D1CF99FA11.quest_subtitle: "Pick and place"
+	quest.3FFBD4D1CF99FA11.title: "Mechanical Arm"
+	quest.4056509D9518AA4D.quest_desc: [
+		"A knife harvests straw from grass and cuts food on the cutting board."
+	]
+	quest.4056509D9518AA4D.quest_subtitle: "Cutting things up"
+	quest.4056509D9518AA4D.title: "A Knife"
+	quest.40DC01E8174B4862.quest_desc: [
+		"Upgrade orbs raise mana, lower cooldowns or strengthen one school on the armour or book they are fitted to."
+	]
+	quest.40DC01E8174B4862.quest_subtitle: "More mana, faster spells"
+	quest.40DC01E8174B4862.title: "Upgrade Orbs"
+	quest.40DF7627FD9B18ED.quest_desc: [
+		"Two copper ingots and an amethyst shard make a &aSpyglass&r. Amethyst shards come from geodes underground."
+		""
+		"You will not look through it much. It goes into the tool that ends this chapter."
+	]
+	quest.40DF7627FD9B18ED.quest_subtitle: "Copper and amethyst"
+	quest.40DF7627FD9B18ED.title: "A Spyglass"
+	quest.411EA9D717AC886C.quest_desc: [
+		"Glyphs are crafted at the &aScribe's Table&r from the items each one lists. Put your book on the table to add the glyphs you have made."
+	]
+	quest.411EA9D717AC886C.quest_subtitle: "Where glyphs are made"
+	quest.411EA9D717AC886C.title: "Scribe's Table"
+	quest.419CBA60020A7C68.quest_desc: [
+		"A powered clutch cuts the rotation; a powered gearshift reverses it. The simplest way to switch an outpost on and off."
+	]
+	quest.419CBA60020A7C68.quest_subtitle: "Redstone control"
+	quest.419CBA60020A7C68.title: "Clutch and Gearshift"
+	quest.42B9301EC3861306.quest_desc: [
+		"Gold from your Nodes buys more spell slots."
+	]
+	quest.42B9301EC3861306.quest_subtitle: "More slots"
+	quest.42B9301EC3861306.title: "Gold Spell Book"
+	quest.42F7EFECFE43948F.quest_desc: [
+		"Creepers, endermen and golems come in new kinds for every biome, and new animals fill forests, rivers and seas. Most are harmless; some are not."
+		""
+		"Several mobs lost their drops of limited resources: no iron from iron golems, no redstone from witches, no ore from cave creepers."
+	]
+	quest.42F7EFECFE43948F.quest_subtitle: "Who else lives here"
+	quest.42F7EFECFE43948F.title: "&aWildlife"
+	quest.43488902B88F538D.quest_desc: [
+		"Dig faster with any tool."
+	]
+	quest.43488902B88F538D.quest_subtitle: "Faster digging"
+	quest.43488902B88F538D.title: "Digging Claws"
+	quest.455AFA4076F428A0.quest_desc: [
+		"Crafting units and crafting storage build a CPU that works out every step of a request. Bigger jobs want more storage."
+	]
+	quest.455AFA4076F428A0.quest_subtitle: "Planning the job"
+	quest.455AFA4076F428A0.title: "Crafting CPU"
+	quest.4564C6568E5F47C8.quest_desc: [
+		"An access point and a wireless terminal reach the network from anywhere in range."
+	]
+	quest.4564C6568E5F47C8.quest_subtitle: "The network in your pocket"
+	quest.4564C6568E5F47C8.title: "Wireless"
+	quest.4643E2D693DDB760.quest_desc: [
+		"&aApplied Energistics 2&r meteorites carry a core of budding certus quartz. The Flawless kind grows forever, but only where it fell: nothing can move it, and broken it gives a single quartz block."
+		""
+		"A Meteorite Compass points to the nearest one."
+	]
+	quest.4643E2D693DDB760.quest_subtitle: "Flawless budding certus"
+	quest.4643E2D693DDB760.title: "A Fallen Star"
+	quest.468E64E3BCCAB40F.quest_desc: [
+		"A grappling hook pulls you up cliffs and across gaps: handy on the way to a mountain Node."
+	]
+	quest.468E64E3BCCAB40F.quest_subtitle: "Up the cliffs"
+	quest.468E64E3BCCAB40F.title: "Grappling Hook"
+	quest.46914CB25E8D5CD9.quest_desc: [
+		"Limbs, string and riser are modules too. Arrows can be built at the bench as well."
+	]
+	quest.46914CB25E8D5CD9.quest_subtitle: "Bows and crossbows"
+	quest.46914CB25E8D5CD9.title: "Archery"
+	quest.46D8EFE948EAFCE6.quest_desc: [
+		"The &aAlloy Smelter&r fuses several ingredients into one alloy, and smelts like a furnace when it has nothing else to do."
+	]
+	quest.46D8EFE948EAFCE6.quest_subtitle: "Metals, fused"
+	quest.46D8EFE948EAFCE6.title: "Alloy Smelter"
+	quest.47666FA3DCF12517.quest_desc: [
+		"The template manager saves copied structures as templates you can keep, share and paste later."
+	]
+	quest.47666FA3DCF12517.quest_subtitle: "Saving designs"
+	quest.47666FA3DCF12517.title: "Templates"
+	quest.48685126BE8CCD68.quest_desc: [
+		"A tower shield covers you, a round one is quick to raise. Pick for the fight ahead."
+	]
+	quest.48685126BE8CCD68.quest_subtitle: "Round, heater, tower"
+	quest.48685126BE8CCD68.title: "Shields"
+	quest.48923D4596440056.quest_desc: [
+		"Most Ender IO machines are built on a &aVoid Chassis&r. Make a few at once."
+	]
+	quest.48923D4596440056.quest_subtitle: "The frame of every machine"
+	quest.48923D4596440056.title: "Void Chassis"
+	quest.48CCD47DFE4A1C44.quest_desc: [
+		"Dragons guard their eggs in roosts and caves. Bring one home and give it the right element to hatch it: fire for a fire dragon, the others need their own conditions, as the bestiary says."
+	]
+	quest.48CCD47DFE4A1C44.quest_subtitle: "From a roost or a cave"
+	quest.48CCD47DFE4A1C44.title: "A Dragon Egg"
+	quest.48D582F42ECD239A.quest_desc: [
+		"The Fire Node sits in the scorched ground of a fire dragon roost."
+	]
+	quest.48D582F42ECD239A.quest_subtitle: "In a fire dragon roost"
+	quest.48D582F42ECD239A.title: "Fire Node"
+	quest.48DE6662C5CD094F.quest_desc: [
+		"Armour pieces built from modules, in any material: armour you design piece by piece."
+	]
+	quest.48DE6662C5CD094F.quest_subtitle: "Armour from modules"
+	quest.48DE6662C5CD094F.title: "Armory"
+	quest.490498A93E839B0E.quest_desc: [
+		"The guide book of the mod. Every chalk pattern and every ritual is in it."
+	]
+	quest.490498A93E839B0E.quest_subtitle: "Read it"
+	quest.490498A93E839B0E.title: "Dictionary of Spirits"
+	quest.49EA0E1568F4ACDA.quest_desc: [
+		"&aBuilding Gadgets&r place, swap, copy and remove blocks by the hundred, powered by FE. When every Node needs its own outpost, building the same frame twenty times by hand gets old."
+		""
+		"Gadgets cannot break, swap or move Nodes."
+	]
+	quest.49EA0E1568F4ACDA.quest_subtitle: "Build fast, build the same"
+	quest.49EA0E1568F4ACDA.title: "&aBuilding Gadgets"
+	quest.4A5D0BB765ECD2A8.quest_desc: [
+		"Death worms swim through desert sand. Their chitin makes armour."
+	]
+	quest.4A5D0BB765ECD2A8.quest_subtitle: "Under the desert sand"
+	quest.4A5D0BB765ECD2A8.title: "Death Worm"
+	quest.4A861F0A3576263A.quest_desc: [
+		"These boots let you walk on water: a straight line across the sea to the next Node."
+	]
+	quest.4A861F0A3576263A.quest_subtitle: "Dry feet"
+	quest.4A861F0A3576263A.title: "Aqua Walker"
+	quest.4AE9DAE7448F3259.quest_desc: [
+		"Here the &aImbuement Chamber&r takes four archwood planks, two gold ingots, two andesite alloy and a cogwheel: the first magic block of the pack is half a machine."
+		""
+		"Put an amethyst shard inside and it slowly becomes a &aSource Gem&r. With Source jars nearby it works faster."
+	]
+	quest.4AE9DAE7448F3259.quest_subtitle: "The way in passes through Create"
+	quest.4AE9DAE7448F3259.title: "The Imbuement Chamber"
+	quest.4B009C5C848F0DE5.quest_desc: [
+		"Rotation only travels along shafts, belts and gears, and Nodes cannot be moved. A central boiler does nothing for a Node a thousand blocks away."
+		""
+		"Give each outpost its own power source, and bring the ore home instead of sending the power out."
+	]
+	quest.4B009C5C848F0DE5.quest_subtitle: "Every outpost needs its own"
+	quest.4B009C5C848F0DE5.title: "Power Stays Local"
+	quest.4B10B0D2BF895475.quest_desc: [
+		"Use belts on two shafts to link them. A belt carries items and rotation at once, and machines can work on what passes beneath them."
+	]
+	quest.4B10B0D2BF895475.quest_subtitle: "Moving items"
+	quest.4B10B0D2BF895475.title: "Belts"
+	quest.4BD2B5B1EF452E19.quest_desc: [
+		"A giant of lava and metal that guards the soul blacksmith's forge."
+	]
+	quest.4BD2B5B1EF452E19.quest_subtitle: "A forge in the Nether"
+	quest.4BD2B5B1EF452E19.title: "Netherite Monstrosity"
+	quest.4BEDDC30C0FE47A4.quest_desc: [
+		"Drop a charged certus crystal, a redstone dust and a nether quartz into water and they react into two &aFluix Crystals&r: cables, the controller and most ME parts."
+	]
+	quest.4BEDDC30C0FE47A4.quest_subtitle: "Charged certus, redstone and quartz"
+	quest.4BEDDC30C0FE47A4.title: "Fluix"
+	quest.4C4A370C645CE809.quest_desc: [
+		"One entry for every family of &6Node&r in this world. Each completes when you look at a Node of that family, so the atlas fills in as you explore."
+		""
+		"The columns follow the drill: Iron Drill, Diamond Drill, Netherite Drill, and the Nodes that live in Dragon Roosts or that you make yourself."
+	]
+	quest.4C4A370C645CE809.quest_subtitle: "Find them all"
+	quest.4C4A370C645CE809.title: "&6The Node Atlas"
+	quest.4C918305F4B4EC80.quest_desc: [
+		"The goggles add information about the airship parts you look at to your view."
+	]
+	quest.4C918305F4B4EC80.quest_subtitle: "Read your craft"
+	quest.4C918305F4B4EC80.title: "Aviator's Goggles"
+	quest.4C940CBC46186B3A.quest_desc: [
+		"&aArs Nouveau&r builds spells from glyphs: a form that says where the spell goes, effects that say what it does, and augments that change it. It runs on your mana for spells and on Source for everything else."
+		""
+		"The Source chapter of the Main Questline gets you started; this chapter goes further."
+	]
+	quest.4C940CBC46186B3A.quest_subtitle: "Spells from glyphs"
+	quest.4C940CBC46186B3A.title: "&aArs Nouveau"
+	quest.4CBC22B71B208F58.quest_desc: [
+		"A &aMechanical Mixer&r over a basin over a lit Blaze Burner melts copper and zinc into &aBrass&r. Brass casings, funnels, tunnels and the Advanced Extractor all need it."
+		""
+		"Zinc only comes from the quarry and from Zinc Nodes, so plan one zinc outpost early."
+	]
+	quest.4CBC22B71B208F58.quest_subtitle: "Copper and zinc, heated"
+	quest.4CBC22B71B208F58.title: "Brass"
+	quest.4CDB7F1F6B3100D4.quest_desc: [
+		"The &aInscriber&r presses items between the meteorite presses. It needs power, like every AE2 machine."
+	]
+	quest.4CDB7F1F6B3100D4.quest_subtitle: "Presses and circuits"
+	quest.4CDB7F1F6B3100D4.title: "Inscriber"
+	quest.4D03AAC414035353.quest_desc: [
+		"The &aME Controller&r powers the network and gives it channels; fluix cables carry them. A normal cable has 8 channels, a dense one 32: every device takes one."
+	]
+	quest.4D03AAC414035353.quest_subtitle: "Controller and cables"
+	quest.4D03AAC414035353.title: "An ME Network"
+	quest.4D12BF337D711CF4.quest_desc: [
+		"A feeding upgrade eats for you, a refill upgrade restocks your hotbar, a crafting upgrade puts a grid in the bag."
+	]
+	quest.4D12BF337D711CF4.quest_subtitle: "Feeding, refill, crafting"
+	quest.4D12BF337D711CF4.title: "Comfort Upgrades"
+	quest.4D735EC6ACF1C705.quest_desc: [
+		"A gorgon's gaze turns you to stone. Fight it without looking at it; its head does the same to others."
+	]
+	quest.4D735EC6ACF1C705.quest_subtitle: "Do not look"
+	quest.4D735EC6ACF1C705.title: "Gorgon"
+	quest.4DDC13D08DAC29B2.quest_desc: [
+		"Every biome has its own creeper, each with its own trick. Learn the ones near your outposts."
+	]
+	quest.4DDC13D08DAC29B2.quest_subtitle: "One for every biome"
+	quest.4DDC13D08DAC29B2.title: "Creeper Overhaul"
+	quest.4E1CFAFE82D8A255.quest_desc: [
+		"One in every ice dragon roost, no Trace. Diamond Drill or better. Frozen ore clusters, crushed into several kinds of bits."
+	]
+	quest.4E1CFAFE82D8A255.quest_subtitle: "Ice dragon roosts"
+	quest.4E1CFAFE82D8A255.title: "Ice"
+	quest.4E30F9A506940413.quest_desc: [
+		"Cataclysm puts its bosses in great structures across all three dimensions. Each drops a weapon or materials of its own, and each has an eye that, thrown like an eye of ender, flies towards its lair."
+		""
+		"Ignis is the one the Main Questline needs: its ignitium goes into every Common Vein Schema."
+	]
+	quest.4E30F9A506940413.quest_subtitle: "Fights worth preparing for"
+	quest.4E30F9A506940413.title: "&aL_Ender's Cataclysm"
+	quest.4E618F0815B38846.quest_desc: [
+		"Bosses and their guards keep their loot, including the iron and redstone some of them drop: they are finite fights, not farms."
+	]
+	quest.4E618F0815B38846.quest_subtitle: "What they give"
+	quest.4E618F0815B38846.title: "Boss Loot"
+	quest.4EBA6D348EF8FB3A.quest_desc: [
+		"Press &eM&r for the map. It remembers everything you have explored, which makes it the place to mark Traces, Nodes and dragon country with &ewaypoints&r."
+		""
+		"From the map you can also &eclaim chunks&r around your base and outposts: drag over the area you want to keep. Claimed land is protected from other players."
+	]
+	quest.4EBA6D348EF8FB3A.quest_subtitle: "Mark what you find"
+	quest.4EBA6D348EF8FB3A.title: "Maps and Claims"
+	quest.4EC3EFEE828A9AE3.quest_desc: [
+		"A tool needs at least a main part, its head, and a rod. Put the blueprint in a crafting grid with the material and you get the part."
+	]
+	quest.4EC3EFEE828A9AE3.quest_subtitle: "Head and rod"
+	quest.4EC3EFEE828A9AE3.title: "Blueprints"
+	quest.4F18E68D6E221FD8.quest_desc: [
+		"Break mines, Harm hurts, Light places a magic light. Chain several effects after a form, and add augments to make them stronger or wider."
+	]
+	quest.4F18E68D6E221FD8.quest_subtitle: "What the spell does"
+	quest.4F18E68D6E221FD8.title: "Effects"
+	quest.4F478224C4ADB66C.quest_desc: [
+		"Relays pull Source from one jar and send it to another, across a room or a whole base. Link them with the dominion wand."
+	]
+	quest.4F478224C4ADB66C.quest_subtitle: "Moving Source"
+	quest.4F478224C4ADB66C.title: "Relays"
+	quest.504091BA9A15EDE2.quest_desc: [
+		"Removes a box of blocks at once: room for an outpost carved out of a cliff in seconds."
+	]
+	quest.504091BA9A15EDE2.quest_subtitle: "Clearing space"
+	quest.504091BA9A15EDE2.title: "Destruction Gadget"
+	quest.5072F0E6AF3C03A6.quest_desc: [
+		"With ink, paper and a focus of the school, the &aScroll Forge&r writes a scroll of the spell you choose. Rarer inks write stronger levels."
+	]
+	quest.5072F0E6AF3C03A6.quest_subtitle: "Making your own scrolls"
+	quest.5072F0E6AF3C03A6.title: "Scroll Forge"
+	quest.5096F40EEC422C43.quest_desc: [
+		"Quests never lock a mod or a recipe. The &6Main Questline&r follows the intended path through the pack; every other chapter is a guide to one mod or system, there when you need it."
+		""
+		"Item quests only look at your inventory and never take anything. Click a reward to claim it, and &epin&r a quest to keep its tasks on screen."
+		""
+		"Open the book from its button at the top left of your inventory, or bind a key to &eQuests&r in Controls."
+	]
+	quest.5096F40EEC422C43.quest_subtitle: "Guides, not gates"
+	quest.5096F40EEC422C43.title: "How This Book Works"
+	quest.50B15D449F2EBE71.quest_desc: [
+		"A blaze enchanter on a belt enchants items with liquid experience and an enchanting template, again and again."
+	]
+	quest.50B15D449F2EBE71.quest_subtitle: "Enchanting by machine"
+	quest.50B15D449F2EBE71.title: "Blaze Enchanter"
+	quest.50D123B98278C27F.quest_desc: [
+		"Give the Extractor rotation, from a water wheel or anything else that turns, and it brings up &aIron Bits&r from the Node below. The faster it spins, the sooner the bits come, and the more stress it draws."
+		""
+		"Nine bits press into one raw iron. The old Node will not last: it is there to teach you, not to feed you."
+	]
+	quest.50D123B98278C27F.quest_subtitle: "The Node pays out"
+	quest.50D123B98278C27F.title: "Iron Bits"
+	quest.50D29EF775ADDFAE.quest_desc: [
+		"Create track bends in curves and slopes and runs across the world. Lay it from the Hub to the outposts worth a train."
+	]
+	quest.50D29EF775ADDFAE.quest_subtitle: "Rails that go anywhere"
+	quest.50D29EF775ADDFAE.title: "Track"
+	quest.5114573844303446.quest_desc: [
+		"A &6Trace&r is a handful of ore-like blocks near the surface, a few blocks across. Where you see one, a Node lies somewhere below."
+		""
+		"Over coal, iron, copper and zinc Nodes the Trace is real ore. Over every other family it is an &6Outcrop&r: the ore under a cracked crust. The colour tells you the family before you dig."
+	]
+	quest.5114573844303446.quest_subtitle: "Small patches, big hints"
+	quest.5114573844303446.title: "Reading the Surface"
+	quest.51370BD350C0E8DF.quest_desc: [
+		"The mechanical grindstone strips enchantments from items and gives back the experience as fluid."
+	]
+	quest.51370BD350C0E8DF.quest_subtitle: "Experience back from gear"
+	quest.51370BD350C0E8DF.title: "Mechanical Grindstone"
+	quest.513C1C708B15E5B8.quest_desc: [
+		"You start inside The Last Quarry. Open the &6Main Questline&r on the left and begin with Chapter 1: it covers the first hours, from the old quarry to your first Node."
+		""
+		"Before you leave the quarry, read the &eField Notes&r chapter: short notes on how this world works."
+	]
+	quest.513C1C708B15E5B8.quest_subtitle: "Into the quarry"
+	quest.513C1C708B15E5B8.title: "Where to Start"
+	quest.5172F9A25828238F.quest_desc: [
+		"You have no diamond pickaxe for obsidian, so cast the portal in place: pour water onto lava inside a frame and let it set block by block."
+		""
+		"Near its spawn coordinates the Nether keeps its quartz, but its gold, ancient debris, crimson iron and Draconium are gone. Beyond that square it has Nodes, like the Overworld."
+	]
+	quest.5172F9A25828238F.quest_subtitle: "Quartz yes, gold no"
+	quest.5172F9A25828238F.title: "Into the Nether"
+	quest.51E21D22D278A529.quest_desc: [
+		"Smelting certus quartz dust gives &aSilicon&r, pressed into printed silicon for every processor."
+	]
+	quest.51E21D22D278A529.quest_subtitle: "Smelted dust"
+	quest.51E21D22D278A529.title: "Silicon"
+	quest.520BE91F1BB9E458.quest_desc: [
+		"In the Nether and the End, ore still forms inside a square of 512 by 512 blocks around the spawn coordinates, but only the common kinds: Nether quartz in the Nether, iesnium for Occultism. Gold, ancient debris, crimson iron, Draconium and azure silver come from Nodes, as in the Overworld."
+		""
+		"&aAmplified Nether&r makes the Nether far taller and wilder than usual."
+	]
+	quest.520BE91F1BB9E458.quest_subtitle: "Same rules, wider square"
+	quest.520BE91F1BB9E458.title: "&aNether \\& End"
+	quest.5277997949EE78A8.quest_desc: [
+		"Most extractions have a small chance to give a &aNode Fragment&r as well. Fragments make Stabilizers and the Common Vein Schema."
+	]
+	quest.5277997949EE78A8.quest_subtitle: "About one cycle in a hundred"
+	quest.5277997949EE78A8.title: "Node Fragments"
+	quest.52AEA10E73DA55F0.quest_desc: [
+		"Crimson steel, blaze gold and azure electrum: each is a material class of its own, and the top tools are made of them."
+	]
+	quest.52AEA10E73DA55F0.quest_subtitle: "Crimson steel, blaze gold, azure electrum"
+	quest.52AEA10E73DA55F0.title: "Alloys"
+	quest.52BC6CA4A19E7C12.quest_desc: [
+		"Now and then an Extractor brings up a &aNode Fragment&r with the bits. Keep every one: they become Stabilizers and, much later, the first Vein Schema."
+	]
+	quest.52BC6CA4A19E7C12.quest_subtitle: "One cycle in a hundred"
+	quest.52BC6CA4A19E7C12.title: "A Node Fragment"
+	quest.53599365A4984FC6.quest_desc: [
+		"&aAE2&r turns items into data on storage cells: one network, one terminal, everything you own searchable in a second, and in the end crafted on request."
+		""
+		"Its certus quartz comes from meteorites and from the Certus Nodes of the Main Questline. Nothing else makes it."
+	]
+	quest.53599365A4984FC6.quest_subtitle: "Storage as data"
+	quest.53599365A4984FC6.title: "&aApplied Energistics 2"
+	quest.540BEFA158032260.quest_desc: [
+		"&aTruly Modular&r builds weapons, tools and armour from modules at a workbench, in any material from any mod. Archery adds bows and crossbows, Armory armour, Arsenal a whole range of weapons."
+	]
+	quest.540BEFA158032260.quest_subtitle: "Design your own weapons"
+	quest.540BEFA158032260.title: "&aTruly Modular"
+	quest.542BFA5D40A6E83E.quest_desc: [
+		"Open the book to write spells into its slots, pick one with the radial menu and cast it. Bigger books hold more glyphs and more mana."
+	]
+	quest.542BFA5D40A6E83E.quest_subtitle: "Where spells are written"
+	quest.542BFA5D40A6E83E.title: "Novice Spell Book"
+	quest.54437B53F8CE0F72.quest_desc: [
+		"Source Gems go into almost everything in Ars Nouveau: the spell book, the Scribe's Table, jars and glyphs. Amethyst grows back on budding amethyst, so the gems are renewable."
+	]
+	quest.54437B53F8CE0F72.quest_subtitle: "Amethyst, imbued"
+	quest.54437B53F8CE0F72.title: "Source Gems"
+	quest.547CA8CD513A372E.quest_desc: [
+		"Every Node starts with a fixed number of extractions. The cracks on its faces grow as it empties, and when nothing is left it crumbles into plain stone."
+		""
+		"Deepslate Nodes start with more than their stone versions."
+	]
+	quest.547CA8CD513A372E.quest_subtitle: "Reading what is left"
+	quest.547CA8CD513A372E.title: "Cracks and Depletion"
+	quest.54900E683C0AC9D0.quest_desc: [
+		"An Extractor on a Node turns rotation into bits: every cycle the drill wears a little, the Node gives a little, and bits come out. This chapter is the reference for all of it, from the first Extractor to infinite Nodes."
+	]
+	quest.54900E683C0AC9D0.quest_subtitle: "How a Node pays out"
+	quest.54900E683C0AC9D0.title: "&6Extraction"
+	quest.54AC7B6F93C13046.quest_desc: [
+		"The last schema is bound by an &aOccultism&r ritual: the Infused schema, the three dragonsteels and the three bloods on the bowls around a pentacle. EMI shows the ritual and its chalk pattern."
+	]
+	quest.54AC7B6F93C13046.quest_subtitle: "A ritual of Occultism"
+	quest.54AC7B6F93C13046.title: "Draconic Vein Schema"
+	quest.54F25F2C3E1970A9.quest_desc: [
+		"An iron ingot under the press, on a &aDepot&r or a belt, flattens into an &aIron Sheet&r. Many later machines want sheets, so a press that already turns is worth keeping."
+	]
+	quest.54F25F2C3E1970A9.quest_subtitle: "Flattened ingots"
+	quest.54F25F2C3E1970A9.title: "Iron Sheets"
+	quest.5538C9D85C8A251F.quest_desc: [
+		"A compacting upgrade packs nuggets into ingots and ingots into blocks as they arrive."
+	]
+	quest.5538C9D85C8A251F.quest_subtitle: "Bits into blocks"
+	quest.5538C9D85C8A251F.title: "Compacting"
+	quest.55A0607255A655BE.quest_desc: [
+		"Vault blocks join into one large storage, the natural end of every ore line at the Hub."
+	]
+	quest.55A0607255A655BE.quest_subtitle: "Storage that grows"
+	quest.55A0607255A655BE.title: "Item Vault"
+	quest.55EE77007A516A2C.quest_desc: [
+		"Beyond the main island, gateways lead to the outer islands and their cities: shulker shells for shulker boxes, elytra on the ships."
+	]
+	quest.55EE77007A516A2C.quest_subtitle: "Shulkers and ships"
+	quest.55EE77007A516A2C.title: "End Cities"
+	quest.55F80F4329F9DDB0.quest_desc: [
+		"Six andesite alloy, two andesite casings and a cogwheel make an &aExtractor&r. It stands two blocks tall: place it right on top of the Node and put an &aIron Drill&r in it."
+		""
+		"The Extractor stays where you build it. Each Node gets its own."
+	]
+	quest.55F80F4329F9DDB0.quest_subtitle: "Six alloy, two casings, a cogwheel"
+	quest.55F80F4329F9DDB0.title: "An Extractor of Your Own"
+	quest.56B14F97282BAA84.quest_desc: [
+		"A diamond book holds most of what a mage needs."
+	]
+	quest.56B14F97282BAA84.quest_subtitle: "For the serious caster"
+	quest.56B14F97282BAA84.title: "Diamond Spell Book"
+	quest.56C72BD4685F1A3D.quest_desc: [
+		"The backtank stores pressurised air for the extendo grip, the potato cannon and diving."
+	]
+	quest.56C72BD4685F1A3D.quest_subtitle: "Air for your tools"
+	quest.56C72BD4685F1A3D.title: "Copper Backtank"
+	quest.57F85A2A996A1E9C.quest_desc: [
+		"Nine certus bits press into one &aCertus Quartz Crystal&r, the base of every AE2 machine."
+	]
+	quest.57F85A2A996A1E9C.quest_subtitle: "Nine bits, one crystal"
+	quest.57F85A2A996A1E9C.title: "Certus Quartz"
+	quest.586B5E07598855C5.quest_desc: [
+		"Relics are found in loot like artifacts, but each has abilities that unlock and grow as you use it. Check its screen to see what it can learn."
+	]
+	quest.586B5E07598855C5.quest_subtitle: "Gear that levels up"
+	quest.586B5E07598855C5.title: "A Relic"
+	quest.58F0B99A1601176C.quest_desc: [
+		"Put a waypoint on the map for every Node you find, with its family in the name. Most Nodes you will not mine the day you find them, and a Trace is easy to lose once you walk away."
+	]
+	quest.58F0B99A1601176C.quest_subtitle: "You will want to come back"
+	quest.58F0B99A1601176C.title: "Mark Every Node"
+	quest.594B9E12A9BE5AD1.quest_desc: [
+		"Photovoltaic modules turn sunlight into FE, without fuel. Better alloys make better panels."
+	]
+	quest.594B9E12A9BE5AD1.quest_subtitle: "Free FE by day"
+	quest.594B9E12A9BE5AD1.title: "Solar Power"
+	quest.5970EE61195CA2B4.quest_desc: [
+		"A wixie in its cauldron crafts the recipe you set, or brews potions, from the chests around it."
+	]
+	quest.5970EE61195CA2B4.quest_subtitle: "The crafter"
+	quest.5970EE61195CA2B4.title: "Wixie"
+	quest.5A495AB3EB24F658.quest_desc: [
+		"Certus crystals come from certus bits, extracted at a meteorite or from a Certus Node and pressed nine to one. Grind a few into &aCertus Quartz Dust&r."
+	]
+	quest.5A495AB3EB24F658.quest_subtitle: "From the meteorite outposts"
+	quest.5A495AB3EB24F658.title: "Certus Quartz"
+	quest.5A617F35CFCFC8D9.quest_desc: [
+		"Occultism's silver, at all heights. Trace: silver Outcrop. Nine silver bits press into one raw silver."
+	]
+	quest.5A617F35CFCFC8D9.quest_subtitle: "Overworld, everywhere"
+	quest.5A617F35CFCFC8D9.title: "Silver"
+	quest.5A964BAC2C4E7B3A.quest_desc: [
+		"Organic compost turns into rich soil over time, and crops on rich soil grow faster. Mushrooms on it grow into colonies."
+	]
+	quest.5A964BAC2C4E7B3A.quest_subtitle: "A better farm"
+	quest.5A964BAC2C4E7B3A.title: "Rich Soil"
+	quest.5ABBA9416CBF5A00.quest_desc: [
+		"The speedometer reads RPM, the stressometer how much of a network's capacity is in use. Put one on every outpost line."
+	]
+	quest.5ABBA9416CBF5A00.quest_subtitle: "Measure before you build"
+	quest.5ABBA9416CBF5A00.title: "Gauges"
+	quest.5AF54FD9C9D04A13.quest_desc: [
+		"Pumps push fluids through pipes; tanks stack and join into larger ones. Water for the Advanced Extractor, liquid Source, lava for the Nether outposts."
+	]
+	quest.5AF54FD9C9D04A13.quest_subtitle: "Pipes, pumps and tanks"
+	quest.5AF54FD9C9D04A13.title: "Fluids"
+	quest.5AF756524B7A2904.quest_desc: [
+		"Each Dragon Roost hides one elemental Node, after its dragon: fire, ice or lightning. Roost Nodes leave no Traces; only the &aTrace Finder&r shows them."
+		""
+		"You do not have to kill the dragon. Sneak in while it sleeps, build around it, or come back when you can win."
+	]
+	quest.5AF756524B7A2904.quest_subtitle: "A dragon on every Node"
+	quest.5AF756524B7A2904.title: "Dragon Roosts"
+	quest.5B0AE061C0CCD117.quest_desc: [
+		"Funnels put items on and pull them off belts and inventories; chutes drop them straight down."
+	]
+	quest.5B0AE061C0CCD117.quest_subtitle: "In and out"
+	quest.5B0AE061C0CCD117.title: "Funnels and Chutes"
+	quest.5B5C03AA49E84EE4.quest_desc: [
+		"An infused pickaxe, bound by ritual, mines iesnium ore in the Nether. Iesnium makes the best Occultism tools; the gating leaves it on purpose."
+	]
+	quest.5B5C03AA49E84EE4.quest_subtitle: "The metal of the Otherworld"
+	quest.5B5C03AA49E84EE4.title: "Iesnium"
+	quest.5BD8075B2A11C00A.quest_desc: [
+		"Hold &aAndesite Alloy&r and &eright-click&r a stripped log: it becomes an &aAndesite Casing&r."
+		""
+		"Presses, depots and the Extractor are all built around casings, so strip a few logs while you are at it."
+	]
+	quest.5BD8075B2A11C00A.quest_subtitle: "Alloy on wood"
+	quest.5BD8075B2A11C00A.title: "Andesite Casing"
+	quest.5C187260534E1B51.quest_desc: [
+		"Ender IO conduits carry items, fluids, energy and redstone, several kinds in the same block space. Configure each side with a probe or a wrench."
+	]
+	quest.5C187260534E1B51.quest_subtitle: "Many lines, one block"
+	quest.5C187260534E1B51.title: "Conduits"
+	quest.5D04E2CC5C82B55E.quest_desc: [
+		"Moulds shape the cast, and come in sandstone, terracotta and cast iron. Imprint a part into a mould to copy its shape."
+	]
+	quest.5D04E2CC5C82B55E.quest_subtitle: "Sandstone, terracotta, cast iron"
+	quest.5D04E2CC5C82B55E.title: "Moulds"
+	quest.5D6C23A7C78853D3.quest_desc: [
+		"Over a fire, the cauldron brews inks and potions. Scrolls you do not need can go into it too."
+	]
+	quest.5D6C23A7C78853D3.quest_subtitle: "Inks and potions"
+	quest.5D6C23A7C78853D3.title: "Alchemist Cauldron"
+	quest.5E06734E16A86692.quest_desc: [
+		"Ritual tablets placed in a brazier run a ritual: change the weather, grow a forest, summon a fight. The Wilden summoning ritual calls the Chimera, whose tribute the Infused Vein Schema needs."
+	]
+	quest.5E06734E16A86692.quest_subtitle: "Tablets and a brazier"
+	quest.5E06734E16A86692.title: "Rituals"
+	quest.5ECE265F7012D3CF.quest_desc: [
+		"This world has been mined out. Ordinary ore still forms inside &6The Last Quarry&r, the square around spawn where you start. Outside it, strip mining turns up nothing but stone."
+		""
+		"Resources now come from &6Nodes&r: buried deposits that you find by reading &6Traces&r on the surface, then work with machines until they run dry."
+		""
+		"&aCreate&r and &aArs Nouveau&r are your two toolkits. The long goal is to write new veins into the world."
+	]
+	quest.5ECE265F7012D3CF.quest_subtitle: "A world mined bare"
+	quest.5ECE265F7012D3CF.title: "Welcome to &6All The Nodes"
+	quest.5F00564F8133B0D4.quest_desc: [
+		"Walk past the edge of &6The Last Quarry&r, about a hundred blocks from spawn in every direction, and the ore stops. Caves, cliffs and mountains are plain stone from bedrock to sky."
+		""
+		"What the world has instead are &6Nodes&r, and on the surface above them, &6Traces&r that give them away."
+	]
+	quest.5F00564F8133B0D4.quest_subtitle: "Nothing but stone"
+	quest.5F00564F8133B0D4.title: "&6Beyond the Quarry"
+	quest.5F1F5DDAF3F5C6D5.quest_desc: [
+		"Tier three: Draconium, the rarest ore in the world, in all three dimensions."
+	]
+	quest.5F1F5DDAF3F5C6D5.quest_subtitle: "Column"
+	quest.5F1F5DDAF3F5C6D5.title: "&6Netherite Drill"
+	quest.5F22EA20CDD662A4.quest_desc: [
+		"Bring sixty-four bits home from your Nodes. That is about seven ingots, enough to show the outpost works and to start the next ones."
+		""
+		"The next chapter brings the power to run an Extractor at full speed, and the Nodes that only an outpost can reach: gold, redstone and lapis."
+	]
+	quest.5F22EA20CDD662A4.quest_subtitle: "Sixty-four bits"
+	quest.5F22EA20CDD662A4.title: "&6A Working Outpost"
+	quest.5F2E02AFEC95C22E.quest_desc: [
+		"Each &6Node&r holds a fixed amount of ore. An &aExtractor&r with a drill takes a little every cycle, and the cracks on the block show how much is left. Once it is empty, it is spent for good."
+		""
+		"Contraptions, pistons, deployers and gadgets cannot move or break a Node. You build around it, not the other way round."
+	]
+	quest.5F2E02AFEC95C22E.quest_subtitle: "Every Node has an end"
+	quest.5F2E02AFEC95C22E.title: "&6Nodes Run Dry"
+	quest.5F574793F8CA420B.quest_desc: [
+		"A &aPattern Provider&r holds patterns and pushes their ingredients into the machine next to it: a molecular assembler for crafting recipes, or a Create press, a mixer or a basin for the rest."
+	]
+	quest.5F574793F8CA420B.quest_subtitle: "Sending the work out"
+	quest.5F574793F8CA420B.title: "Pattern Provider"
+	quest.5F887FB1C29780C4.quest_desc: [
+		"The archmage book unlocks the strongest glyphs."
+	]
+	quest.5F887FB1C29780C4.quest_subtitle: "The last book"
+	quest.5F887FB1C29780C4.title: "Archmage Spell Book"
+	quest.5FE126EAF2CE6497.quest_desc: [
+		"Write a schedule and give it to the conductor: go to the outpost, wait until the cargo is full, come home, unload. Repeat forever."
+	]
+	quest.5FE126EAF2CE6497.quest_subtitle: "Trains that drive themselves"
+	quest.5FE126EAF2CE6497.title: "Schedules"
+	quest.6051757D617943B1.quest_desc: [
+		"Outside the Nether square, Nodes of quartz, gold, crimson iron, Draconium and ancient debris wait. A Nether outpost needs its own power, like any other."
+	]
+	quest.6051757D617943B1.quest_subtitle: "Beyond the square"
+	quest.6051757D617943B1.title: "Nether Outposts"
+	quest.607117C8921500F6.quest_desc: [
+		"Silent Gear's own materials come from Nodes like everything else: bort from deep Overworld Nodes, crimson iron from the Nether, azure silver from the End."
+	]
+	quest.607117C8921500F6.quest_subtitle: "Bort, crimson iron, azure silver"
+	quest.607117C8921500F6.title: "Metals from Nodes"
+	quest.60E9BB86A5A842FB.quest_desc: [
+		"Netherite from ancient debris Nodes makes the largest of the metal books."
+	]
+	quest.60E9BB86A5A842FB.quest_subtitle: "The top of the metals"
+	quest.60E9BB86A5A842FB.title: "Netherite Spell Book"
+	quest.61F3189A2952CD3B.quest_desc: [
+		"Silent Gear's bort, from the bottom of the world to just above zero. Trace: bort Outcrop. Nine bort bits press into one bort."
+	]
+	quest.61F3189A2952CD3B.quest_subtitle: "Overworld, deep"
+	quest.61F3189A2952CD3B.title: "Bort"
+	quest.6378D7494343D369.quest_desc: [
+		"Two alloy make eight &aShafts&r, and a shaft with a plank makes a &aCogwheel&r. Shafts carry rotation in a straight line; cogwheels pass it sideways and change its speed."
+		""
+		"There are no wires in Create. If a machine is not connected to something that turns, it does nothing."
+	]
+	quest.6378D7494343D369.quest_subtitle: "Carrying rotation"
+	quest.6378D7494343D369.title: "Shafts and Cogwheels"
+	quest.63CDCEA699E1E71E.quest_desc: [
+		"Every machine has a capacitor slot. Better capacitors make it faster and more efficient."
+	]
+	quest.63CDCEA699E1E71E.quest_subtitle: "Better machines"
+	quest.63CDCEA699E1E71E.title: "Capacitors"
+	quest.646DA765324B2DC2.quest_desc: [
+		"Copper, zinc, iron or coal: whatever family your first Node is, its bits come up a few at a time. Nine bits press into one raw ore, or one coal for coal bits."
+		""
+		"Watch the cracks on the Node grow as it gives. When the block turns to plain stone, the Node is spent."
+	]
+	quest.646DA765324B2DC2.quest_subtitle: "Ore that you mined yourself"
+	quest.646DA765324B2DC2.title: "Your First Node"
+	quest.646F3AA652F23A67.quest_desc: [
+		"A &aSteam Vent&r fills the balloon above it with steam when powered by redstone. Like a steam engine, it needs heat, water and boiler space; several vents can share one balloon."
+	]
+	quest.646F3AA652F23A67.quest_subtitle: "Lift from a boiler"
+	quest.646F3AA652F23A67.title: "Steam Vent"
+	quest.64CC2B27570C1B56.quest_desc: [
+		"Dragonforge bricks around a core make a furnace that only a dragon's breath can light. In it, iron and dragon blood become dragonsteel."
+	]
+	quest.64CC2B27570C1B56.quest_subtitle: "A furnace that needs a dragon"
+	quest.64CC2B27570C1B56.title: "The Dragonforge"
+	quest.65061110CF9DF1BA.quest_desc: [
+		"The &aFusion Crafting Core&r draws items and energy from injectors pointed at it. The higher tiers are all made this way."
+	]
+	quest.65061110CF9DF1BA.quest_subtitle: "Injectors around a core"
+	quest.65061110CF9DF1BA.title: "Fusion Crafting"
+	quest.6536D5D5D3BF9BE2.quest_desc: [
+		"A war machine asleep in an ancient factory beneath the Overworld."
+	]
+	quest.6536D5D5D3BF9BE2.quest_subtitle: "A factory underground"
+	quest.6536D5D5D3BF9BE2.title: "The Harbinger"
+	quest.65C67EE210A2906E.quest_desc: [
+		"Dragonbone swords and bows hit hard. Dragon blood turns a dragonbone sword into a fire, ice or lightning blade."
+	]
+	quest.65C67EE210A2906E.quest_subtitle: "Light and sharp"
+	quest.65C67EE210A2906E.title: "Dragonbone Weapons"
+	quest.65CDC60919BC9D5F.quest_desc: [
+		"Pour two metals into the same forge and some of them combine: rose gold from copper and gold, and the heavy deep alloy."
+	]
+	quest.65CDC60919BC9D5F.quest_subtitle: "Rose gold and deep alloy"
+	quest.65CDC60919BC9D5F.title: "Forge Alloys"
+	quest.65CEED6822942461.quest_desc: [
+		"Compact the Unbaked Diamond in a basin over a superheated Blaze Burner: feed the blaze a Blaze Cake and it burns blue for a while. What comes out is a real diamond."
+		""
+		"Two Iron Drills pay for the three diamonds of the next quest."
+	]
+	quest.65CEED6822942461.quest_subtitle: "Superheated"
+	quest.65CEED6822942461.title: "Your First Diamond"
+	quest.66012B0E34AEB0EA.quest_desc: [
+		"Where Ice and Fire places its sapphires, from below zero to the hills. Trace: sapphire Outcrop. Tiny piles of sapphire dust, nine to one gem."
+	]
+	quest.66012B0E34AEB0EA.quest_subtitle: "Ice and Fire biomes"
+	quest.66012B0E34AEB0EA.title: "Sapphire"
+	quest.66546CD8AA92AE10.quest_desc: [
+		"A &aWheel Mount&r carries a tire and lets a contraption drive over the ground. Tires come in small, standard, large and monstrous sizes."
+	]
+	quest.66546CD8AA92AE10.quest_subtitle: "Over land"
+	quest.66546CD8AA92AE10.title: "Wheels"
+	quest.66FA35177D30E54E.quest_desc: [
+		"The armoured knight of a ruined citadel on the End islands."
+	]
+	quest.66FA35177D30E54E.quest_subtitle: "A citadel in the End"
+	quest.66FA35177D30E54E.title: "Ender Guardian"
+	quest.671FD9273C1B955E.quest_desc: [
+		"Dragonsteel is forged from the blood of a dragon. The Draconic schema wants one ingot of each: fire, ice and lightning."
+	]
+	quest.671FD9273C1B955E.quest_subtitle: "One from each dragon"
+	quest.671FD9273C1B955E.title: "Three Dragonsteels"
+	quest.67232C65D0BA1F51.quest_desc: [
+		"Swaps an area of blocks for another block, without breaking the structure around it."
+	]
+	quest.67232C65D0BA1F51.quest_subtitle: "Swap blocks in place"
+	quest.67232C65D0BA1F51.title: "Exchanging Gadget"
+	quest.67F185F4DCE1FCAB.quest_desc: [
+		"&6The Last Quarry&r is a square of 192 by 192 blocks around spawn, and the only place where ore still forms in the Overworld: coal, iron, copper and zinc, at a quarter to a third of their usual density."
+		""
+		"Gold, redstone, lapis, diamond and the other valuable ores are gone, even inside the square. Everything else comes from &6Nodes&r."
+	]
+	quest.67F185F4DCE1FCAB.quest_subtitle: "Why the quarry matters"
+	quest.67F185F4DCE1FCAB.title: "&6No Ore Out There"
+	quest.680F9AC9070F7547.quest_desc: [
+		"Break an Outcrop with an iron pickaxe and it gives one or two bits of its family, even with Silk Touch. Nine bits make an ingot, a dust or a gem."
+		""
+		"It is a taste, not a supply: the real amount is in the Node below."
+	]
+	quest.680F9AC9070F7547.quest_subtitle: "Outcrops pay a little"
+	quest.680F9AC9070F7547.title: "A Taste of Gold"
+	quest.683558B04BDE4DB8.quest_desc: [
+		"Every Node you have found will run dry. The last craft of this world writes one that never does: a &aCompact Crafting&r field around a Node that was never mined, filled with blocks of its family, set off by a &aVein Schema&r."
+		""
+		"There are three schemas, each built from the one before: Common for iron, copper, coal and zinc; Infused for gold, redstone, lapis, quartz, silver and bort; Draconic for everything rarer."
+	]
+	quest.683558B04BDE4DB8.quest_subtitle: "Natural Nodes always run out"
+	quest.683558B04BDE4DB8.title: "&6The Veinwriter"
+	quest.683E5D289A43B965.quest_desc: [
+		"Two crushing wheels spinning towards each other grind whatever falls between them, much faster than a millstone. They crush the clusters of the elemental Nodes into bits."
+	]
+	quest.683E5D289A43B965.quest_subtitle: "Two wheels, facing in"
+	quest.683E5D289A43B965.title: "Crushing Wheels"
+	quest.68E475D1AD14792D.quest_desc: [
+		"A slow, simple grinder: flour from wheat, dyes from flowers, and many other small recipes."
+	]
+	quest.68E475D1AD14792D.quest_subtitle: "The first grinder"
+	quest.68E475D1AD14792D.title: "Millstone"
+	quest.6963AC6584972BFF.quest_desc: [
+		"An Extractor with at least a Diamond Drill on an elemental Node brings up ore clusters: scorched, frozen or charged. Crushing wheels break each cluster into several kinds of bits at once."
+		""
+		"An outpost in a dragon's nest is the hardest you will build. The Veinwriter needs all three dragons in the end, so start with the one you can handle."
+	]
+	quest.6963AC6584972BFF.quest_subtitle: "One cluster, many bits"
+	quest.6963AC6584972BFF.title: "&6Spoils of a Roost"
+	quest.69CB1958BCE0378A.quest_desc: [
+		"Near bedrock. Trace: redstone Outcrop. Tiny piles of redstone dust, nine to one redstone; Source makes it faster."
+	]
+	quest.69CB1958BCE0378A.quest_subtitle: "Bottom of the Overworld"
+	quest.69CB1958BCE0378A.title: "Redstone"
+	quest.69D4BF1945470F9F.quest_desc: [
+		"&aApplied Energistics 2&r meteorites hold budding certus quartz. It grows only where it fell: contraptions cannot move it, and broken it gives a single quartz block."
+		""
+		"Certus Nodes can be made later. Like natural Nodes, they run out."
+	]
+	quest.69D4BF1945470F9F.quest_subtitle: "Certus where it fell"
+	quest.69D4BF1945470F9F.title: "Meteorites"
+	quest.6ADB41835A189B19.quest_desc: [
+		"A dead dragon leaves scales, bones, blood, flesh, a heart and a skull. Scales make the best armour of the early game, bones the best weapons."
+	]
+	quest.6ADB41835A189B19.quest_subtitle: "From a dragon that fell"
+	quest.6ADB41835A189B19.title: "Dragon Parts"
+	quest.6B2A171A8BB00B84.quest_desc: [
+		"The stove grills items on top and heats a pot; the skillet fries in your hand or on a heat source."
+	]
+	quest.6B2A171A8BB00B84.quest_subtitle: "Grilling"
+	quest.6B2A171A8BB00B84.title: "Stove and Skillet"
+	quest.6CC2FFCA701041C5.quest_desc: [
+		"A drygmy collects the drops of the animals and mobs penned near it, without killing them. Loot rules of this world still apply."
+	]
+	quest.6CC2FFCA701041C5.quest_subtitle: "The herder"
+	quest.6CC2FFCA701041C5.title: "Drygmy"
+	quest.6CD426F6899619E0.quest_desc: [
+		"Diamond bits do not press into a diamond. Deployers on a belt assemble nine of them into an &aUnbaked Diamond&r, step by step."
+	]
+	quest.6CD426F6899619E0.quest_subtitle: "Nine bits on a belt"
+	quest.6CD426F6899619E0.title: "Unbaked Diamond"
+	quest.6D3162B450172845.quest_desc: [
+		"Dark steel is the tough alloy: armour, tools, bars and the anvil that never breaks."
+	]
+	quest.6D3162B450172845.quest_subtitle: "Iron, coal and obsidian"
+	quest.6D3162B450172845.title: "Dark Steel"
+	quest.6DCA0ED080A8AD77.quest_desc: [
+		"A cursed warrior locked in a prison in the snow."
+	]
+	quest.6DCA0ED080A8AD77.quest_subtitle: "A frozen prison"
+	quest.6DCA0ED080A8AD77.title: "Maledictus"
+	quest.6E5F45E62FAA2830.quest_desc: [
+		"Draconic's own generator burns fuel into FE: enough to charge the first energy core."
+	]
+	quest.6E5F45E62FAA2830.quest_subtitle: "Fuel to FE"
+	quest.6E5F45E62FAA2830.title: "Generator"
+	quest.6F0586DFCDD3C814.quest_desc: [
+		"Chests and barrels that take upgrades like the backpacks, and can be raised a tier in place without emptying them."
+	]
+	quest.6F0586DFCDD3C814.quest_subtitle: "Chests that grow"
+	quest.6F0586DFCDD3C814.title: "Sophisticated Storage"
+	quest.6F2576670F57506D.quest_desc: [
+		"A saw cuts logs into planks and runs stonecutter recipes on a belt. On a contraption it fells trees."
+	]
+	quest.6F2576670F57506D.quest_subtitle: "Logs and stonecutting"
+	quest.6F2576670F57506D.title: "Mechanical Saw"
+	quest.6FE280B035F3A7FC.quest_desc: [
+		"Stand on a travel anchor and jump or sneak to move to another one in sight, across a large base. The staff of travelling reaches anchors from farther away and blinks you forward."
+	]
+	quest.6FE280B035F3A7FC.quest_subtitle: "Jumping across the Hub"
+	quest.6FE280B035F3A7FC.title: "Travel Anchors"
+	quest.6FF4C7D570416F3F.quest_desc: [
+		"Pickup upgrades send what you pick up straight into the backpack, magnets pull nearby items in."
+	]
+	quest.6FF4C7D570416F3F.quest_subtitle: "Collecting as you go"
+	quest.6FF4C7D570416F3F.title: "Pickup and Magnet"
+	quest.70450644553D78DD.quest_desc: [
+		"Draconium dust does not press. Mix eight tiny piles with powdered obsidian, an ender pearl and lava into an unstable blend, then compact the blend with a sturdy sheet and an amethyst shard into a slug, both over superheat. Mix the slug with a diamond and an eye of ender into a Draconium ingot."
+	]
+	quest.70450644553D78DD.quest_subtitle: "Three steps to an ingot"
+	quest.70450644553D78DD.title: "The Draconium Chain"
+	quest.70497E11A777BA9D.quest_desc: [
+		"Fusion crafting with a dragon heart awakens Draconium into the material of tier three."
+	]
+	quest.70497E11A777BA9D.quest_subtitle: "Fusion and a heart"
+	quest.70497E11A777BA9D.title: "Awakened Draconium"
+	quest.7057DB6E9032B3B6.quest_desc: [
+		"Common from the deepslate line to the mountain tops. Trace: real coal ore. Eight coal bits a cycle, nine press into one coal."
+	]
+	quest.7057DB6E9032B3B6.quest_subtitle: "Overworld, mid and high"
+	quest.7057DB6E9032B3B6.title: "Coal"
+	quest.705A02145E8E3A88.quest_desc: [
+		"Use a &aStabilizer&r on a Node and the Node becomes safe to break: it drops as an item with whatever it had left, ready to be placed closer to home. The Stabilizer is used up."
+		""
+		"A Node broken with a pickaxe without one is gone for good."
+	]
+	quest.705A02145E8E3A88.quest_subtitle: "Taking a Node with you"
+	quest.705A02145E8E3A88.title: "The Stabilizer"
+	quest.70621CFC2ECCC448.quest_desc: [
+		"&aSlag n' Embers&r melts metals in a forge, casts them into parts in moulds and assembles the parts into tools and armour. It also mixes molten metals into alloys."
+		""
+		"The ore is still in your Nodes: the forge works metal, it does not make it."
+	]
+	quest.70621CFC2ECCC448.quest_subtitle: "Melt, cast, forge"
+	quest.70621CFC2ECCC448.title: "&aSlag n' Embers"
+	quest.70E32F96F38B58BA.quest_desc: [
+		"Nine growth matrix fragments, four certus dust, a sturdy sheet and water, compacted over heat, make a &aCertus Growth Matrix&r. Matrix fragments come only from the Flawless."
+	]
+	quest.70E32F96F38B58BA.quest_subtitle: "Nine fragments of a fallen star"
+	quest.70E32F96F38B58BA.title: "A Growth Matrix"
+	quest.711DBEFFFE7B7245.quest_desc: [
+		"A grid of mechanical crafters crafts recipes too big for a crafting table, up to nine by nine. The Common Vein Schema is one of them."
+	]
+	quest.711DBEFFFE7B7245.quest_subtitle: "Big recipes"
+	quest.711DBEFFFE7B7245.title: "Mechanical Crafters"
+	quest.716044A6D74EFE2C.quest_desc: [
+		"The ancient king of a cursed pyramid buried in the sand."
+	]
+	quest.716044A6D74EFE2C.quest_subtitle: "A pyramid in the desert"
+	quest.716044A6D74EFE2C.title: "Ancient Remnant"
+	quest.71992CCEAB730D27.quest_desc: [
+		"Here the &aWhite Sail&r recipe makes one sail, not two, so a full windmill of 128 sails costs as much as the one Extractor it feeds."
+		""
+		"Sixteen sails make a start. Add more as the alloy comes in and the Extractor speeds up with them."
+	]
+	quest.71992CCEAB730D27.quest_subtitle: "Half the usual yield"
+	quest.71992CCEAB730D27.title: "Sails"
+	quest.71A8D7D4470F2280.quest_desc: [
+		"Datura grows from its seeds into Demon's Dream fruit. Eating it lets you see the Otherworld for a while: trees, stone and ore that are otherwise hidden."
+	]
+	quest.71A8D7D4470F2280.quest_subtitle: "Seeing the Otherworld"
+	quest.71A8D7D4470F2280.title: "Demon's Dream"
+	quest.7203E1E3116EC0F3.quest_desc: [
+		"Hold the &aTrace Finder&r and every Node within 12 chunks shows a coloured beam. It takes six copper ingots, a spyglass, an andesite alloy and a cogwheel."
 		""
 		"It is the only way to spot the Nodes inside Dragon Roosts, which leave no Traces."
 	]
-	quest.E559C5BFC79BED64.title: "Gold, Redstone and Lapis"
-	quest.E559C5BFC79BED64.quest_subtitle: "Bits into ingots"
-	quest.E559C5BFC79BED64.quest_desc: [
-		"Gold, Redstone and Lapis Nodes work with the Iron Drill. An Extractor gives bits; nine bits press into one ingot, dust or gem."
+	quest.7203E1E3116EC0F3.quest_subtitle: "Beams over the Nodes"
+	quest.7203E1E3116EC0F3.title: "The Trace Finder"
+	quest.721F9AC40E4FA72D.quest_desc: [
+		"Mine the quarry for what is left. No gold, redstone, lapis or diamond ore forms here, or anywhere else in the world."
 		""
-		"Redstone and lapis come only from their Nodes: villagers do not sell them here."
+		"Take what you need and leave the rest for later: what you mine now has to carry you to your first Node."
 	]
-	quest.49EAB4DD48B93612.title: "Brass and the Nether"
-	quest.49EAB4DD48B93612.quest_subtitle: "Heat for the mixer"
-	quest.49EAB4DD48B93612.quest_desc: [
-		"Brass needs a heated Mixer, so a Blaze Burner, so a trip to the Nether."
+	quest.721F9AC40E4FA72D.quest_subtitle: "Coal, iron, copper, zinc"
+	quest.721F9AC40E4FA72D.title: "Scraps of Ore"
+	quest.727F61A44C99E639.quest_desc: [
+		"Quest progress belongs to your team, and so does claimed land. To play with friends, create a party with &e/ftbteams party create <name>&r, then invite them from the &eMy Team&r button in your inventory."
 		""
-		"Near spawn the Nether keeps its quartz, but its gold, ancient debris, crimson iron and Draconium are gone, as in the Overworld."
+		"Tip: outposts are easier with two. One keeps the base running while the other goes looking for Traces."
 	]
-	quest.8C45F064532376D5.title: "Source, a Bonus"
-	quest.8C45F064532376D5.quest_subtitle: "Magic that helps the machines"
-	quest.8C45F064532376D5.quest_desc: [
-		"The way into Ars Nouveau passes through Create: the Imbuement Chamber needs andesite alloy and a cogwheel besides its gold."
+	quest.727F61A44C99E639.quest_subtitle: "One team, one book"
+	quest.727F61A44C99E639.title: "Playing Together"
+	quest.72AE6B5D33770767.quest_desc: [
+		"The &aInscription Table&r writes a scroll into a free slot of a spell book, where it can be cast again and again."
+	]
+	quest.72AE6B5D33770767.quest_subtitle: "Scrolls into books"
+	quest.72AE6B5D33770767.title: "Inscription Table"
+	quest.72C1857177EB6EAD.quest_desc: [
+		"Deep in the quarry the miners left an &aExtractor&r standing on an &6Iron Node&r: no drill, no power, and the Node almost spent. Find it and look at the Node."
 		""
-		"Liquid Source in an Advanced Extractor makes Gold, Redstone and Lapis Nodes faster and richer. It is a bonus, never a requirement."
+		"&6Nodes&r are the new mines. An Extractor with a drill takes a little ore from one every cycle, and the cracks on the block show what is left. Every Node runs dry in the end."
 	]
-	quest.C7CEE28070FE0711.title: "First Diamonds"
-	quest.C7CEE28070FE0711.quest_subtitle: "An Iron Drill on a Diamond Node"
-	quest.C7CEE28070FE0711.quest_desc: [
-		"There is no diamond ore. An Iron Drill can still work a Diamond Node, slowly and wearing out fast: 27 bits make the 3 diamonds of a Diamond Drill."
+	quest.72C1857177EB6EAD.quest_subtitle: "Under the last Extractor"
+	quest.72C1857177EB6EAD.title: "&6The Old Iron Node"
+	quest.7314EF50A3211ABF.quest_desc: [
+		"Quartz and redstone make rose quartz; sand paper polishes it; with an iron sheet it becomes an &aElectron Tube&r, the brain of the smarter brass parts."
+	]
+	quest.7314EF50A3211ABF.quest_subtitle: "Polished rose quartz"
+	quest.7314EF50A3211ABF.title: "Electron Tube"
+	quest.7397BB868C8F192A.quest_desc: [
+		"The Wilden Chimera, summoned by ritual, drops the &aWilden Tribute&r. Every Infused schema needs one."
+	]
+	quest.7397BB868C8F192A.quest_subtitle: "A tribute to win"
+	quest.7397BB868C8F192A.title: "The Wilden Chimera"
+	quest.73DE5E81A4BEC9AF.quest_desc: [
+		"&aArs Elemental&r adds elemental foci that strengthen one school, elemental armour sets and new spirits. Pick the element you cast most."
+	]
+	quest.73DE5E81A4BEC9AF.quest_subtitle: "Schools of the elements"
+	quest.73DE5E81A4BEC9AF.title: "Ars Elemental"
+	quest.73E675093BB20CBE.quest_desc: [
+		"The outer islands are rich in azure silver Nodes, and the End has the most Draconium Nodes of the three dimensions."
+	]
+	quest.73E675093BB20CBE.quest_subtitle: "Azure silver and Draconium"
+	quest.73E675093BB20CBE.title: "End Outposts"
+	quest.74221407CA65C685.quest_desc: [
+		"On the apparatus, a Common schema with four source gem blocks, a manipulation essence, a Wilden Tribute and two earth essences becomes the &aInfused Vein Schema&r. It costs 5000 Source."
+	]
+	quest.74221407CA65C685.quest_subtitle: "Five thousand Source"
+	quest.74221407CA65C685.title: "Infused Vein Schema"
+	quest.7470D683946F0749.quest_desc: [
+		"With sourcestone pillars and twenty-six family blocks, the Infused schema writes an infinite gold, redstone, lapis, quartz, silver or bort Node."
+	]
+	quest.7470D683946F0749.quest_subtitle: "Gold, redstone, lapis and more"
+	quest.7470D683946F0749.title: "An Endless Precious Node"
+	quest.747F42E9BCC4B612.quest_desc: [
+		"Tier two: the rarer families, most of them deep, high up or in other dimensions."
+	]
+	quest.747F42E9BCC4B612.quest_subtitle: "Column"
+	quest.747F42E9BCC4B612.title: "&6Diamond Drill"
+	quest.748F13F761363E64.quest_desc: [
+		"Break a Node with a pickaxe and it is lost. Use a &aStabilizer&r on it first and the Node drops as an item with whatever it had left, ready to be placed somewhere safer."
 		""
-		"The Diamond Drill opens tier 2: faster diamonds and the Nodes that need it."
+		"Each Stabilizer is used up, and it costs eight Node Fragments and a nether star."
 	]
-	quest.FEF4C102FFC66E45.title: "Dragon Roosts"
-	quest.FEF4C102FFC66E45.quest_subtitle: "Elemental Nodes"
-	quest.FEF4C102FFC66E45.quest_desc: [
-		"Each Dragon Roost hides an elemental Node: fire, ice or lightning. It needs a Diamond Drill, and its cluster crushes into many kinds of bits."
+	quest.748F13F761363E64.quest_subtitle: "Taking a Node with you"
+	quest.748F13F761363E64.title: "The Stabilizer"
+	quest.74ADFD2074F14D43.quest_desc: [
+		"Ribbits build villages in swamps. Their merchants trade fish, rods, buckets and maracas, and nothing that would break the scarcity of this world."
+	]
+	quest.74ADFD2074F14D43.quest_subtitle: "Frogs with a village"
+	quest.74ADFD2074F14D43.title: "Ribbits"
+	quest.74BD2BE2C9A9D6D8.quest_desc: [
+		"Encode a recipe on a blank pattern at the pattern encoding terminal. A pattern tells the network how to make something."
+	]
+	quest.74BD2BE2C9A9D6D8.quest_subtitle: "Writing recipes down"
+	quest.74BD2BE2C9A9D6D8.title: "Patterns"
+	quest.75395D14D670A02E.quest_desc: [
+		"The beast of a sunken city on the sea floor. It cannot be hurt out of the water, so fight it where it lives."
+	]
+	quest.75395D14D670A02E.quest_subtitle: "A sunken city"
+	quest.75395D14D670A02E.title: "The Leviathan"
+	quest.759903668B6ED4BD.quest_desc: [
+		"Apothic's table reads three stats from the shelves around it: Eterna for the level, Quanta for randomness, Arcana for rarer enchantments."
+	]
+	quest.759903668B6ED4BD.quest_subtitle: "Three stats instead of one"
+	quest.759903668B6ED4BD.title: "The Enchanting Table"
+	quest.75B42F021BAA2D61.quest_desc: [
+		"The SAG Mill gets silicon out of sand. Ender IO wants it in conduits, capacitors and alloys."
+	]
+	quest.75B42F021BAA2D61.quest_subtitle: "From sand"
+	quest.75B42F021BAA2D61.title: "Silicon"
+	quest.761D4038B1FE2C00.quest_desc: [
+		"Make an &aEmpty Blaze Burner&r and use it on a blaze in a Nether fortress to catch it. Fed with fuel, the &aBlaze Burner&r heats whatever stands on it."
+	]
+	quest.761D4038B1FE2C00.quest_subtitle: "Heat for the mixer"
+	quest.761D4038B1FE2C00.title: "A Blaze in a Can"
+	quest.765DA07817C38219.quest_desc: [
+		"A glass bottle used on a dead dragon fills with its blood. Bring one of each kind."
+	]
+	quest.765DA07817C38219.quest_subtitle: "Bottled from the dead"
+	quest.765DA07817C38219.title: "Three Bloods"
+	quest.771192921AA24EBC.quest_desc: [
+		"Villagers here do not sell redstone, lapis, quartz, gold or diamond goods: those offers vanish when you open the trade screen. Iron golems drop no iron, witches no redstone, and piglins no longer barter quartz or iron nuggets."
 		""
-		"You do not have to kill the dragon: sneak in, build a temporary outpost, or come back better equipped."
+		"Structure chests and dragon dens can still hold real ore. Treat it as a lucky find, not a supply."
 	]
-	quest.8917B168D16F9B24.title: "Stabilizer"
-	quest.8917B168D16F9B24.quest_subtitle: "Taking a Node with you"
-	quest.8917B168D16F9B24.quest_desc: [
-		"A Node broken by hand is lost. A Stabilizer, made from node fragments and a nether star, lets you pick a Node up with what it has left."
+	quest.771192921AA24EBC.quest_subtitle: "No shortcuts for sale"
+	quest.771192921AA24EBC.title: "Villagers and Loot"
+	quest.7741A4583811353B.quest_desc: [
+		"Two andesite and two iron nuggets make one &aAndesite Alloy&r; zinc nuggets work too. Almost every early &aCreate&r part starts from it: shafts, cogwheels, casings, the drill and the Extractor."
 		""
-		"Contraptions, drills, deployers and gadgets cannot move or break Nodes."
+		"Hover over any Create item and hold &eW&r to watch how it works. Later a &aMixer&r makes the same alloy from half the nuggets."
 	]
-	quest.BC7A58C5C9709FED.title: "Meteorites"
-	quest.BC7A58C5C9709FED.quest_subtitle: "Certus where it fell"
-	quest.BC7A58C5C9709FED.quest_desc: [
-		"Applied Energistics meteorites hold budding certus quartz. It only grows where it fell: broken, it gives a quartz block, and nothing can move it."
+	quest.7741A4583811353B.quest_subtitle: "Every machine starts here"
+	quest.7741A4583811353B.title: "Andesite Alloy"
+	quest.77D844D8ACC9B460.quest_desc: [
+		"Cast heads, blades and plates, add a handle, and assemble the parts into a tool or a piece of armour. Each metal gives its own stats."
+	]
+	quest.77D844D8ACC9B460.quest_subtitle: "Parts into tools"
+	quest.77D844D8ACC9B460.title: "Forged Gear"
+	quest.7839C5B7C645A73B.quest_desc: [
+		"&aArs Ocultas&r adds an altar for Source-paid transmutation. Gold and silver can be traded one for one, at a price in Source."
+	]
+	quest.7839C5B7C645A73B.quest_subtitle: "Transmutation"
+	quest.7839C5B7C645A73B.title: "Ars Ocultas"
+	quest.787BBDAB95DEBDF2.quest_desc: [
+		"A &aSophisticated Backpack&r is worn or carried, and opens with a key. Upgrades slot into it."
+	]
+	quest.787BBDAB95DEBDF2.quest_subtitle: "More pockets"
+	quest.787BBDAB95DEBDF2.title: "A Backpack"
+	quest.78B34314E0250826.quest_desc: [
+		"The hydra lives in swamp caves and grows a new head for every one you cut."
+	]
+	quest.78B34314E0250826.quest_subtitle: "Heads grow back"
+	quest.78B34314E0250826.title: "Hydra"
+	quest.78ECEFA169B14475.quest_desc: [
+		"Hold the &aTrace Finder&r, pick a beam and dig down beneath its Trace until you hit the Node. Look at it to finish this quest."
 		""
-		"Certus Nodes can be crafted later; they run out like natural ones."
+		"Nodes sit deeper than their Traces, sometimes far deeper, in stone or deepslate. Deepslate Nodes hold more than their stone cousins."
 	]
-	quest.7DAAB5341216BBFF.title: "The Atelier"
-	quest.7DAAB5341216BBFF.quest_subtitle: "Writing new veins"
-	quest.7DAAB5341216BBFF.quest_desc: [
-		"The end goal is to write new veins into the world. A Compact Crafting field around a Node that was never mined, the right blocks of its family and a Vein Schema turn it into an infinite Node."
+	quest.78ECEFA169B14475.quest_subtitle: "Dig down and look"
+	quest.78ECEFA169B14475.title: "Under the Trace"
+	quest.7911BC629348A5F2.quest_desc: [
+		"Spell books hold a number of spells and are worn as a curio. Better metals hold more: iron, then gold, diamond and beyond."
+	]
+	quest.7911BC629348A5F2.quest_subtitle: "Slots for spells"
+	quest.7911BC629348A5F2.title: "A Spell Book"
+	quest.79801689FCB7EE59.quest_desc: [
+		"Jump again in mid-air."
+	]
+	quest.79801689FCB7EE59.quest_subtitle: "A second jump"
+	quest.79801689FCB7EE59.title: "Cloud in a Bottle"
+	quest.799D4A81C94F9840.quest_desc: [
+		"Import buses pull from a block, export buses push into one, storage buses make a chest or a vault part of the network. A storage bus on the item vault where your trains unload brings the outposts into your terminal."
+	]
+	quest.799D4A81C94F9840.quest_subtitle: "Talking to the world"
+	quest.799D4A81C94F9840.title: "Buses"
+	quest.79A6327C8421C672.quest_desc: [
+		"&aCreate&r is the backbone of this pack: every Extractor, every outpost and most of your Hub run on its rotation. This chapter is a guide to its parts, grouped around this quest."
 		""
-		"Each Vein Schema passes through Create, Ars Nouveau and the dragons."
+		"Hover over any Create item and hold &eW&r to watch its ponder scene. It shows how a part works better than any text."
 	]
+	quest.79A6327C8421C672.quest_subtitle: "Everything turns"
+	quest.79A6327C8421C672.title: "&aCreate"
+	quest.79AD92DE84FB5438.quest_desc: [
+		"A &aMechanical Crafter&r grid of five by five makes the &aCommon Vein Schema&r: twelve Node Fragments, four precision mechanisms, four echo shards and an ignitium ingot in the centre."
+	]
+	quest.79AD92DE84FB5438.quest_subtitle: "Mechanical crafting, five by five"
+	quest.79AD92DE84FB5438.title: "Common Vein Schema"
+	quest.79ECBC63D51D6041.quest_desc: [
+		"&aOccultism&r summons spirits from the Otherworld and binds them into tools and servants. Its &aDictionary of Spirits&r explains every ritual in detail."
+		""
+		"Here its spirits find no ore: the miners of the Dimensional Mineshaft bring up stone, clay, glowstone and Otherworld blocks, never metal or gems. Iesnium is the exception, mined in the Nether."
+	]
+	quest.79ECBC63D51D6041.quest_subtitle: "Bound spirits do the work"
+	quest.79ECBC63D51D6041.title: "&aOccultism"
+	quest.79FC462856A5F61C.quest_desc: [
+		"With Enchantment Industry, experience becomes a fluid: drained from items and nuggets, pumped and stored in tanks."
+	]
+	quest.79FC462856A5F61C.quest_subtitle: "XP in a pipe"
+	quest.79FC462856A5F61C.title: "Liquid Experience"
+	quest.7A15F5895BE86980.quest_desc: [
+		"The way into &aArs Nouveau&r runs through Create: the Imbuement Chamber needs andesite alloy and a cogwheel besides its gold."
+		""
+		"Placed near Source, it turns amethyst into Source Gems, the base of almost everything in Ars."
+	]
+	quest.7A15F5895BE86980.quest_subtitle: "Magic through machines"
+	quest.7A15F5895BE86980.title: "Into Ars Nouveau"
+	quest.7A8485CEFAD74649.quest_desc: [
+		"With &aArs Creo&r a starbuncle in a wheel turns it, a small source of rotation for Create."
+	]
+	quest.7A8485CEFAD74649.quest_subtitle: "Starbuncle power"
+	quest.7A8485CEFAD74649.title: "Ars Creo"
+	quest.7AD0CCC49605DFE7.quest_desc: [
+		"The goggles show the Otherworld for as long as you wear them."
+	]
+	quest.7AD0CCC49605DFE7.quest_subtitle: "Seeing without eating"
+	quest.7AD0CCC49605DFE7.title: "Otherworld Goggles"
+	quest.7B1C03B60A4E1E35.quest_desc: [
+		"In &aCreate&r any rotation can be geared up to 256 RPM; what limits you is stress. An Extractor at 256 RPM needs 8192 stress units, an Advanced Extractor twice as much."
+		""
+		"A full windmill of 128 sails drives one Extractor, and a Steam Engine on a full boiler drives one Advanced Extractor. Here the White Sail recipe makes one sail, not two."
+	]
+	quest.7B1C03B60A4E1E35.quest_subtitle: "Stress is what costs"
+	quest.7B1C03B60A4E1E35.title: "Speed Is Free"
+	quest.7B31CAFD7C48E138.quest_desc: [
+		"Two blocks tall, placed right on the Node, with a drill inside. It draws 32 stress units for every RPM: 8192 at the full 256 RPM."
+	]
+	quest.7B31CAFD7C48E138.quest_subtitle: "The plain machine"
+	quest.7B31CAFD7C48E138.title: "Extractor"
+	quest.7B3BB6FB1E91E675.quest_desc: [
+		"Banks join into one large buffer of FE that evens out your generators."
+	]
+	quest.7B3BB6FB1E91E675.quest_subtitle: "Storing power"
+	quest.7B3BB6FB1E91E675.title: "Capacitor Bank"
+	quest.7B85726C6E5685A3.quest_desc: [
+		"Wyvern tools and armour run on FE and take modules: mining area, speed, shields, flight. Install modules in the modular item screen."
+	]
+	quest.7B85726C6E5685A3.quest_subtitle: "Modular and charged"
+	quest.7B85726C6E5685A3.title: "Wyvern Gear"
+	quest.7BECBFDCE3DA89C8.quest_desc: [
+		"The marid is the strongest spirit you can bind. Its crafting ritual is the one that writes the Draconic Vein Schema."
+	]
+	quest.7BECBFDCE3DA89C8.quest_subtitle: "The mightiest spirits"
+	quest.7BECBFDCE3DA89C8.title: "A Marid"
+	quest.7CA09E1CC7E38BD2.quest_desc: [
+		"Four iron ingots and an andesite alloy make an &aIron Drill&r. Put it in the old Extractor."
+		""
+		"Drills wear down as they work and break when they are spent. Keep the next one ready, and remember that each costs four ingots of the very iron you are digging for."
+	]
+	quest.7CA09E1CC7E38BD2.quest_subtitle: "Teeth for the Extractor"
+	quest.7CA09E1CC7E38BD2.title: "An Iron Drill"
+	quest.7CB4B189F80D813C.quest_desc: [
+		"Inside the Nether square, quartz ore still forms. Take some home: electron tubes and many machines want it."
+	]
+	quest.7CB4B189F80D813C.quest_subtitle: "Still in the ground"
+	quest.7CB4B189F80D813C.title: "Nether Quartz"
+	quest.7CFB6447AE99F286.quest_desc: [
+		"Fluid tanks over Blaze Burners, filled with water, become a boiler. A &aSteam Engine&r on a full boiler drives one Advanced Extractor, the machine of the next chapter."
+		""
+		"A boiler burns fuel, so it suits an outpost you can supply, or the Hub itself."
+	]
+	quest.7CFB6447AE99F286.quest_subtitle: "A boiler for the big machines"
+	quest.7CFB6447AE99F286.title: "Steam"
+	quest.7DBAA4CFBCF01441.quest_desc: [
+		"Each metal makes the backpack larger and gives it more upgrade slots. The metal comes from your Nodes, so a diamond backpack is a statement."
+	]
+	quest.7DBAA4CFBCF01441.quest_subtitle: "Iron, gold, diamond"
+	quest.7DBAA4CFBCF01441.title: "Bigger Backpacks"
+	quest.7DD744D930D2A7B4.quest_desc: [
+		"Items thrown into spirit fire change: impure chalk becomes real chalk, and a diamond becomes a &aSpirit Attuned Gem&r, the heart of many Occultism items."
+	]
+	quest.7DD744D930D2A7B4.quest_subtitle: "A diamond, attuned"
+	quest.7DD744D930D2A7B4.title: "Spirit Fire"
+	quest.7E1A1586A0DFFD53.quest_desc: [
+		"Blazes spawn in Nether fortresses. Their rods feed Blaze Burners, brew potions and make eyes of ender."
+	]
+	quest.7E1A1586A0DFFD53.quest_subtitle: "From the fortresses"
+	quest.7E1A1586A0DFFD53.title: "Blaze Rods"
+	quest.7E2A1031DC42621D.quest_desc: [
+		"Six brass ingots, a brass casing, a fluid tank and a precision mechanism make the &aAdvanced Extractor&r. It takes a fluid with every cycle and works faster than the plain Extractor."
+		""
+		"It draws twice the stress: one Steam Engine on a full boiler runs one at full speed."
+	]
+	quest.7E2A1031DC42621D.quest_subtitle: "Brass, a tank and precision"
+	quest.7E2A1031DC42621D.title: "The Advanced Extractor"
+	quest.7EB0222E3AF221E9.quest_desc: [
+		"&aArs Nouveau&r runs on &6Source&r, a magical energy stored in jars. In this world you reach it through Create, and it pays you back in Create: liquid Source makes some Nodes faster and richer."
+		""
+		"Source is a bonus, never a gate. Every Node still works without it."
+	]
+	quest.7EB0222E3AF221E9.quest_subtitle: "Machines need magic"
+	quest.7EB0222E3AF221E9.title: "&6Source"
+	quest.7F5631EF012CB192.quest_desc: [
+		"Eight planks around a shaft make a &aWater Wheel&r. Set it in flowing water and it turns, slowly but without rest."
+		""
+		"Every machine draws stress from what turns it. One water wheel can run a press or one small machine; the bigger sources come in the next chapters."
+	]
+	quest.7F5631EF012CB192.quest_subtitle: "Your first power"
+	quest.7F5631EF012CB192.title: "Turning Water"
+	quest.7FA2F7EBDE3D8DE7.quest_desc: [
+		"An &aAdvanced Extractor&r with a Diamond Drill and water, built on the Flawless block, brings up certus quartz bits, and now and then a growth matrix fragment."
+	]
+	quest.7FA2F7EBDE3D8DE7.quest_subtitle: "An outpost on a meteorite"
+	quest.7FA2F7EBDE3D8DE7.title: "Certus Bits"
+	quest.7FF143F4CC942BD8.quest_desc: [
+		"Low in the Nether and rare. Trace: ancient debris Outcrop. Only an Advanced Extractor fed with lava works it, with a Diamond Drill or, twice as fast, a Netherite Drill. Its bits compact into netherite scrap over superheat."
+	]
+	quest.7FF143F4CC942BD8.quest_subtitle: "Nether, low and rare"
+	quest.7FF143F4CC942BD8.title: "Ancient Debris"
+	task.1029E7C436211063.title: "Got it"
+	task.10AC8E082BCCF116.title: "Got it"
+	task.124EE98F9B926C78.title: "An elemental focus"
+	task.139815779C088712.title: "A modular bow"
+	task.14E62EE6C2DE5758.title: "Got it"
+	task.173A6AFD973E0894.title: "A Certus Node"
+	task.178C1E41EEFD2DDD.title: "A forge alloy"
+	task.18471258D670286F.title: "A water wheel"
+	task.188C5ABE0258B269.title: "A Wyvern tool"
+	task.193923302334C570.title: "Got it"
+	task.1BF970726F78B8A6.title: "Bits from a Node"
+	task.1C2937A37FF3A875.title: "Got it"
+	task.1E9CB2BEF1E24078.title: "Scales or bones"
+	task.1EC94F6CA7614103.title: "Got it"
+	task.1FF11DBAAEAF6069.title: "Got it"
+	task.2126054D609C375E.title: "Got it"
+	task.215A15F31586BCA4.title: "Any infinite Node"
+	task.21625F1D593B9910.title: "A photovoltaic module"
+	task.2204A22E4A509A7E.title: "Got it"
+	task.228F71E05650AFCB.title: "Got it"
+	task.25399DC1C9CC8B6A.title: "A modular shield"
+	task.25494FCD2DEE486E.title: "Got it"
+	task.25CB442D5DAD4588.title: "A pickup upgrade"
+	task.2603E839ED7742A2.title: "Got it"
+	task.26D077CFAEEB3E4B.title: "An End bit"
+	task.2779547BAD45C4FA.title: "Got it"
+	task.27A4E41CFF386DBA.title: "Got it"
+	task.27C5C022F6DCF5C7.title: "Got it"
+	task.28BC40A565A4FBD6.title: "An elemental ore cluster"
+	task.2C526C40A23B0876.title: "Something from a critter"
+	task.2C7B0F2C6E136818.title: "Step into the world"
+	task.2D3007C03C23300F.title: "Got it"
+	task.2EBE08A031CAFDAC.title: "A piece of armour"
+	task.2F86E1BF97D19BE6.title: "An upgrade orb"
+	task.2F9F5585975570CD.title: "Got it"
+	task.309F48D20CAE744C.title: "Got it"
+	task.314E473240ED36B4.title: "Got it"
+	task.31B898162AE17169.title: "Got it"
+	task.31D240A7BB6616F4.title: "Got it"
+	task.31EF9C4D12B4C99E.title: "A knife"
+	task.32C6699E401BA4E7.title: "Got it"
+	task.32CD48238E92CDE3.title: "An intermediate infinite Node"
+	task.335B4BC8D2D98A0B.title: "A Nether bit"
+	task.34A5FD560E3EFF91.title: "Any relic"
+	task.36B1483741E65B5D.title: "Got it"
+	task.373017F43BA47CD8.title: "Got it"
+	task.3C70C30AFCD4AC83.title: "Got it"
+	task.3C817D0622A8F5AB.title: "Got it"
+	task.3D33F41BCA10F220.title: "A modular blade"
+	task.3D5A7F3C4D454D2A.title: "Modular armour"
+	task.3DB3983DD7AEDF6A.title: "A bucket of liquid Source"
+	task.3EAB8A6440DFFC5F.title: "Got it"
+	task.3FBE40696C665250.title: "Bits from an Outcrop"
+	task.40630BCF215755F2.title: "A sophisticated chest or barrel"
+	task.4293167A24ED1BF4.title: "Got it"
+	task.435F8616E6F549E6.title: "Got it"
+	task.43860C5480AF0E40.title: "Got it"
+	task.4637CAC245980BA5.title: "Got it"
+	task.47DEA5F9187390D4.title: "A utility upgrade"
+	task.4888163F50BA668D.title: "Got it"
+	task.48E5521A4FCF9A3A.title: "A hearty meal"
+	task.4A17366B5B5A5809.title: "Mage robes"
+	task.4A4CD6ED67736EDA.title: "A common infinite Node"
+	task.4ADE80D4D25B8801.title: "Got it"
+	task.4B2F2C430DA6FC0A.title: "Got it"
+	task.4B319EDFCC23E7FD.title: "Got it"
+	task.4B9A3AB213EA5B2C.title: "Got it"
+	task.4DB1AFD0E95C8AFF.title: "Got it"
+	task.4EE2E0B479926942.title: "A mould"
+	task.510622578E76C778.title: "A dragonsteel ingot"
+	task.513A9A6A37555EC5.title: "Got it"
+	task.51581340A282A439.title: "Got it"
+	task.51870F758653ED80.title: "Got it"
+	task.523F50F63CF95B48.title: "Got it"
+	task.5346023E9F8443AF.title: "Got it"
+	task.534815EF675317E3.title: "An essence"
+	task.55E0AAC336D9906C.title: "Got it"
+	task.560BE346EC220E7A.title: "Got it"
+	task.58AE491A74F2C9BB.title: "A modular tool"
+	task.5C342AE4784E3C01.title: "Got it"
+	task.5C5B26798E1E3F70.title: "Got it"
+	task.5D283114B1E5CB8B.title: "Got it"
+	task.5E7BA0D24FD3CAA7.title: "Got it"
+	task.5F9CFBE61AC095A3.title: "Got it"
+	task.5FD7038AD5F10796.title: "Got it"
+	task.608E078EDB8BA703.title: "Got it"
+	task.60F71EEB5B15C990.title: "A rare infinite Node"
+	task.619AE95288767137.title: "Got it"
+	task.625A651418E243EA.title: "A dragonbone weapon"
+	task.62CA481ECE57C087.title: "A spell book"
+	task.6380E90A73934EDF.title: "Archwood logs"
+	task.66ACB379B6A746BD.title: "Got it"
+	task.680852F447727231.title: "Got it"
+	task.68DABE2123C6AB3E.title: "Got it"
+	task.69E0DB3EACF546DF.title: "A better backpack"
+	task.6AD559A213AB0D9E.title: "Look at the Node"
+	task.6BF7AA08BDC1F6A5.title: "Got it"
+	task.6C724BBF51B7420C.title: "Got it"
+	task.6E725280F10B961B.title: "Got it"
+	task.6E7A85FABDA22FCF.title: "Got it"
+	task.6EDFBE6760D6A378.title: "Got it"
+	task.704407FE44A6ACC3.title: "Got it"
+	task.7140EDFEBC7FFD06.title: "A Sourcelink"
+	task.71CDC377961F7E3C.title: "A Draconic tool"
+	task.72D48E0619AA574A.title: "Got it"
+	task.741FADD4F762677C.title: "Got it"
+	task.75A8832A54F97109.title: "Got it"
+	task.76A1F5BB625DB65C.title: "Bits from your Nodes"
+	task.76B5475D243F9D51.title: "Got it"
+	task.76DB0E3257CCFA9F.title: "Got it"
+	task.784CF0F6011EEA52.title: "A special shelf"
+	task.7A78FC497F62D70A.title: "Got it"
 }

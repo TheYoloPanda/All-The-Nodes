@@ -1,0 +1,352 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "hexagon"
+	filename: "ice_and_fire"
+	group: "3A6E73BA90668EF9"
+	icon: {
+		id: "iceandfire:dragon_skull_fire"
+	}
+	id: "143452DF986467D6"
+	images: [ ]
+	order_index: 0
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "iceandfire:dragon_skull_fire"
+			}
+			id: "37DFA9451B44519C"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6E63162A053D8F57"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "31D240A7BB6616F4"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["37DFA9451B44519C"]
+			id: "2714C91A438D9826"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "3FFB85B27F38EACD"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "5C7DA375B2BA7A8D"
+				item: { count: 1, id: "iceandfire:bestiary" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2714C91A438D9826"]
+			icon: {
+				id: "iceandfire:dragonscales_red"
+			}
+			id: "6ADB41835A189B19"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "68E8E2A636F776D9"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "1E9CB2BEF1E24078"
+				item: { components: { "ftbfiltersystem:filter": "or(item(iceandfire:dragonscales_red)item(iceandfire:dragonbone))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["6ADB41835A189B19"]
+			icon: {
+				id: "iceandfire:dragonbone_sword"
+			}
+			id: "65C67EE210A2906E"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6E7A77AD9545B5C0"
+				type: "xp"
+				xp: 25
+			}]
+			size: 0.75d
+			tasks: [{
+				id: "625A651418E243EA"
+				item: { components: { "ftbfiltersystem:filter": "or(item(iceandfire:dragonbone_sword)item(iceandfire:dragonbone_bow))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["2714C91A438D9826"]
+			id: "48CCD47DFE4A1C44"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4FBF632678785D60"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "13B38F392892398E"
+				item: { count: 1, id: "iceandfire:dragonegg_red" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["48CCD47DFE4A1C44"]
+			id: "36D97F92424C5859"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7172FD2FA5014C23"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "11E0854781A4A93F"
+					item: { count: 1, id: "iceandfire:dragon_meal" }
+					type: "item"
+				}
+				{
+					id: "2B3871237B924972"
+					item: { count: 1, id: "iceandfire:dragon_horn" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"6ADB41835A189B19"
+				"36D97F92424C5859"
+			]
+			id: "64CC2B27570C1B56"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "302E145FFAA203D8"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "20FB1EFA609D8808"
+					item: { count: 1, id: "iceandfire:dragonforge_fire_core" }
+					type: "item"
+				}
+				{
+					id: "1875F3F0EF604E9C"
+					item: { count: 1, id: "iceandfire:dragonforge_fire_brick" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["64CC2B27570C1B56"]
+			icon: {
+				id: "iceandfire:dragonsteel_fire_ingot"
+			}
+			id: "1EF8439DA1A00CEF"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "42DBB00362554939"
+				type: "xp"
+				xp: 25
+			}]
+			size: 1.25d
+			tasks: [{
+				id: "510622578E76C778"
+				item: { components: { "ftbfiltersystem:filter": "or(item(iceandfire:dragonsteel_fire_ingot)item(iceandfire:dragonsteel_ice_ingot)item(iceandfire:dragonsteel_lightning_ingot))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["2714C91A438D9826"]
+			id: "18DD9B236624B301"
+			min_width: 300
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "50A2764401E79418"
+				type: "xp"
+				xp: 10
+			}]
+			size: 0.75d
+			tasks: [{
+				id: "68E46D005F69F816"
+				item: { count: 1, id: "iceandfire:cyclops_eye" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["2714C91A438D9826"]
+			id: "2690BDAD767A0126"
+			min_width: 300
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "25AB04F2A90862BF"
+				type: "xp"
+				xp: 10
+			}]
+			size: 0.75d
+			tasks: [{
+				id: "100FB9761E65EB7C"
+				item: { count: 1, id: "iceandfire:sea_serpent_scales_blue" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["2714C91A438D9826"]
+			id: "1C3AC0DE38695F81"
+			min_width: 300
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2E2F0500D15C1415"
+				type: "xp"
+				xp: 10
+			}]
+			size: 0.75d
+			tasks: [{
+				id: "10234873B0E640C5"
+				item: { count: 1, id: "iceandfire:hippogryph_egg" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["2714C91A438D9826"]
+			id: "4A5D0BB765ECD2A8"
+			min_width: 300
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "482352701CF0FAD6"
+				type: "xp"
+				xp: 10
+			}]
+			size: 0.75d
+			tasks: [{
+				id: "2AA859DF5203F5DA"
+				item: { count: 1, id: "iceandfire:deathworm_chitin_yellow" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["2714C91A438D9826"]
+			id: "286E71847BD3621D"
+			min_width: 300
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "3E9697119C2DA7D7"
+				type: "xp"
+				xp: 10
+			}]
+			size: 0.75d
+			tasks: [{
+				id: "37B5B35ABFBFE106"
+				item: { count: 1, id: "iceandfire:pixie_dust" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["2714C91A438D9826"]
+			id: "4D735EC6ACF1C705"
+			min_width: 300
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "32C08CB3BD3D1D70"
+				type: "xp"
+				xp: 10
+			}]
+			size: 0.75d
+			tasks: [{
+				id: "6D4551055ADCF707"
+				item: { count: 1, id: "iceandfire:gorgon_head" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["2714C91A438D9826"]
+			id: "78B34314E0250826"
+			min_width: 300
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1C6FAF44573AC416"
+				type: "xp"
+				xp: 10
+			}]
+			size: 0.75d
+			tasks: [{
+				id: "4D5125393A394D58"
+				item: { count: 1, id: "iceandfire:hydra_heart" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["2714C91A438D9826"]
+			id: "18B2F5B4FDEE5883"
+			min_width: 300
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "639E669100D13A9D"
+				type: "xp"
+				xp: 10
+			}]
+			size: 0.75d
+			tasks: [{
+				id: "40333FE554E42C3E"
+				item: { count: 1, id: "iceandfire:amphithere_feather" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 5.0d
+		}
+	]
+}

@@ -1,0 +1,335 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "field_notes"
+	group: ""
+	icon: {
+		id: "minecraft:writable_book"
+	}
+	id: "6EE4D7746AB9196B"
+	images: [ ]
+	order_index: 1
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:stone"
+			}
+			id: "67F185F4DCE1FCAB"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "400D984D0A66CD40"
+				type: "xp"
+				xp: 10
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "704407FE44A6ACC3"
+				type: "checkmark"
+			}]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "kubejs:diamond_outcrop"
+			}
+			id: "39B273E848996DB6"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "40723E00FF0E49CA"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "2126054D609C375E"
+				type: "checkmark"
+			}]
+			x: -4.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "createreautomatedtraces:trace_finder"
+			}
+			id: "7203E1E3116EC0F3"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6B533F6E08303EAF"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "4B319EDFCC23E7FD"
+				type: "checkmark"
+			}]
+			x: -4.0d
+			y: 3.5d
+		}
+		{
+			icon: {
+				id: "minecraft:netherrack"
+			}
+			id: "24A12BB17B1BD36E"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6234301C539DB394"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "193923302334C570"
+				type: "checkmark"
+			}]
+			x: -4.0d
+			y: 5.0d
+		}
+		{
+			icon: {
+				id: "minecraft:emerald"
+			}
+			id: "771192921AA24EBC"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "469DB2A0E4CF9BF2"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "66ACB379B6A746BD"
+				type: "checkmark"
+			}]
+			x: -4.0d
+			y: 6.5d
+		}
+		{
+			icon: {
+				id: "createreautomated:iron_node"
+			}
+			id: "5F2E02AFEC95C22E"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2B7E81018F6CBBC1"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "5C342AE4784E3C01"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "create:windmill_bearing"
+			}
+			id: "7B1C03B60A4E1E35"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "760211E51C0B1731"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "4DB1AFD0E95C8AFF"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "create:shaft"
+			}
+			id: "4B009C5C848F0DE5"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "417D170355132D93"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "3C70C30AFCD4AC83"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			icon: {
+				id: "createreautomated:node_fragment"
+			}
+			id: "1B48C3569C96988C"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "26DC009B9CC74A99"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "4B2F2C430DA6FC0A"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			icon: {
+				id: "createreautomated:stabilizer"
+			}
+			id: "748F13F761363E64"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "27EFB2A470A753BF"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "27A4E41CFF386DBA"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 6.5d
+		}
+		{
+			icon: {
+				id: "createreautomated:diamond_bit"
+			}
+			id: "2A3BD9B8A67F6498"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7977E8BE5450A2A6"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "5346023E9F8443AF"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			icon: {
+				id: "sauce:source_fluid_bucket"
+			}
+			id: "28116E5D97719748"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "368D77A3B8DCD1C2"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				id: "4293167A24ED1BF4"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "ars_nouveau:imbuement_chamber"
+			}
+			id: "7A15F5895BE86980"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7654852C91411719"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "4888163F50BA668D"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "kubejs:fire_node"
+			}
+			id: "1C7046B6A46286A1"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7C10D95A3EA28CB1"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "6C724BBF51B7420C"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 3.5d
+		}
+		{
+			icon: {
+				id: "ae2:sky_stone_block"
+			}
+			id: "69D4BF1945470F9F"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "53DAB7F0FE1B8292"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "25494FCD2DEE486E"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 5.0d
+		}
+		{
+			icon: {
+				id: "kubejs:common_vein_schema"
+			}
+			id: "24FC52C5E4DBD0EB"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "11191FCE664A25F0"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "5C5B26798E1E3F70"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 6.5d
+		}
+	]
+}

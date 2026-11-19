@@ -1,0 +1,210 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "food"
+	group: "3A6E73BA90668EF9"
+	icon: {
+		id: "farmersdelight:cooking_pot"
+	}
+	id: "49CCB32D95EDFDBC"
+	images: [ ]
+	order_index: 4
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:bread"
+			}
+			id: "34529D5C926622F6"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1FF173FE5152932E"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "36B1483741E65B5D"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["34529D5C926622F6"]
+			icon: {
+				id: "farmersdelight:flint_knife"
+			}
+			id: "4056509D9518AA4D"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "20438C27C52A7151"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "31EF9C4D12B4C99E"
+				item: { components: { "ftbfiltersystem:filter": "or(item(farmersdelight:flint_knife)item(farmersdelight:iron_knife))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["4056509D9518AA4D"]
+			id: "307A6631CA77A8EC"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2A2EA48AD31DE7CC"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "2EA586F084F74777"
+				item: { count: 1, id: "farmersdelight:cutting_board" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["34529D5C926622F6"]
+			icon: {
+				id: "farmersdelight:tomato"
+			}
+			id: "28ADF7B023180415"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "3B42927850041CDB"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "1F462F43C0898460"
+					item: { count: 1, id: "farmersdelight:tomato" }
+					type: "item"
+				}
+				{
+					id: "26A74FE3814C7A98"
+					item: { count: 1, id: "farmersdelight:cabbage" }
+					type: "item"
+				}
+				{
+					id: "5EDE7D15152BEF4E"
+					item: { count: 1, id: "farmersdelight:onion" }
+					type: "item"
+				}
+				{
+					id: "2342D84EB4E054D2"
+					item: { count: 1, id: "farmersdelight:rice" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"28ADF7B023180415"
+				"307A6631CA77A8EC"
+			]
+			id: "2F5316F065A4619E"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "60A0334A14B07AF9"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "6393A2A8DEADFC7F"
+				item: { count: 1, id: "farmersdelight:cooking_pot" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2F5316F065A4619E"]
+			id: "6B2A171A8BB00B84"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "62564DA6341721F6"
+				type: "xp"
+				xp: 25
+			}]
+			size: 0.75d
+			tasks: [
+				{
+					id: "1FD812D185588040"
+					item: { count: 1, id: "farmersdelight:stove" }
+					type: "item"
+				}
+				{
+					id: "4F2A5D831E4D7128"
+					item: { count: 1, id: "farmersdelight:skillet" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["2F5316F065A4619E"]
+			icon: {
+				id: "farmersdelight:beef_stew"
+			}
+			id: "297575EFB70879D7"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1588452393BF4F83"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "48E5521A4FCF9A3A"
+				item: { components: { "ftbfiltersystem:filter": "or(item(farmersdelight:beef_stew)item(farmersdelight:vegetable_soup)item(farmersdelight:pasta_with_meatballs)item(farmersdelight:shepherds_pie))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["297575EFB70879D7"]
+			id: "5A964BAC2C4E7B3A"
+			min_width: 300
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "119A2CE06CF685E6"
+				type: "xp"
+				xp: 25
+			}]
+			size: 0.75d
+			tasks: [
+				{
+					id: "51B62D88CCC5B878"
+					item: { count: 1, id: "farmersdelight:organic_compost" }
+					type: "item"
+				}
+				{
+					id: "63B4E3964FF26F5F"
+					item: { count: 1, id: "farmersdelight:rich_soil" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+	]
+}

@@ -1,0 +1,135 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "welcome"
+	group: ""
+	icon: {
+		id: "ftbquests:book"
+	}
+	id: "6E2BD93FD49E3E4E"
+	images: [ ]
+	order_index: 0
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "createreautomated:iron_node"
+			}
+			icon_scale: 0.9d
+			id: "5ECE265F7012D3CF"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 8
+					id: "39E62D6355AEAF3D"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "4A451D7BABB50851"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "hexagon"
+			size: 2.5d
+			tasks: [{
+				dimension: "minecraft:overworld"
+				id: "2C7B0F2C6E136818"
+				type: "dimension"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5ECE265F7012D3CF"]
+			icon: {
+				id: "ftbquests:book"
+			}
+			id: "5096F40EEC422C43"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "701324E78B3DCFAD"
+				type: "xp"
+				xp: 10
+			}]
+			size: 1.25d
+			tasks: [{
+				id: "5F9CFBE61AC095A3"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5ECE265F7012D3CF"]
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "4EBA6D348EF8FB3A"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "3C7C0D6C87226648"
+				type: "xp"
+				xp: 10
+			}]
+			size: 1.25d
+			tasks: [{
+				id: "2779547BAD45C4FA"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5ECE265F7012D3CF"]
+			icon: {
+				id: "minecraft:player_head"
+			}
+			id: "727F61A44C99E639"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "74C78BF1098B55D3"
+				type: "xp"
+				xp: 10
+			}]
+			size: 1.25d
+			tasks: [{
+				id: "4B9A3AB213EA5B2C"
+				type: "checkmark"
+			}]
+			x: -1.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["5ECE265F7012D3CF"]
+			icon: {
+				id: "createreautomated:extractor"
+			}
+			id: "513C1C708B15E5B8"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5CE3DDE2487813FF"
+				type: "xp"
+				xp: 10
+			}]
+			size: 1.25d
+			tasks: [{
+				id: "31B898162AE17169"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 2.5d
+		}
+	]
+}

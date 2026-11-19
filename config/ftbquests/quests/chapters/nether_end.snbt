@@ -1,0 +1,219 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "hexagon"
+	filename: "nether_end"
+	group: "3A6E73BA90668EF9"
+	icon: {
+		id: "minecraft:netherrack"
+	}
+	id: "6688DF48306C8744"
+	images: [ ]
+	order_index: 2
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:netherrack"
+			}
+			id: "520BE91F1BB9E458"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2302646D1447F30F"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "5E7BA0D24FD3CAA7"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["520BE91F1BB9E458"]
+			icon: {
+				id: "minecraft:obsidian"
+			}
+			id: "314BF6E1B0DDA242"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "59D661C19B2D330B"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				dimension: "minecraft:the_nether"
+				id: "2E9114683F098074"
+				type: "dimension"
+			}]
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["314BF6E1B0DDA242"]
+			id: "7E1A1586A0DFFD53"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "17F437DF4D6146D7"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "4CE1B5CA01AFEF43"
+				item: { count: 1, id: "minecraft:blaze_rod" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["7E1A1586A0DFFD53"]
+			id: "16B70ECDC69F7277"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "401B41F71E9FC68A"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				count: 3L
+				id: "5B72BA53B734B4A7"
+				item: { count: 1, id: "minecraft:wither_skeleton_skull" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["314BF6E1B0DDA242"]
+			id: "221B6DA697BB6587"
+			min_width: 300
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "685625DD23E0C16F"
+				type: "xp"
+				xp: 25
+			}]
+			size: 0.75d
+			tasks: [{
+				id: "72E64CA105327B9A"
+				item: { count: 1, id: "minecraft:gilded_blackstone" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["314BF6E1B0DDA242"]
+			icon: {
+				id: "kubejs:crimson_iron_node"
+			}
+			id: "6051757D617943B1"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "3D9BFF269F8708A0"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "335B4BC8D2D98A0B"
+				item: { components: { "ftbfiltersystem:filter": "or(item(kubejs:crimson_iron_bit)item(createreautomated:ancient_debris_bit)item(createreautomated:quartz_bit))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["520BE91F1BB9E458"]
+			icon: {
+				id: "minecraft:ender_eye"
+			}
+			id: "12BC8551B779EBCE"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "518FAF4BE873675E"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				dimension: "minecraft:the_end"
+				id: "7C5A859156E66651"
+				type: "dimension"
+			}]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["12BC8551B779EBCE"]
+			icon: {
+				id: "minecraft:dragon_egg"
+			}
+			id: "1B64D9FD7C7B0C56"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "643E974012DD37C3"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [{
+				entity: "minecraft:ender_dragon"
+				id: "7401B28A81DD07AC"
+				type: "kill"
+				value: 1L
+			}]
+			x: 4.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1B64D9FD7C7B0C56"]
+			id: "55EE77007A516A2C"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4DEAAB33FCC7FE31"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "249595AB77BD6C93"
+				item: { count: 1, id: "minecraft:shulker_shell" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["1B64D9FD7C7B0C56"]
+			icon: {
+				id: "kubejs:azure_silver_node"
+			}
+			id: "73E675093BB20CBE"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "58D5F12ED8886629"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "26D077CFAEEB3E4B"
+				item: { components: { "ftbfiltersystem:filter": "or(item(kubejs:azure_silver_bit)item(kubejs:tiny_pile_of_draconium_dust))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.0d
+		}
+	]
+}

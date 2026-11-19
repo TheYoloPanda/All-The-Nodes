@@ -1,0 +1,194 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "slag_n_embers"
+	group: "45D2183E4243080A"
+	icon: {
+		id: "slag:brick_forge"
+	}
+	id: "64DA64A5AE04D133"
+	images: [ ]
+	order_index: 2
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "slag:brick_forge"
+			}
+			id: "70621CFC2ECCC448"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6B0D079CAD4A60B5"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "5FD7038AD5F10796"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["70621CFC2ECCC448"]
+			id: "1028E5B2C4DE5348"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5EB98FCB34868281"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "318939BFA8F17347"
+					item: { count: 1, id: "slag:brick_forge" }
+					type: "item"
+				}
+				{
+					id: "7B160B1170E95639"
+					item: { count: 1, id: "slag:crucible" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1028E5B2C4DE5348"]
+			id: "1CE2255D9DB0347F"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "12EEA9917F75BE1F"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "583009B5EE8C84B0"
+					item: { count: 1, id: "slag:drain" }
+					type: "item"
+				}
+				{
+					id: "2AD0BA39E53E63DB"
+					item: { count: 1, id: "slag:crucible_interface" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["1CE2255D9DB0347F"]
+			id: "2BB213B99893AB01"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "3768A9176823702F"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "2000D9FA3F94AB2E"
+					item: { count: 1, id: "slag:table" }
+					type: "item"
+				}
+				{
+					id: "1A77741748DECC28"
+					item: { count: 1, id: "slag:basin" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["1028E5B2C4DE5348"]
+			icon: {
+				id: "slag:cast_iron_mold"
+			}
+			id: "5D04E2CC5C82B55E"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "20AD910BB123E2E1"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "4EE2E0B479926942"
+				item: { components: { "ftbfiltersystem:filter": "or(item(slag:sandstone_mold)item(slag:terracotta_mold)item(slag:cast_iron_mold))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["5D04E2CC5C82B55E"]
+			id: "3FD6D119FFD69E7C"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "44DF6E87DCCCDE7A"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "3BB50C43C9E4ACEF"
+				item: { count: 1, id: "slag:cast_iron_ingot" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["2BB213B99893AB01"]
+			id: "77D844D8ACC9B460"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "46083121A2EF86B9"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "54510FCB7E2D50C4"
+				item: { count: 1, id: "slag:dynamic_part" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"77D844D8ACC9B460"
+				"3FD6D119FFD69E7C"
+			]
+			icon: {
+				id: "slag:rose_gold_ingot"
+			}
+			id: "65CDC60919BC9D5F"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "43060ED2523D83EE"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "178C1E41EEFD2DDD"
+				item: { components: { "ftbfiltersystem:filter": "or(item(slag:rose_gold_ingot)item(slag:deep_alloy))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 0.0d
+		}
+	]
+}

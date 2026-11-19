@@ -1,0 +1,244 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "hexagon"
+	filename: "cataclysm"
+	group: "3A6E73BA90668EF9"
+	icon: {
+		id: "cataclysm:ignitium_ingot"
+	}
+	id: "1FD7E2ADDD6DD49F"
+	images: [ ]
+	order_index: 1
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "cataclysm:flame_eye"
+			}
+			id: "4E30F9A506940413"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6A2ED11ED914F15C"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "75A8832A54F97109"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4E30F9A506940413"]
+			icon: {
+				id: "cataclysm:ignis_spawn_egg"
+			}
+			id: "287C51290A82D487"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5E0E63824998FAA3"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			size: 1.25d
+			tasks: [{
+				entity: "cataclysm:ignis"
+				id: "1CC203B3CFA90BDB"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["287C51290A82D487"]
+			icon: {
+				id: "cataclysm:netherite_monstrosity_spawn_egg"
+			}
+			id: "4BD2B5B1EF452E19"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2A246DA993CFF9DF"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			size: 1.0d
+			tasks: [{
+				entity: "cataclysm:netherite_monstrosity"
+				id: "56170F3376402AF6"
+				type: "kill"
+				value: 1L
+			}]
+			x: 4.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["4BD2B5B1EF452E19"]
+			icon: {
+				id: "cataclysm:ender_guardian_spawn_egg"
+			}
+			id: "66FA35177D30E54E"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "783E0E423AADC2DD"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			size: 1.0d
+			tasks: [{
+				entity: "cataclysm:ender_guardian"
+				id: "2C25D519CB40E45E"
+				type: "kill"
+				value: 1L
+			}]
+			x: 7.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["66FA35177D30E54E"]
+			icon: {
+				id: "cataclysm:the_harbinger_spawn_egg"
+			}
+			id: "6536D5D5D3BF9BE2"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2527D3153DF78445"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			size: 1.0d
+			tasks: [{
+				entity: "cataclysm:the_harbinger"
+				id: "2E4B10BAAF65A4B4"
+				type: "kill"
+				value: 1L
+			}]
+			x: 9.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["4E30F9A506940413"]
+			icon: {
+				id: "cataclysm:the_leviathan_spawn_egg"
+			}
+			id: "75395D14D670A02E"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4B01A0802A1BF46D"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			size: 1.0d
+			tasks: [{
+				entity: "cataclysm:the_leviathan"
+				id: "39B682D4BCACAFA6"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["75395D14D670A02E"]
+			icon: {
+				id: "cataclysm:ancient_remnant_spawn_egg"
+			}
+			id: "716044A6D74EFE2C"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4AF9EC091F44CBD9"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			size: 1.0d
+			tasks: [{
+				entity: "cataclysm:ancient_remnant"
+				id: "495AAE41079D982E"
+				type: "kill"
+				value: 1L
+			}]
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["716044A6D74EFE2C"]
+			icon: {
+				id: "cataclysm:maledictus_spawn_egg"
+			}
+			id: "6DCA0ED080A8AD77"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "63029D7C4C1A3A39"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			size: 1.0d
+			tasks: [{
+				entity: "cataclysm:maledictus"
+				id: "221338A18853DD74"
+				type: "kill"
+				value: 1L
+			}]
+			x: 7.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6DCA0ED080A8AD77"]
+			icon: {
+				id: "cataclysm:scylla_spawn_egg"
+			}
+			id: "3C8B59A2E6C633E6"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "31BAD9430A5D9FD5"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			size: 1.0d
+			tasks: [{
+				entity: "cataclysm:scylla"
+				id: "1FC76CF3DEDF3AA6"
+				type: "kill"
+				value: 1L
+			}]
+			x: 9.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4E30F9A506940413"]
+			icon: {
+				id: "cataclysm:abyss_eye"
+			}
+			id: "4E618F0815B38846"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "3967801918359E59"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			size: 0.75d
+			tasks: [{
+				id: "2F9F5585975570CD"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 2.5d
+		}
+	]
+}

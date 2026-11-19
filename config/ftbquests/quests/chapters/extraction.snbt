@@ -1,0 +1,329 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "gear"
+	filename: "extraction"
+	group: "142BD1C64E02250F"
+	icon: {
+		id: "createreautomated:extractor"
+	}
+	id: "215FE72003F069E4"
+	images: [ ]
+	order_index: 1
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "createreautomated:extractor"
+			}
+			id: "54900E683C0AC9D0"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1C3587FEDDE3CED8"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "76DB0E3257CCFA9F"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["54900E683C0AC9D0"]
+			id: "7B31CAFD7C48E138"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7421E28B137D4ECF"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "36988066A46D5F81"
+				item: { count: 1, id: "createreautomated:extractor" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7B31CAFD7C48E138"]
+			id: "243A778A6BDD9114"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5237504B5D6C626A"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "6AEC3360E41243B6"
+				item: { count: 1, id: "createreautomated:advanced_extractor" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7B31CAFD7C48E138"]
+			icon: {
+				id: "create:speedometer"
+			}
+			id: "2699B22A2C782029"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "58B66D1DB0539B6F"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "1029E7C436211063"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["54900E683C0AC9D0"]
+			id: "1D5877ADDE5CCD1F"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1550283FEC6121B5"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "4E51A901EACAF1D8"
+				item: { count: 1, id: "createreautomated:iron_drill" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1D5877ADDE5CCD1F"]
+			id: "13822C13199135ED"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "67879088A49331E1"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "3F5AA55E12E0CC42"
+				item: { count: 1, id: "createreautomated:diamond_drill" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["13822C13199135ED"]
+			id: "3AFAC4DB9017C217"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "42E6A7534C14A8E9"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "2C374D394E275C79"
+				item: { count: 1, id: "createreautomated:netherite_drill" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1D5877ADDE5CCD1F"]
+			icon: {
+				id: "createreautomated:iron_drill"
+			}
+			id: "372FFB32E0549672"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "665035F22B893237"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			size: 0.75d
+			tasks: [{
+				id: "3C817D0622A8F5AB"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 3.25d
+		}
+		{
+			dependencies: ["2699B22A2C782029"]
+			icon: {
+				id: "createreautomated:iron_node"
+			}
+			id: "547CA8CD513A372E"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "124F91EB4F2F4686"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "4637CAC245980BA5"
+				type: "checkmark"
+			}]
+			x: 8.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["547CA8CD513A372E"]
+			id: "5277997949EE78A8"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "160C6741AA9E2578"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "25426A775045A933"
+				item: { count: 1, id: "createreautomated:node_fragment" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5277997949EE78A8"]
+			id: "232E72747D3EEFF6"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4288E80731F9EA12"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "63F7EF5A16D2B183"
+				item: { count: 1, id: "createreautomated:stabilizer" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["547CA8CD513A372E"]
+			icon: {
+				id: "minecraft:obsidian"
+			}
+			id: "10E089C9A2B9AC67"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4144E301FBAB4F4C"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "72D48E0619AA574A"
+				type: "checkmark"
+			}]
+			x: 10.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["54900E683C0AC9D0"]
+			id: "1A69565F47E0230F"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "63833BEC2A8BF6DD"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "2EF0F4C856E53598"
+				item: { count: 1, id: "create:mechanical_press" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["1A69565F47E0230F"]
+			id: "114B1538BFA4870C"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2D3C1B4C592F40D9"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "673D47C54B31063A"
+				item: { count: 1, id: "create:blaze_cake" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["114B1538BFA4870C"]
+			id: "70450644553D78DD"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7297A3C20437364E"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "24F98F533E969DCA"
+				item: { count: 1, id: "kubejs:compressed_draconium_slug" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"232E72747D3EEFF6"
+				"10E089C9A2B9AC67"
+			]
+			icon: {
+				id: "createreautomated:infinite_iron_node"
+			}
+			id: "2868CC5CD800E363"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7595F07DF8F19FE6"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "215A15F31586BCA4"
+				item: { components: { "ftbfiltersystem:filter": "or(item(createreautomated:infinite_iron_node)item(createreautomated:infinite_copper_node)item(createreautomated:infinite_zinc_node)item(kubejs:infinite_coal_node))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 1.5d
+		}
+	]
+}

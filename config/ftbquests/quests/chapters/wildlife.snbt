@@ -1,0 +1,165 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "hexagon"
+	filename: "wildlife"
+	group: "3A6E73BA90668EF9"
+	icon: {
+		id: "crittersandcompanions:ferret_spawn_egg"
+	}
+	id: "5DD9876C06D75668"
+	images: [ ]
+	order_index: 3
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:creeper_head"
+			}
+			id: "42F7EFECFE43948F"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7F2A7B840665B3E7"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "51581340A282A439"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["42F7EFECFE43948F"]
+			icon: {
+				id: "minecraft:creeper_head"
+			}
+			id: "4DDC13D08DAC29B2"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "15475D1C13BC32D1"
+				type: "xp"
+				xp: 25
+			}]
+			size: 0.75d
+			tasks: [{
+				entity: "minecraft:creeper"
+				id: "2226327F6A70BC68"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["4DDC13D08DAC29B2"]
+			icon: {
+				id: "minecraft:ender_pearl"
+			}
+			id: "1D63D11C048B05E0"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "666E6732C95498D7"
+				type: "xp"
+				xp: 25
+			}]
+			size: 0.75d
+			tasks: [{
+				entity: "minecraft:enderman"
+				id: "12B8B32A8A18A449"
+				type: "kill"
+				value: 1L
+			}]
+			x: 4.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["1D63D11C048B05E0"]
+			icon: {
+				id: "minecraft:carved_pumpkin"
+			}
+			id: "2053A67AC19D309C"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "22CDC2B680D86FBC"
+				type: "xp"
+				xp: 10
+			}]
+			size: 0.75d
+			tasks: [{
+				id: "1FF11DBAAEAF6069"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["42F7EFECFE43948F"]
+			icon: {
+				id: "crittersandcompanions:silk"
+			}
+			id: "15CD5C6FC296E782"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2F6AA778606D896E"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "2C526C40A23B0876"
+				item: { components: { "ftbfiltersystem:filter": "or(item(crittersandcompanions:silk)item(crittersandcompanions:pearl)item(crittersandcompanions:dragonfly_wing))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["15CD5C6FC296E782"]
+			id: "468E64E3BCCAB40F"
+			min_width: 300
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2DD67A1F614F7A34"
+				type: "xp"
+				xp: 25
+			}]
+			size: 0.75d
+			tasks: [{
+				id: "6B9E7C6AD605FF3A"
+				item: { count: 1, id: "crittersandcompanions:grappling_hook" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["15CD5C6FC296E782"]
+			id: "74ADFD2074F14D43"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "16EB3EF41471F7A3"
+				type: "xp"
+				xp: 25
+			}]
+			size: 0.75d
+			tasks: [{
+				id: "7DFEA8CE145E03EC"
+				item: { count: 1, id: "ribbits:maraca" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.5d
+		}
+	]
+}

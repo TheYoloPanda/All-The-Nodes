@@ -1,0 +1,267 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "silent_gear"
+	group: "45D2183E4243080A"
+	icon: {
+		id: "silentgear:pickaxe"
+	}
+	id: "2B058BA6DBDE0D90"
+	images: [ ]
+	order_index: 0
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "silentgear:guide_book"
+			}
+			id: "2A25D5F741E34C3F"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1CE88CEC6EF6836F"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "2204A22E4A509A7E"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2A25D5F741E34C3F"]
+			id: "25E584003E3D9904"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4E63A3F96628C5DB"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "14EBE09E40E68258"
+				item: { count: 1, id: "silentgear:blueprint_paper" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["25E584003E3D9904"]
+			id: "4EC3EFEE828A9AE3"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5D7C8B6CAA02ADEE"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "38040FD0962CED7A"
+					item: { count: 1, id: "silentgear:pickaxe_blueprint" }
+					type: "item"
+				}
+				{
+					id: "554D0D5F939F5CB2"
+					item: { count: 1, id: "silentgear:rod_blueprint" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["4EC3EFEE828A9AE3"]
+			id: "18F317E3A0FA733B"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2AC45DE440F48D38"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "542368F9B3B08E1B"
+				item: { count: 1, id: "silentgear:pickaxe" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["18F317E3A0FA733B"]
+			id: "13E4E0CF520C670D"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5A85C3C02E59EC69"
+				type: "xp"
+				xp: 25
+			}]
+			size: 0.75d
+			tasks: [
+				{
+					id: "12FF677D1C202350"
+					item: { count: 1, id: "silentgear:binding_blueprint" }
+					type: "item"
+				}
+				{
+					id: "10A256B02F500D0E"
+					item: { count: 1, id: "silentgear:grip_blueprint" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["18F317E3A0FA733B"]
+			id: "202BEF9AFF120308"
+			min_width: 300
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2E7C157D9926ADFA"
+				type: "xp"
+				xp: 25
+			}]
+			size: 0.75d
+			tasks: [{
+				id: "2998E3E058A71241"
+				item: { count: 1, id: "silentgear:crude_repair_kit" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["202BEF9AFF120308"]
+			id: "2282AE2B603F9E85"
+			min_width: 300
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7D446A45534ED0A4"
+				type: "xp"
+				xp: 25
+			}]
+			size: 0.75d
+			tasks: [{
+				id: "100B7443B1292D5B"
+				item: { count: 1, id: "silentgear:salvager" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["25E584003E3D9904"]
+			id: "607117C8921500F6"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6C0A3F15DDD3C5A0"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "23D720DA30E07DBF"
+					item: { count: 1, id: "silentgear:bort" }
+					type: "item"
+				}
+				{
+					id: "48211AA3046D1F3A"
+					item: { count: 1, id: "silentgear:crimson_iron_ingot" }
+					type: "item"
+				}
+				{
+					id: "570E992A6894316C"
+					item: { count: 1, id: "silentgear:azure_silver_ingot" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["607117C8921500F6"]
+			id: "3FD5F6CBD22FFEAC"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7A410B711D709639"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "4AC93F7F1857E192"
+				item: { count: 1, id: "silentgear:alloy_forge" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3FD5F6CBD22FFEAC"]
+			id: "52AEA10E73DA55F0"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6C39FA4E469C3078"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "1FC8F3A46C2BD14A"
+					item: { count: 1, id: "silentgear:crimson_steel_ingot" }
+					type: "item"
+				}
+				{
+					id: "3825E766B46238DF"
+					item: { count: 1, id: "silentgear:blaze_gold_ingot" }
+					type: "item"
+				}
+				{
+					id: "30CA33F390E1FC69"
+					item: { count: 1, id: "silentgear:azure_electrum_ingot" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"13E4E0CF520C670D"
+				"52AEA10E73DA55F0"
+			]
+			icon: {
+				id: "silentgear:helmet"
+			}
+			id: "14D62A35529CA89C"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2291BCDEE5BBBD8A"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "2EBE08A031CAFDAC"
+				item: { components: { "ftbfiltersystem:filter": "or(item(silentgear:helmet)item(silentgear:chestplate)item(silentgear:leggings)item(silentgear:boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 0.0d
+		}
+	]
+}

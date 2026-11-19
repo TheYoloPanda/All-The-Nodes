@@ -1,0 +1,345 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "outposts"
+	group: "310D9B01EC950E5A"
+	icon: {
+		id: "create:windmill_bearing"
+	}
+	id: "59F6E56D94C73A96"
+	images: [ ]
+	order_index: 2
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "createreautomated:extractor"
+			}
+			id: "3569AA19AEBA00C6"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "163FC1005AE69BCB"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "373017F43BA47CD8"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3569AA19AEBA00C6"]
+			id: "1F670310215F3628"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "20A8EA00BA426426"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "117318D2B84E8F4F"
+				item: { count: 1, id: "create:windmill_bearing" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["1F670310215F3628"]
+			id: "71992CCEAB730D27"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1209192FB0CF0B04"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				count: 16L
+				id: "53841D434217E105"
+				item: { count: 1, id: "create:white_sail" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["3569AA19AEBA00C6"]
+			icon: {
+				id: "createreautomated:gold_node"
+			}
+			id: "2B083EA4AA671C1D"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "3B5815B07A73EED1"
+				type: "xp"
+				xp: 25
+			}]
+			size: 1.25d
+			tasks: [{
+				id: "2933FB179789DD81"
+				observation_type: "block_tag"
+				observe_type: 1
+				timer: 0L
+				to_observe: "createreautomated:ore_nodes/gold_nodes"
+				type: "observation"
+			}]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2B083EA4AA671C1D"]
+			id: "206EF4367B9DF2C1"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "40AB6112D46CE028"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "24EE68A0E99C17A5"
+				item: { count: 1, id: "createreautomated:gold_bit" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["206EF4367B9DF2C1"]
+			id: "1730A8CF13F6A0B2"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1E84C4B24DF380B1"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "7294009C53E8A6E0"
+				item: { count: 1, id: "minecraft:gold_ingot" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1730A8CF13F6A0B2"]
+			id: "13CC82DD03F35C58"
+			min_width: 300
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "391F059E28AD8E46"
+				type: "xp"
+				xp: 25
+			}]
+			size: 0.75d
+			tasks: [{
+				id: "65C0ACACE758A51D"
+				item: { count: 1, id: "create:goggles" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 3.25d
+		}
+		{
+			dependencies: ["3569AA19AEBA00C6"]
+			id: "14E4D5B17689D567"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "28D0C64C585F8A0C"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "534DD14C805DC05C"
+				item: { count: 1, id: "minecraft:redstone" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["14E4D5B17689D567"]
+			id: "2FB4FA4251C299FB"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7C6137A082E26A80"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "6702DC1B72D0FD43"
+				item: { count: 1, id: "minecraft:lapis_lazuli" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3569AA19AEBA00C6"]
+			icon: {
+				id: "minecraft:obsidian"
+			}
+			id: "5172F9A25828238F"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "73008147319325CB"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				dimension: "minecraft:the_nether"
+				id: "3248CD198C9CA547"
+				type: "dimension"
+			}]
+			x: 2.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["5172F9A25828238F"]
+			id: "7CB4B189F80D813C"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "771AAA7043B0FBFF"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "6176E88D7C03A480"
+				item: { count: 1, id: "minecraft:quartz" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["5172F9A25828238F"]
+			id: "761D4038B1FE2C00"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "121227794D122FEC"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "2B1303681DED7857"
+				item: { count: 1, id: "create:blaze_burner" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["761D4038B1FE2C00"]
+			id: "4CBC22B71B208F58"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5DFF01B1F97BED06"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "564CF06189D869A7"
+				item: { count: 1, id: "create:brass_ingot" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["4CBC22B71B208F58"]
+			id: "7CFB6447AE99F286"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5A9C9A9DE9577075"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "1712FD6F11C80483"
+				item: { count: 1, id: "create:steam_engine" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["4CBC22B71B208F58"]
+			id: "1157E5C0C28C88A2"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "29A023F136673546"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "7EA128B7FFE77B7A"
+					item: { count: 1, id: "create:track" }
+					type: "item"
+				}
+				{
+					id: "75C2D3AAB8071595"
+					item: { count: 1, id: "create:track_station" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"71992CCEAB730D27"
+				"4CBC22B71B208F58"
+				"1730A8CF13F6A0B2"
+			]
+			id: "373B6FBBBEE6B636"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "6C23FB6B54F4BD04"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 8
+					id: "60B586CC8D1621F2"
+					item: {
+						count: 1
+						id: "minecraft:baked_potato"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "10CD4D58058BD52C"
+				item: { count: 1, id: "create:precision_mechanism" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: -1.0d
+		}
+	]
+}

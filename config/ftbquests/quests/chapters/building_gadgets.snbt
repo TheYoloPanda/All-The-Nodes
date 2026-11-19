@@ -1,0 +1,137 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "building_gadgets"
+	group: "45D2183E4243080A"
+	icon: {
+		id: "buildinggadgets2:gadget_building"
+	}
+	id: "5EB6AF73B02FC62C"
+	images: [ ]
+	order_index: 4
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "buildinggadgets2:gadget_building"
+			}
+			id: "49EA0E1568F4ACDA"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "28055EB58B337D8A"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "32C6699E401BA4E7"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["49EA0E1568F4ACDA"]
+			id: "3AAEB32A6461858B"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5D39340D23551F52"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "4B9DDC1C6E653F7B"
+				item: { count: 1, id: "buildinggadgets2:gadget_building" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3AAEB32A6461858B"]
+			id: "67232C65D0BA1F51"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2196A9DD877B5C6B"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "60240838115AF6C8"
+				item: { count: 1, id: "buildinggadgets2:gadget_exchanging" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["3AAEB32A6461858B"]
+			id: "17AB09C576AB396B"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5069A5BA1E09CBCB"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "2E35AB78803D54C8"
+				item: { count: 1, id: "buildinggadgets2:gadget_copy_paste" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["17AB09C576AB396B"]
+			id: "47666FA3DCF12517"
+			min_width: 300
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "286664DF8C531E55"
+				type: "xp"
+				xp: 25
+			}]
+			size: 0.75d
+			tasks: [
+				{
+					id: "152640AFF3992374"
+					item: { count: 1, id: "buildinggadgets2:template_manager" }
+					type: "item"
+				}
+				{
+					id: "14E73A7508BA51A4"
+					item: { count: 1, id: "buildinggadgets2:template" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3AAEB32A6461858B"]
+			id: "504091BA9A15EDE2"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "658B89A2A10281B5"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "2D509EDC740362FC"
+				item: { count: 1, id: "buildinggadgets2:gadget_destruction" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 1.5d
+		}
+	]
+}

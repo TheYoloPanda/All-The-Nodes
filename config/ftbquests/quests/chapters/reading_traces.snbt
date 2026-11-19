@@ -1,0 +1,280 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "reading_traces"
+	group: "310D9B01EC950E5A"
+	icon: {
+		id: "createreautomatedtraces:trace_finder"
+	}
+	id: "4614AFF00F11C906"
+	images: [ ]
+	order_index: 1
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:compass"
+			}
+			id: "5F00564F8133B0D4"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "10B29173C9C5CDF0"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "513A9A6A37555EC5"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5F00564F8133B0D4"]
+			icon: {
+				id: "kubejs:gold_outcrop"
+			}
+			id: "5114573844303446"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2BFBDC8320E2AD06"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "10AC8E082BCCF116"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5114573844303446"]
+			icon: {
+				id: "createreautomated:gold_bit"
+			}
+			id: "680F9AC9070F7547"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1C8AE592F0884744"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "3FBE40696C665250"
+				item: { components: { "ftbfiltersystem:filter": "or(item(createreautomated:gold_bit)item(kubejs:tiny_pile_of_redstone_dust)item(kubejs:lapis_bit)item(createreautomated:diamond_bit)item(kubejs:emerald_bit)item(kubejs:bort_bit)item(kubejs:silver_bit)item(kubejs:tiny_pile_of_sapphire_dust))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5114573844303446"]
+			icon: {
+				id: "createreautomated:copper_node"
+			}
+			id: "78ECEFA169B14475"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5AF622F4F7544EF8"
+				type: "xp"
+				xp: 25
+			}]
+			size: 1.25d
+			tasks: [{
+				id: "60730D695B50115D"
+				observation_type: "block_tag"
+				observe_type: 1
+				timer: 0L
+				to_observe: "createreautomated:ore_nodes"
+				type: "observation"
+			}]
+			x: 4.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["78ECEFA169B14475"]
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "58F0B99A1601176C"
+			min_width: 300
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "3A688E762D726B74"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			size: 0.75d
+			tasks: [{
+				id: "1C2937A37FF3A875"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["78ECEFA169B14475"]
+			id: "55F80F4329F9DDB0"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1CE9AFE784DD5525"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "77DB573C4C9CF468"
+				item: { count: 1, id: "createreautomated:extractor" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["55F80F4329F9DDB0"]
+			id: "2BF41E04ACD9744E"
+			min_width: 300
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2A05A15AACFA7AD6"
+				type: "xp"
+				xp: 25
+			}]
+			size: 0.75d
+			tasks: [{
+				count: 2L
+				id: "66C7A910D3121817"
+				item: { count: 1, id: "createreautomated:iron_drill" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["55F80F4329F9DDB0"]
+			id: "1E1ED2803D1D1CBF"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "66EAFEED378DA7BC"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "18471258D670286F"
+				item: { components: { "ftbfiltersystem:filter": "or(item(create:water_wheel)item(create:large_water_wheel))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["1E1ED2803D1D1CBF"]
+			id: "646DA765324B2DC2"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "3216FBB625465AB1"
+				type: "xp"
+				xp: 25
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "1BF970726F78B8A6"
+				item: { components: { "ftbfiltersystem:filter": "or(item(createreautomated:iron_bit)item(createreautomated:copper_bit)item(createreautomated:zinc_bit)item(kubejs:coal_bit))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["646DA765324B2DC2"]
+			id: "52BC6CA4A19E7C12"
+			min_width: 300
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "63A7B28560BA2F5D"
+				type: "xp"
+				xp: 25
+			}]
+			size: 0.75d
+			tasks: [{
+				id: "4CC3F8ED8FACD6BC"
+				item: { count: 1, id: "createreautomated:node_fragment" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["646DA765324B2DC2"]
+			icon: {
+				id: "minecraft:chest"
+			}
+			id: "2A658249045CE3DC"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2CD9463869BEABE4"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "560BE346EC220E7A"
+				type: "checkmark"
+			}]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2A658249045CE3DC"]
+			icon: {
+				id: "createreautomated:copper_bit"
+			}
+			id: "5F22EA20CDD662A4"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "7AD8E45B403333D3"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 8
+					id: "2D346C3A93D76217"
+					item: {
+						count: 1
+						id: "minecraft:cooked_porkchop"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				count: 64L
+				id: "76A1F5BB625DB65C"
+				item: { components: { "ftbfiltersystem:filter": "or(item(createreautomated:iron_bit)item(createreautomated:copper_bit)item(createreautomated:zinc_bit)item(kubejs:coal_bit))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 0.0d
+		}
+	]
+}

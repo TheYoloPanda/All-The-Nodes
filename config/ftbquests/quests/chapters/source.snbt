@@ -1,0 +1,247 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "source"
+	group: "310D9B01EC950E5A"
+	icon: {
+		id: "ars_nouveau:source_gem"
+	}
+	id: "228D338A9B04221C"
+	images: [ ]
+	order_index: 3
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "ars_nouveau:source_jar"
+			}
+			id: "7EB0222E3AF221E9"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "535743844DFCE9F4"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "523F50F63CF95B48"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7EB0222E3AF221E9"]
+			icon: {
+				id: "ars_nouveau:blue_archwood_log"
+			}
+			id: "33DB85E08D0CAB58"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2D5465469DCA2667"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "6380E90A73934EDF"
+				item: { components: { "ftbfiltersystem:filter": "or(item(ars_nouveau:blue_archwood_log)item(ars_nouveau:red_archwood_log)item(ars_nouveau:green_archwood_log)item(ars_nouveau:purple_archwood_log))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["33DB85E08D0CAB58"]
+			id: "4AE9DAE7448F3259"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "39F2822E8D019B8A"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "3793047226889C82"
+				item: { count: 1, id: "ars_nouveau:imbuement_chamber" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["4AE9DAE7448F3259"]
+			id: "54437B53F8CE0F72"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5D28297D16DD81E8"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "79BBA6A5B13BFB45"
+				item: { count: 1, id: "ars_nouveau:source_gem" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["54437B53F8CE0F72"]
+			id: "1BE176AD44C4E909"
+			min_width: 300
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "3B8416E37A4D7AB6"
+				type: "xp"
+				xp: 25
+			}]
+			size: 0.75d
+			tasks: [{
+				id: "26377AD0BE2ECB18"
+				item: { count: 1, id: "ars_nouveau:novice_spell_book" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["54437B53F8CE0F72"]
+			id: "2C71A9E82271E70B"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "45B8DEC764ADEC7F"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "1BB014B63A787937"
+				item: { count: 1, id: "ars_nouveau:source_jar" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["2C71A9E82271E70B"]
+			icon: {
+				id: "ars_nouveau:agronomic_sourcelink"
+			}
+			id: "273648DBBEF71A1C"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "50321588489E62FE"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "7140EDFEBC7FFD06"
+				item: { components: { "ftbfiltersystem:filter": "or(item(ars_nouveau:agronomic_sourcelink)item(ars_nouveau:volcanic_sourcelink)item(ars_nouveau:mycelial_sourcelink)item(ars_nouveau:vitalic_sourcelink)item(ars_nouveau:alchemical_sourcelink))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["2C71A9E82271E70B"]
+			id: "1136BD45C3D79EDE"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "708EEEC7E50B3842"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "4A8A32F5E4D8617C"
+				item: { count: 1, id: "starbunclemania:source_condenser" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7EB0222E3AF221E9"]
+			id: "7E2A1031DC42621D"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2CD3495924C2549F"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "6B52B4EB652A18F9"
+				item: { count: 1, id: "createreautomated:advanced_extractor" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7E2A1031DC42621D"]
+			id: "3772121706E2AAE5"
+			min_width: 300
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "22E2E7DE13E7D5BF"
+				type: "xp"
+				xp: 25
+			}]
+			size: 0.75d
+			tasks: [{
+				id: "4A855FDEBA47DDD9"
+				item: { count: 1, id: "minecraft:water_bucket" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"1136BD45C3D79EDE"
+				"7E2A1031DC42621D"
+			]
+			icon: {
+				id: "sauce:source_fluid_bucket"
+			}
+			id: "224EC3BEC45DDF99"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "1D822A278EE5F3EE"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 8
+					id: "14F20CDC5BFE8D4B"
+					item: {
+						count: 1
+						id: "minecraft:cooked_salmon"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "3DB3983DD7AEDF6A"
+				item: { components: { "ftbfiltersystem:filter": "or(item(sauce:source_fluid_bucket)item(starbunclemania:source_fluid_bucket))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 0.5d
+		}
+	]
+}

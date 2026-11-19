@@ -1,0 +1,223 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "storage_travel"
+	group: "45D2183E4243080A"
+	icon: {
+		id: "sophisticatedbackpacks:backpack"
+	}
+	id: "2C330CD8C4E432C0"
+	images: [ ]
+	order_index: 5
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "sophisticatedbackpacks:backpack"
+			}
+			id: "1C59A8793E330691"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "53F768743AF023F0"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "14E62EE6C2DE5758"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1C59A8793E330691"]
+			id: "787BBDAB95DEBDF2"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6040287C3C178939"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "2E70CB711A9260B5"
+				item: { count: 1, id: "sophisticatedbackpacks:backpack" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["787BBDAB95DEBDF2"]
+			icon: {
+				id: "sophisticatedbackpacks:iron_backpack"
+			}
+			id: "7DBAA4CFBCF01441"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "3EF3BC33924F4FFF"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "69E0DB3EACF546DF"
+				item: { components: { "ftbfiltersystem:filter": "or(item(sophisticatedbackpacks:iron_backpack)item(sophisticatedbackpacks:gold_backpack)item(sophisticatedbackpacks:diamond_backpack))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["787BBDAB95DEBDF2"]
+			icon: {
+				id: "sophisticatedbackpacks:magnet_upgrade"
+			}
+			id: "6FF4C7D570416F3F"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "229BDEF6431A7CC8"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "25CB442D5DAD4588"
+				item: { components: { "ftbfiltersystem:filter": "or(item(sophisticatedbackpacks:pickup_upgrade)item(sophisticatedbackpacks:magnet_upgrade))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"7DBAA4CFBCF01441"
+				"6FF4C7D570416F3F"
+			]
+			icon: {
+				id: "sophisticatedbackpacks:feeding_upgrade"
+			}
+			id: "4D12BF337D711CF4"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "208E33F15F166369"
+				type: "xp"
+				xp: 25
+			}]
+			size: 0.75d
+			tasks: [{
+				id: "47DEA5F9187390D4"
+				item: { components: { "ftbfiltersystem:filter": "or(item(sophisticatedbackpacks:feeding_upgrade)item(sophisticatedbackpacks:refill_upgrade)item(sophisticatedbackpacks:crafting_upgrade))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["1C59A8793E330691"]
+			icon: {
+				id: "sophisticatedstorage:chest"
+			}
+			id: "6F0586DFCDD3C814"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6D80B77521970E95"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "40630BCF215755F2"
+				item: { components: { "ftbfiltersystem:filter": "or(item(sophisticatedstorage:chest)item(sophisticatedstorage:barrel))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6F0586DFCDD3C814"]
+			id: "28DB65364C0FC0AB"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "48C141FE686D61A4"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "2C061C95593EB8C7"
+				item: { count: 1, id: "sophisticatedstorage:controller" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6F0586DFCDD3C814"]
+			id: "5538C9D85C8A251F"
+			min_width: 300
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "753B2020D4A5E17B"
+				type: "xp"
+				xp: 25
+			}]
+			size: 0.75d
+			tasks: [{
+				id: "69190A7BB7E1F988"
+				item: { count: 1, id: "sophisticatedstorage:compacting_upgrade" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["28DB65364C0FC0AB"]
+			icon: {
+				id: "minecraft:elytra"
+			}
+			id: "1A7C67B9187B3AF0"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6E5C92F79CE804C9"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "27C5C022F6DCF5C7"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1A7C67B9187B3AF0"]
+			id: "15143D9176803EE7"
+			min_width: 300
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2EFA1CFADC9DCBEC"
+				type: "xp"
+				xp: 25
+			}]
+			size: 0.75d
+			tasks: [{
+				id: "5821BBE88278FD92"
+				item: { count: 1, id: "minecraft:elytra" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 1.5d
+		}
+	]
+}

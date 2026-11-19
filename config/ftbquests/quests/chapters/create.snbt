@@ -1,0 +1,762 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "gear"
+	filename: "create"
+	group: "20BB1A07CA22D43D"
+	icon: {
+		id: "create:cogwheel"
+	}
+	id: "3B7C68A918B17EB0"
+	images: [ ]
+	order_index: 0
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "create:cogwheel"
+			}
+			id: "79A6327C8421C672"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6DB353071FEDD968"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "68DABE2123C6AB3E"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["79A6327C8421C672"]
+			icon: {
+				id: "create:crushed_raw_iron"
+			}
+			id: "1AB1839091467C60"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1500A2E875CA9662"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			size: 0.75d
+			tasks: [{
+				id: "741FADD4F762677C"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["79A6327C8421C672"]
+			id: "33E43FD636AA61FF"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "3E870AC9B2B8440F"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "5E2A2F55EEF1D0A2"
+					item: { count: 1, id: "create:gearbox" }
+					type: "item"
+				}
+				{
+					id: "4D5E71236293F478"
+					item: { count: 1, id: "create:large_cogwheel" }
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["33E43FD636AA61FF"]
+			id: "5ABBA9416CBF5A00"
+			min_width: 300
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "23C884161A0A0D73"
+				type: "xp"
+				xp: 25
+			}]
+			size: 0.75d
+			tasks: [
+				{
+					id: "235FD03BD2845D42"
+					item: { count: 1, id: "create:speedometer" }
+					type: "item"
+				}
+				{
+					id: "2A9E0909F190BD14"
+					item: { count: 1, id: "create:stressometer" }
+					type: "item"
+				}
+			]
+			x: -5.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["33E43FD636AA61FF"]
+			id: "419CBA60020A7C68"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7464E0748B988938"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "463750E230C0DCBC"
+					item: { count: 1, id: "create:clutch" }
+					type: "item"
+				}
+				{
+					id: "166586233CB26178"
+					item: { count: 1, id: "create:gearshift" }
+					type: "item"
+				}
+			]
+			x: -5.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["419CBA60020A7C68"]
+			id: "1127DF8FBECD98B8"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "75D93BE4944388CF"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "143837E7F4E1B242"
+				item: { count: 1, id: "create:rotation_speed_controller" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["79A6327C8421C672"]
+			id: "68E475D1AD14792D"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7C6E1E896F034B8E"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "1FE9F0C0BE11F3D4"
+				item: { count: 1, id: "create:millstone" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["68E475D1AD14792D"]
+			id: "683E5D289A43B965"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "70FDBCBC198FED2E"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				count: 2L
+				id: "79EC683E8AD3609F"
+				item: { count: 1, id: "create:crushing_wheel" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["79A6327C8421C672"]
+			id: "23ABDD82B3B8728E"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "63597084E1F834E3"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "5FF66E15D57E5599"
+				item: { count: 1, id: "create:encased_fan" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["23ABDD82B3B8728E"]
+			id: "2D9DD906A66336BB"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7EC36BF853976168"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "7EDD5A7160365A26"
+				item: { count: 1, id: "create:deployer" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["79A6327C8421C672"]
+			id: "23FE9795096BB208"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6A899D193153423A"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "41EF6317E28243FA"
+				item: { count: 1, id: "create:mechanical_mixer" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["23FE9795096BB208"]
+			id: "1DC7B5DABCF06277"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "60B0A5A2C677E902"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "2CB35B91975B931F"
+					item: { count: 1, id: "create:spout" }
+					type: "item"
+				}
+				{
+					id: "6DBCCFB38494634D"
+					item: { count: 1, id: "create:item_drain" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -5.0d
+		}
+		{
+			dependencies: [
+				"2D9DD906A66336BB"
+				"1DC7B5DABCF06277"
+			]
+			id: "711DBEFFFE7B7245"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6079057113F1CC68"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				count: 9L
+				id: "27E4DB81E71406E0"
+				item: { count: 1, id: "create:mechanical_crafter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["23FE9795096BB208"]
+			id: "7314EF50A3211ABF"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4633EAF701BB6A1F"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "7D38D1722831D621"
+				item: { count: 1, id: "create:electron_tube" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["683E5D289A43B965"]
+			id: "6F2576670F57506D"
+			min_width: 300
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2D990934F6B60B07"
+				type: "xp"
+				xp: 25
+			}]
+			size: 0.75d
+			tasks: [{
+				id: "413D5CFB78D197D4"
+				item: { count: 1, id: "create:mechanical_saw" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["79A6327C8421C672"]
+			id: "4B10B0D2BF895475"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1607CBE24A11BCDE"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "17BDD34EAFB403BC"
+				item: { count: 1, id: "create:belt_connector" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4B10B0D2BF895475"]
+			id: "5B0AE061C0CCD117"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "64971C41623AB424"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "2F49361744CBCB5B"
+					item: { count: 1, id: "create:andesite_funnel" }
+					type: "item"
+				}
+				{
+					id: "6132F3C308049120"
+					item: { count: 1, id: "create:chute" }
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["4B10B0D2BF895475"]
+			id: "55A0607255A655BE"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6FE5D08EC0750229"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "4780B5B660154D23"
+				item: { count: 1, id: "create:item_vault" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["5B0AE061C0CCD117"]
+			id: "3FFBD4D1CF99FA11"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "40BE54A9B62E3A54"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "4AD1A093B14F64A8"
+				item: { count: 1, id: "create:mechanical_arm" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["55A0607255A655BE"]
+			id: "33D223F0941B0FCB"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1D1A8C3784391339"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "2CE6243AD963BC93"
+					item: { count: 1, id: "create:brass_tunnel" }
+					type: "item"
+				}
+				{
+					id: "789F3EB012260043"
+					item: { count: 1, id: "create:smart_chute" }
+					type: "item"
+				}
+			]
+			x: 7.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["55A0607255A655BE"]
+			id: "5AF54FD9C9D04A13"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4428C0CB3F44C86D"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "465D48BA34C9F07E"
+					item: { count: 1, id: "create:fluid_pipe" }
+					type: "item"
+				}
+				{
+					id: "69A12361E6397849"
+					item: { count: 1, id: "create:mechanical_pump" }
+					type: "item"
+				}
+				{
+					id: "26EEC5DD6BDE33E9"
+					item: { count: 1, id: "create:fluid_tank" }
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"3FFBD4D1CF99FA11"
+				"33D223F0941B0FCB"
+			]
+			id: "246B1DD7B882C884"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "3FC2D6E65D6C9ECD"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "2D62D8AADDB818C8"
+					item: { count: 1, id: "create:packager" }
+					type: "item"
+				}
+				{
+					id: "2450F931213170FE"
+					item: { count: 1, id: "create:package_frogport" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["246B1DD7B882C884"]
+			id: "33B0EE05A2F4E780"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6DC7CD5300A2DBA1"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "7FC0CE82ABCC7FCE"
+					item: { count: 1, id: "create:stock_link" }
+					type: "item"
+				}
+				{
+					id: "1152F3694ED0737A"
+					item: { count: 1, id: "create:stock_ticker" }
+					type: "item"
+				}
+			]
+			x: 11.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["79A6327C8421C672"]
+			id: "50D29EF775ADDFAE"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5387B2034555BB09"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "17F5A82AD5D5556D"
+				item: { count: 1, id: "create:track" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["50D29EF775ADDFAE"]
+			id: "25E446739C1526B4"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6B4F340EBC7D8FE4"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "3ADF2111F0C28628"
+					item: { count: 1, id: "create:track_station" }
+					type: "item"
+				}
+				{
+					id: "6181FEF95DD91CE5"
+					item: { count: 1, id: "create:controls" }
+					type: "item"
+				}
+				{
+					id: "27561337CAA45729"
+					item: { count: 1, id: "create:railway_casing" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["25E446739C1526B4"]
+			id: "5FE126EAF2CE6497"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "25B4E84A53B83A09"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "1DA20C1268515D08"
+				item: { count: 1, id: "create:schedule" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["25E446739C1526B4"]
+			id: "1246BDDE47FD1C13"
+			min_width: 300
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7C01738D52496D77"
+				type: "xp"
+				xp: 25
+			}]
+			size: 0.75d
+			tasks: [{
+				id: "1F6972549DAE6EE3"
+				item: { count: 1, id: "create:track_signal" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["79A6327C8421C672"]
+			id: "1F638590433D7A19"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4F6C802204E404C0"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "19BB54F68828CEDC"
+					item: { count: 1, id: "create:mechanical_bearing" }
+					type: "item"
+				}
+				{
+					id: "7EEB0868A281AF9E"
+					item: { count: 1, id: "create:super_glue" }
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["1F638590433D7A19"]
+			id: "357C9204FAD97F17"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1B7A2458BEA09DB6"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "7CCABF480740027D"
+					item: { count: 1, id: "create:mechanical_piston" }
+					type: "item"
+				}
+				{
+					id: "1147C858C89FAFA8"
+					item: { count: 1, id: "create:gantry_carriage" }
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["357C9204FAD97F17"]
+			id: "2FC00F951778BFCB"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "22FDCAEC2A9401C8"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "4F5E7A98F32E9AB2"
+					item: { count: 1, id: "create:mechanical_drill" }
+					type: "item"
+				}
+				{
+					id: "61DD4558476A0A41"
+					item: { count: 1, id: "create:mechanical_harvester" }
+					type: "item"
+				}
+			]
+			x: -6.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["357C9204FAD97F17"]
+			id: "30C7DE497188CCCC"
+			min_width: 300
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "14D4ADB30DC0B345"
+				type: "xp"
+				xp: 25
+			}]
+			size: 0.75d
+			tasks: [{
+				id: "145579A4059B8B0B"
+				item: { count: 1, id: "create:portable_storage_interface" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["79A6327C8421C672"]
+			id: "2D8F3431A76F3D4E"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1CA71818067FBE60"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "78C5FBFA25543D1C"
+				item: { count: 1, id: "create:wrench" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["2D8F3431A76F3D4E"]
+			id: "323956033384E386"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "363C7FCF6D133BD7"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "241F7233A6386911"
+					item: { count: 1, id: "create:schematic_table" }
+					type: "item"
+				}
+				{
+					id: "2B315B8734B202E6"
+					item: { count: 1, id: "create:schematicannon" }
+					type: "item"
+				}
+			]
+			x: -6.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["323956033384E386"]
+			id: "56C72BD4685F1A3D"
+			min_width: 300
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2055D0A6C23443B2"
+				type: "xp"
+				xp: 25
+			}]
+			size: 0.75d
+			tasks: [{
+				id: "30B20188D67853C9"
+				item: { count: 1, id: "create:copper_backtank" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -5.0d
+		}
+	]
+}

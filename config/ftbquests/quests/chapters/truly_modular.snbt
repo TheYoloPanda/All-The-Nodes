@@ -1,0 +1,167 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "truly_modular"
+	group: "45D2183E4243080A"
+	icon: {
+		id: "miapi:modular_work_bench"
+	}
+	id: "5FF77B02FE7D998D"
+	images: [ ]
+	order_index: 1
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "miapi:modular_work_bench"
+			}
+			id: "540BEFA158032260"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4245EF745D08B087"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "6E725280F10B961B"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["540BEFA158032260"]
+			id: "29365D7C4E89FA41"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7C0900626FB5CEA6"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "11F991157935AECC"
+				item: { count: 1, id: "miapi:modular_work_bench" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["29365D7C4E89FA41"]
+			icon: {
+				id: "miapi:modular_sword"
+			}
+			id: "29925DF1061CA296"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "75158EBB40993CD6"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "3D33F41BCA10F220"
+				item: { components: { "ftbfiltersystem:filter": "or(item(miapi:modular_sword)item(miapi:modular_longsword)item(miapi:modular_katana)item(miapi:modular_dagger))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["29365D7C4E89FA41"]
+			icon: {
+				id: "miapi:modular_pickaxe"
+			}
+			id: "2DA7839E39C17704"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "642D1708FF8F2F09"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "58AE491A74F2C9BB"
+				item: { components: { "ftbfiltersystem:filter": "or(item(miapi:modular_pickaxe)item(miapi:modular_axe)item(miapi:modular_shovel)item(miapi:modular_mattock))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["29365D7C4E89FA41"]
+			icon: {
+				id: "miapi:modular_bow"
+			}
+			id: "46914CB25E8D5CD9"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2DB7AE9AFBABEA73"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "139815779C088712"
+				item: { components: { "ftbfiltersystem:filter": "or(item(miapi:modular_bow)item(miapi:modular_crossbow))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"29925DF1061CA296"
+				"2DA7839E39C17704"
+				"46914CB25E8D5CD9"
+			]
+			icon: {
+				id: "miapi:modular_chestplate"
+			}
+			id: "48DE6662C5CD094F"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "57103135FC6AB23D"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "3D5A7F3C4D454D2A"
+				item: { components: { "ftbfiltersystem:filter": "or(item(miapi:modular_helmet)item(miapi:modular_chestplate)item(miapi:modular_leggings)item(miapi:modular_boots))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["48DE6662C5CD094F"]
+			icon: {
+				id: "miapi:modular_heater_shield"
+			}
+			id: "48685126BE8CCD68"
+			min_width: 300
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "54456B3EA14FB9DF"
+				type: "xp"
+				xp: 25
+			}]
+			size: 0.75d
+			tasks: [{
+				id: "25399DC1C9CC8B6A"
+				item: { components: { "ftbfiltersystem:filter": "or(item(miapi:modular_heater_shield)item(miapi:modular_round_shield)item(miapi:modular_tower_shield))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+	]
+}

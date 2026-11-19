@@ -1,0 +1,386 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ender_io"
+	group: "20BB1A07CA22D43D"
+	icon: {
+		id: "enderio:alloy_smelter"
+	}
+	id: "7655078E5A43888E"
+	images: [ ]
+	order_index: 3
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "enderio:alloy_smelter"
+			}
+			id: "14CE50BDDA03085E"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "75D441D42ABD3B17"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "43860C5480AF0E40"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["14CE50BDDA03085E"]
+			id: "48923D4596440056"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "3C5C26EBB22F912D"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "46B8C2CBB1DD729D"
+				item: { count: 1, id: "enderio:void_chassis" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["48923D4596440056"]
+			id: "24AF672FE0FC871A"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1E715B335D34D29B"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "1390679870A7077E"
+				item: { count: 1, id: "enderio:stirling_generator" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["48923D4596440056"]
+			id: "46D8EFE948EAFCE6"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "3DAFAFF9BE30A027"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "354C0D4707E0D531"
+				item: { count: 1, id: "enderio:alloy_smelter" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["48923D4596440056"]
+			id: "1ABBD1A211980C9F"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6DBD0D3E2EF39907"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "7570E860E6D8FB0D"
+				item: { count: 1, id: "enderio:sag_mill" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1ABBD1A211980C9F"]
+			id: "75B42F021BAA2D61"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6085DA0214763191"
+				type: "xp"
+				xp: 25
+			}]
+			size: 0.75d
+			tasks: [{
+				id: "310B20C83B9C09BC"
+				item: { count: 1, id: "enderio:silicon" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["46D8EFE948EAFCE6"]
+			id: "295DEC2122025E15"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "40FB65A4FF2A4744"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "5A96E3BFD75A8AAD"
+					item: { count: 1, id: "enderio:conductive_alloy_ingot" }
+					type: "item"
+				}
+				{
+					id: "19C52D3003EA3194"
+					item: { count: 1, id: "enderio:energetic_alloy_ingot" }
+					type: "item"
+				}
+				{
+					id: "25174DA534F283F5"
+					item: { count: 1, id: "enderio:redstone_alloy_ingot" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["46D8EFE948EAFCE6"]
+			id: "6D3162B450172845"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "102C2996D808AE3F"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "228D8C09768A62FD"
+				item: { count: 1, id: "enderio:dark_steel_ingot" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["295DEC2122025E15"]
+			id: "63CDCEA699E1E71E"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "425BB5126CCFA4FC"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "1EE2B6F1FCB50C98"
+					item: { count: 1, id: "enderio:basic_capacitor" }
+					type: "item"
+				}
+				{
+					id: "2A85AF0568DFF01A"
+					item: { count: 1, id: "enderio:double_layer_capacitor" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"295DEC2122025E15"
+				"75B42F021BAA2D61"
+			]
+			id: "5C187260534E1B51"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1B5F9910D50F56CB"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				count: 4L
+				id: "2FE404362AAA8A71"
+				item: { count: 1, id: "enderio:conduit" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["63CDCEA699E1E71E"]
+			id: "7B3BB6FB1E91E675"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "29C54676760F31B3"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "1AAF46F53ECC1E53"
+				item: { count: 1, id: "enderio:basic_capacitor_bank" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["63CDCEA699E1E71E"]
+			icon: {
+				id: "enderio:energetic_photovoltaic_module"
+			}
+			id: "594B9E12A9BE5AD1"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1FB83221089568CC"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "21625F1D593B9910"
+				item: { components: { "ftbfiltersystem:filter": "or(item(enderio:energetic_photovoltaic_module)item(enderio:pulsating_photovoltaic_module)item(enderio:vibrant_photovoltaic_module))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6D3162B450172845"]
+			id: "3CB27CE024720AD5"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "18AFBDC2A850519E"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "286DEDC6DF567CAC"
+					item: { count: 1, id: "enderio:vibrant_alloy_ingot" }
+					type: "item"
+				}
+				{
+					id: "2A331E1F2FCEE416"
+					item: { count: 1, id: "enderio:pulsating_alloy_ingot" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"3CB27CE024720AD5"
+				"7B3BB6FB1E91E675"
+			]
+			id: "24E6C4F4ED21AB4C"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6A9C00AF2009594F"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "132B9C6B0A1553AD"
+					item: { count: 1, id: "enderio:soularium_ingot" }
+					type: "item"
+				}
+				{
+					id: "1F4BC9073D4E57AA"
+					item: { count: 1, id: "enderio:soul_vial" }
+					type: "item"
+				}
+				{
+					id: "3CF739A05008D57F"
+					item: { count: 1, id: "enderio:soul_binder" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["24E6C4F4ED21AB4C"]
+			id: "2F2C33DFBCB65874"
+			min_width: 300
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "33456B2C522F02EC"
+				type: "xp"
+				xp: 25
+			}]
+			size: 0.75d
+			tasks: [{
+				id: "2940CA313F873A05"
+				item: { count: 1, id: "enderio:powered_spawner" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["7B3BB6FB1E91E675"]
+			id: "6FE280B035F3A7FC"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "3848F69AF7A2D4C5"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "1A2F8583A0583E60"
+					item: { count: 1, id: "enderio:travel_anchor" }
+					type: "item"
+				}
+				{
+					id: "1C97AB789FC9B7E4"
+					item: { count: 1, id: "enderio:staff_of_travelling" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["6FE280B035F3A7FC"]
+			id: "34A9850D43489D24"
+			min_width: 300
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1829EF4BCB98D18D"
+				type: "xp"
+				xp: 25
+			}]
+			size: 0.75d
+			tasks: [{
+				id: "3898D7EC28EC321F"
+				item: { count: 1, id: "enderio:crafter" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 1.0d
+		}
+	]
+}

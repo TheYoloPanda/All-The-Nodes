@@ -1,0 +1,338 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "diamond"
+	filename: "occultism"
+	group: "1223F9F42F9E6B71"
+	icon: {
+		id: "occultism:dictionary_of_spirits"
+	}
+	id: "7F95191674AA2E82"
+	images: [ ]
+	order_index: 2
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "occultism:dictionary_of_spirits"
+			}
+			id: "79ECBC63D51D6041"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "21E18B1A8C516DBB"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "2D3007C03C23300F"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["79ECBC63D51D6041"]
+			id: "490498A93E839B0E"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5855A2AE705CDC15"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "20E04CC42F3E4C21"
+				item: { count: 1, id: "occultism:dictionary_of_spirits" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["490498A93E839B0E"]
+			id: "71A8D7D4470F2280"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2CAC7979C1F8CEF3"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "7ADF8F6AC4FD9B89"
+					item: { count: 1, id: "occultism:datura_seeds" }
+					type: "item"
+				}
+				{
+					id: "2938ADD5659B4DAB"
+					item: { count: 1, id: "occultism:demons_dream_essence" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["71A8D7D4470F2280"]
+			id: "7DD744D930D2A7B4"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "42BF4A9C02DAEDF6"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "5EDF283B57B4E19D"
+				item: { count: 1, id: "occultism:spirit_attuned_gem" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7DD744D930D2A7B4"]
+			id: "1C99B62E9F430011"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4C99F35D1349273E"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "1961179B9F312625"
+					item: { count: 1, id: "occultism:chalk_white" }
+					type: "item"
+				}
+				{
+					id: "27B956A7AB8A2E23"
+					item: { count: 1, id: "occultism:chalk_gold" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["1C99B62E9F430011"]
+			id: "378E6717F60944D1"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2FE9D645B1A04690"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "54B5F7270FD5B1D3"
+					item: { count: 1, id: "occultism:golden_sacrificial_bowl" }
+					type: "item"
+				}
+				{
+					id: "109E35FAC2918E8D"
+					item: { count: 1, id: "occultism:sacrificial_bowl" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["378E6717F60944D1"]
+			id: "28D36C6AB90A6B87"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1C065656F1BD75EC"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "57A912FFD96BB3E8"
+				item: { count: 1, id: "occultism:book_of_binding_foliot" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["7DD744D930D2A7B4"]
+			id: "7AD0CCC49605DFE7"
+			min_width: 300
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "331B03ECA4F4FFFA"
+				type: "xp"
+				xp: 25
+			}]
+			size: 0.75d
+			tasks: [{
+				id: "3F810CBCB50A2165"
+				item: { count: 1, id: "occultism:otherworld_goggles" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["28D36C6AB90A6B87"]
+			id: "2A00A9B68BB26152"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7111CB67B6CE9D43"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "2E9CBB39C0570D9D"
+				item: { count: 1, id: "occultism:book_of_binding_djinni" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["2A00A9B68BB26152"]
+			id: "2F82733A772C421F"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6670A3E36BC945BB"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "328C2BE3F558E6ED"
+				item: { count: 1, id: "occultism:book_of_binding_afrit" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["2F82733A772C421F"]
+			id: "7BECBFDCE3DA89C8"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "164579C072CF68CF"
+				type: "xp"
+				xp: 25
+			}]
+			size: 1.25d
+			tasks: [{
+				id: "36A10D56C5CF2434"
+				item: { count: 1, id: "occultism:book_of_binding_marid" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["28D36C6AB90A6B87"]
+			id: "33F4B970A76E6BEF"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1F013FA4497C8825"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "485FA9FFABC3EFC3"
+					item: { count: 1, id: "occultism:storage_controller" }
+					type: "item"
+				}
+				{
+					id: "2E955B5EB6FFBABA"
+					item: { count: 1, id: "occultism:storage_stabilizer_tier1" }
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["2A00A9B68BB26152"]
+			id: "1C2A0BF04A798EF1"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4B2BE3E963054441"
+				type: "xp"
+				xp: 25
+			}]
+			size: 0.75d
+			tasks: [
+				{
+					id: "6B9E9F3708448899"
+					item: { count: 1, id: "occultism:dimensional_mineshaft" }
+					type: "item"
+				}
+				{
+					id: "55D489F4E6BB492A"
+					item: { count: 1, id: "occultism:miner_foliot_unspecialized" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1C2A0BF04A798EF1"]
+			id: "5B5C03AA49E84EE4"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6D812A9E2E67FCFB"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "4D1C6EBCE5F89923"
+					item: { count: 1, id: "occultism:infused_pickaxe" }
+					type: "item"
+				}
+				{
+					id: "50836DAA97B78905"
+					item: { count: 1, id: "occultism:iesnium_ingot" }
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["490498A93E839B0E"]
+			id: "242E735312F983C9"
+			min_width: 300
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1FB8AD5D4D77EA27"
+				type: "xp"
+				xp: 25
+			}]
+			size: 0.75d
+			tasks: [{
+				id: "64A8503CFFA4F6E0"
+				item: { count: 1, id: "occultism:satchel" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 1.5d
+		}
+	]
+}

@@ -1,0 +1,170 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "diamond"
+	filename: "enchanting"
+	group: "45D2183E4243080A"
+	icon: {
+		id: "apothic_enchanting:apothic_enchanting_table"
+	}
+	id: "3218ACE80C232364"
+	images: [ ]
+	order_index: 6
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:enchanting_table"
+			}
+			id: "136585A86B00CD43"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "52981CD391795685"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "6EDFBE6760D6A378"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["136585A86B00CD43"]
+			id: "759903668B6ED4BD"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1C1AEAC16D0DAC22"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "481A87D2EB673E21"
+				item: { count: 1, id: "apothic_enchanting:apothic_enchanting_table" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["759903668B6ED4BD"]
+			icon: {
+				id: "apothic_enchanting:hellshelf"
+			}
+			id: "10792E475AAF8BE9"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1C1976ED50D12CDB"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "784CF0F6011EEA52"
+				item: { components: { "ftbfiltersystem:filter": "or(item(apothic_enchanting:hellshelf)item(apothic_enchanting:seashelf)item(apothic_enchanting:endshelf)item(apothic_enchanting:deepshelf))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["10792E475AAF8BE9"]
+			id: "2318D20073269180"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "29C0088818181F77"
+				type: "xp"
+				xp: 25
+			}]
+			size: 0.75d
+			tasks: [{
+				id: "490C37665E29568F"
+				item: { count: 1, id: "apothic_enchanting:library" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["136585A86B00CD43"]
+			id: "79FC462856A5F61C"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7D5120BAF5707010"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "5394B3CE58B0A724"
+				item: { count: 1, id: "create_enchantment_industry:experience_bucket" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["79FC462856A5F61C"]
+			id: "51370BD350C0E8DF"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "17DB7D37030BD76C"
+				type: "xp"
+				xp: 25
+			}]
+			size: 0.75d
+			tasks: [{
+				id: "4E6C323489939CA8"
+				item: { count: 1, id: "create_enchantment_industry:mechanical_grindstone" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["79FC462856A5F61C"]
+			id: "50B15D449F2EBE71"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1F99D19C8ECAC917"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "31A8BBDA08C5BFC5"
+				item: { count: 1, id: "create_enchantment_industry:blaze_enchanter" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["50B15D449F2EBE71"]
+			id: "3FE66342C645AA64"
+			min_width: 300
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6A2FBE45B0581249"
+				type: "xp"
+				xp: 25
+			}]
+			size: 0.75d
+			tasks: [{
+				id: "49028B7697489F32"
+				item: { count: 1, id: "create_enchantment_industry:printer" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.0d
+		}
+	]
+}
