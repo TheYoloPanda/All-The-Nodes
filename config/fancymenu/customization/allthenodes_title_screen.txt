@@ -1,0 +1,230 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = title_screen
+  render_custom_elements_behind_vanilla = false
+  last_edited_time = 1794585600000
+  is_enabled = true
+  randommode = false
+  randomgroup = 1
+  randomonlyfirsttime = false
+  layout_index = 0
+}
+
+menu_background {
+  instance_identifier = atn_title_background
+  background_type = image
+  image_path = [source:local]/config/fancymenu/assets/allthenodes/background.png
+  slide = false
+  repeat_texture = false
+  parallax = false
+  restart_animated_on_menu_load = false
+  show_background = true
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = true
+}
+
+element {
+  element_type = image
+  instance_identifier = atn_title_logo
+  anchor_point = mid-centered
+  x = -83
+  y = -110
+  width = 166
+  height = 75
+  stay_on_screen = false
+  source = [source:local]/config/fancymenu/assets/allthenodes/logo.apng
+  restart_animated_on_menu_load = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_singleplayer_button
+  anchor_point = mid-centered
+  x = -58
+  y = -30
+  width = 116
+  height = 29
+  stay_on_screen = false
+  label =
+  backgroundnormal = [source:local]/config/fancymenu/assets/allthenodes/button_singleplayer.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/allthenodes/button_singleplayer_hover.png
+  is_hidden = false
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_multiplayer_button
+  anchor_point = mid-centered
+  x = -58
+  y = -2
+  width = 116
+  height = 29
+  stay_on_screen = false
+  label =
+  backgroundnormal = [source:local]/config/fancymenu/assets/allthenodes/button_multiplayer.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/allthenodes/button_multiplayer_hover.png
+  is_hidden = false
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_options_button
+  anchor_point = mid-centered
+  x = -58
+  y = 26
+  width = 116
+  height = 29
+  stay_on_screen = false
+  label =
+  backgroundnormal = [source:local]/config/fancymenu/assets/allthenodes/button_options.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/allthenodes/button_options_hover.png
+  is_hidden = false
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = forge_titlescreen_mods_button
+  anchor_point = mid-centered
+  x = -58
+  y = 54
+  width = 116
+  height = 29
+  stay_on_screen = false
+  label =
+  backgroundnormal = [source:local]/config/fancymenu/assets/allthenodes/button_mods.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/allthenodes/button_mods_hover.png
+  is_hidden = false
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_quit_button
+  anchor_point = mid-centered
+  x = -58
+  y = 82
+  width = 116
+  height = 29
+  stay_on_screen = false
+  label =
+  backgroundnormal = [source:local]/config/fancymenu/assets/allthenodes/button_quit.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/allthenodes/button_quit_hover.png
+  is_hidden = false
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_realms_button
+  anchor_point = vanilla
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_language_button
+  anchor_point = vanilla
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_accessibility_button
+  anchor_point = vanilla
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = 376388
+  anchor_point = vanilla
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = 604388
+  anchor_point = vanilla
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = minecraft_logo_widget
+  anchor_point = vanilla
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = minecraft_splash_widget
+  anchor_point = vanilla
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = minecraft_branding_widget
+  anchor_point = vanilla
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = minecraft_realms_notification_icons_widget
+  anchor_point = vanilla
+  is_hidden = true
+}
+
+element {
+  element_type = custom_button
+  instance_identifier = atn_link_discord
+  anchor_point = bottom-left
+  x = 10
+  y = -66
+  width = 60
+  height = 16
+  stay_on_screen = false
+  label =
+  backgroundnormal = [source:local]/config/fancymenu/assets/allthenodes/link_discord.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/allthenodes/link_discord_hover.png
+  button_element_executable_block_identifier = atn_link_discord_block
+  [executable_block:atn_link_discord_block][type:generic] = [executables:atn_link_discord_action;]
+  [executable_action_instance:atn_link_discord_action][action_type:openlink] = https://discord.gg/hZfrb8p6q8
+}
+
+element {
+  element_type = custom_button
+  instance_identifier = atn_link_curseforge
+  anchor_point = bottom-left
+  x = 10
+  y = -46
+  width = 79
+  height = 16
+  stay_on_screen = false
+  label =
+  backgroundnormal = [source:local]/config/fancymenu/assets/allthenodes/link_curseforge.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/allthenodes/link_curseforge_hover.png
+  button_element_executable_block_identifier = atn_link_curseforge_block
+  [executable_block:atn_link_curseforge_block][type:generic] = [executables:atn_link_curseforge_action;]
+  [executable_action_instance:atn_link_curseforge_action][action_type:openlink] = https://www.curseforge.com/minecraft/modpacks/allthenodes
+}
+
+element {
+  element_type = custom_button
+  instance_identifier = atn_link_rentaserver
+  anchor_point = bottom-left
+  x = 10
+  y = -26
+  width = 91
+  height = 16
+  stay_on_screen = false
+  label =
+  backgroundnormal = [source:local]/config/fancymenu/assets/allthenodes/link_rentaserver.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/allthenodes/link_rentaserver_hover.png
+  button_element_executable_block_identifier = atn_link_rentaserver_block
+  [executable_block:atn_link_rentaserver_block][type:generic] = [executables:atn_link_rentaserver_action;]
+  [executable_action_instance:atn_link_rentaserver_action][action_type:openlink] = https://bisecthosting.com/crif
+}

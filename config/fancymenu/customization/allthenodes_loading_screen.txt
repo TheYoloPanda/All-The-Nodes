@@ -1,0 +1,75 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = de.keksuccino.drippyloadingscreen.customization.DrippyOverlayScreen
+  render_custom_elements_behind_vanilla = false
+  last_edited_time = 1794585600000
+  is_enabled = true
+  randommode = false
+  randomgroup = 1
+  randomonlyfirsttime = false
+  layout_index = 0
+}
+
+menu_background {
+  instance_identifier = atn_loading_background
+  background_type = image
+  image_path = [source:local]/config/fancymenu/assets/allthenodes/background.png
+  slide = false
+  repeat_texture = false
+  parallax = false
+  restart_animated_on_menu_load = false
+  show_background = true
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mojang_logo
+  anchor_point = vanilla
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = progress_bar
+  anchor_point = vanilla
+  is_hidden = true
+}
+
+element {
+  element_type = image
+  instance_identifier = atn_loading_logo
+  anchor_point = mid-centered
+  x = -124
+  y = -75
+  width = 249
+  height = 113
+  stay_on_screen = false
+  source = [source:local]/config/fancymenu/assets/allthenodes/logo.apng
+  restart_animated_on_menu_load = false
+}
+
+element {
+  element_type = progress_bar
+  instance_identifier = atn_loading_bar
+  anchor_point = mid-centered
+  x = -105
+  y = 54
+  width = 210
+  height = 12
+  stay_on_screen = false
+  bar_texture = [source:local]/config/fancymenu/assets/allthenodes/loading_bar_progress.png
+  bar_nine_slice = false
+  background_texture = [source:local]/config/fancymenu/assets/allthenodes/loading_bar_background.png
+  background_nine_slice = false
+  direction = right
+  progress_for_element_anchor = false
+  value_mode = percentage
+  progress_source = {"placeholder":"drippy_gl_percent"}
+  smooth_filling_animation = true
+}

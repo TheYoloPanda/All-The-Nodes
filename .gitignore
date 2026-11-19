@@ -28,6 +28,21 @@
 !config/defaultoptions-common.toml
 !config/defaultoptions/
 !config/defaultoptions/*.txt
+
+# Main menu and loading screens
+!config/fancymenu/
+!config/fancymenu/options.txt
+!config/fancymenu/customizablemenus.txt
+!config/fancymenu/customization/
+!config/fancymenu/customization/**
+!config/fancymenu/assets/
+!config/fancymenu/assets/allthenodes/
+!config/fancymenu/assets/allthenodes/**
+!config/drippyloadingscreen/
+!config/drippyloadingscreen/options.txt
+!config/create-client.toml
+!config/dungeonconfig/
+!config/dungeonconfig/dungeonconfig.json5
 !README.md
 !LICENSE
 !CHANGELOG.md
