@@ -49,8 +49,6 @@ key_key.clienttweaks.disableLogStripping:key.keyboard.unknown
 key_key.clienttweaks.hideOffhandItem:key.keyboard.unknown
 key_key.clienttweaks.disableStepAssist:key.keyboard.unknown
 key_key.clienttweaks.mineSingleBlock:key.keyboard.unknown
-key_key.xray.toggle:key.keyboard.x
-key_key.xray.menu:key.keyboard.left.alt
 key_key.jei.toggleOverlay:key.keyboard.o:CONTROL
 key_key.jei.focusSearch:key.keyboard.f:CONTROL
 key_key.jei.previousPage:key.keyboard.unknown
