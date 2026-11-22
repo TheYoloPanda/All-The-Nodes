@@ -123,10 +123,11 @@ const NATIVE_INFINITE_RECIPES = ['iron', 'copper', 'gold', 'zinc', 'diamond', 'q
 
 // One mixed layer per height: corner pillars all the way up, a 3x3x3 core on layers 3-5 with the
 // natural node at its centre. Returns the layers top first, as Compact Crafting reads them.
+// '-' marks an empty cell and stays out of the components, as in Compact Crafting's own recipes:
+// declared, it becomes a component the field must find, and air is never identified as one.
 function buildLayers(tier, familyBlock, naturalNode) {
   const pattern = TIER_PATTERNS[tier]
   const components = {
-    '-': { type: 'compactcrafting:empty' },
     P: { type: 'compactcrafting:block', block: pattern.pillar },
     F: { type: 'compactcrafting:block', block: familyBlock },
     N: { type: 'compactcrafting:block', block: naturalNode, properties: { depletion: ['0'] } }
