@@ -8,7 +8,7 @@
 	# Range: 0 ~ 8
 	tracePlacementRadius = 2
 	#.
-	#Log one compact INFO summary when Trace placement is skipped for a Node.
+	#Log a compact INFO summary and notify online operators in chat when Trace placement is skipped for a Node.
 	tracePlacementDiagnostics = false
 
 #.
@@ -25,3 +25,9 @@
 	# Default: 64
 	# Range: 0 ~ 256
 	maxVisibleTraceBeams = 64
+	#.
+	#Keep showing a dimmer beam on Traces the Trace Finder already discovered. Mining the Trace block removes it.
+	showDiscoveredTraceBeams = true
+	#.
+	#Only render Trace beams while a Trace Finder is held in the main hand or offhand. Read by each client.
+	beamsRequireHeldFinder = true

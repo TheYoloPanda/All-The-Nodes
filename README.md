@@ -29,7 +29,7 @@ Veinwriter, and side chapters cover the Nodes, the main mods and exploration.
 
 ## Requirements
 
-- Minecraft 1.21.1, NeoForge 21.1.262, Java 21.
+- Minecraft 1.21.1, NeoForge 21.1.265, Java 21.
 - 6 to 8 GB of RAM for the game.
 
 ## Install
