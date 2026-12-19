@@ -97,6 +97,9 @@
 		}
 		{
 			dependencies: ["2714C91A438D9826"]
+			icon: {
+				id: "iceandfire:dragonegg_red"
+			}
 			id: "48CCD47DFE4A1C44"
 			min_width: 300
 			quest_enhance_disable_scroll_paging: false
@@ -107,7 +110,7 @@
 			}]
 			tasks: [{
 				id: "13B38F392892398E"
-				item: { count: 1, id: "iceandfire:dragonegg_red" }
+				item: { components: { "ftbfiltersystem:filter": "or(item(iceandfire:dragonegg_red)item(iceandfire:dragonegg_green)item(iceandfire:dragonegg_bronze)item(iceandfire:dragonegg_gray)item(iceandfire:dragonegg_blue)item(iceandfire:dragonegg_white)item(iceandfire:dragonegg_sapphire)item(iceandfire:dragonegg_silver)item(iceandfire:dragonegg_electric)item(iceandfire:dragonegg_amethyst)item(iceandfire:dragonegg_copper)item(iceandfire:dragonegg_black))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
 			x: 4.0d
@@ -143,6 +146,9 @@
 				"6ADB41835A189B19"
 				"36D97F92424C5859"
 			]
+			icon: {
+				id: "iceandfire:dragonforge_fire_core_disabled"
+			}
 			id: "64CC2B27570C1B56"
 			min_width: 300
 			quest_enhance_disable_scroll_paging: false
@@ -154,12 +160,12 @@
 			tasks: [
 				{
 					id: "20FB1EFA609D8808"
-					item: { count: 1, id: "iceandfire:dragonforge_fire_core" }
+					item: { components: { "ftbfiltersystem:filter": "or(item(iceandfire:dragonforge_fire_core_disabled)item(iceandfire:dragonforge_ice_core_disabled)item(iceandfire:dragonforge_lightning_core_disabled))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 				{
 					id: "1875F3F0EF604E9C"
-					item: { count: 1, id: "iceandfire:dragonforge_fire_brick" }
+					item: { components: { "ftbfiltersystem:filter": "or(item(iceandfire:dragonforge_fire_brick)item(iceandfire:dragonforge_ice_brick)item(iceandfire:dragonforge_lightning_brick))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 			]

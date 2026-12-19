@@ -36,6 +36,9 @@
 		}
 		{
 			dependencies: ["53599365A4984FC6"]
+			icon: {
+				id: "ae2:mysterious_cube"
+			}
 			id: "1D6BF0DA5BC495BE"
 			min_width: 300
 			quest_enhance_disable_scroll_paging: false
@@ -46,7 +49,7 @@
 			}]
 			tasks: [{
 				id: "1A08ABF292056847"
-				item: { count: 1, id: "ae2:mysterious_cube" }
+				item: { components: { "ftbfiltersystem:filter": "or(item(ae2:calculation_processor_press)item(ae2:engineering_processor_press)item(ae2:logic_processor_press)item(ae2:silicon_press))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
 			x: 2.0d

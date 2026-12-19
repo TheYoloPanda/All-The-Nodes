@@ -1,6 +1,6 @@
 // Recipes that turn unlimited materials into resources the pack only gives through Nodes or
-// The Last Quarry. Checked against Create 6.0.10, Ender IO 8.2.12 and Ars Nouveau 5.13.3: re-check
-// after updates.
+// The Last Quarry. Checked against Create 6.0.10, Ender IO 8.2.15, Ars Nouveau 5.14.0,
+// Slag n' Embers 1.2b and Silent Gear 4.2.6: re-check after updates.
 ;(() => {
   const RECIPE_ROOT = 'kubejs:resource_leaks'
 
@@ -26,7 +26,18 @@
     'ars_nouveau:alakarkinos/trail_ruins_common',
     'ars_nouveau:alakarkinos/ocean_ruins_warm',
     'ars_nouveau:alakarkinos/ocean_ruins_cold',
-    'ars_nouveau:alakarkinos/desert_pyramid'
+    'ars_nouveau:alakarkinos/desert_pyramid',
+    // Slag n' Embers melts a shard into a quarter of a gem, but a gem is cut into nine shards.
+    'slag:melting/diamond_shards',
+    'slag:melting/emerald_shards'
+  ]
+
+  // An Occultism ritual makes horse armour from four ingots or gems, and Silent Gear's Salvager
+  // gave back six.
+  const HORSE_ARMOUR = [
+    { name: 'iron_horse_armor', material: 'minecraft:iron_ingot' },
+    { name: 'golden_horse_armor', material: 'minecraft:gold_ingot' },
+    { name: 'diamond_horse_armor', material: 'minecraft:diamond' }
   ]
 
   function replaceRecipe(event, originalId, name, recipe) {
@@ -89,6 +100,14 @@
         { item: { count: 1, id: 'enderio:powdered_copper' } },
         { chance: 0.8, item: { count: 1, id: 'enderio:powdered_copper' } }
       ]
+    })
+
+    HORSE_ARMOUR.forEach(armour => {
+      replaceRecipe(event, `silentgear:salvaging/${armour.name}`, `salvaging/${armour.name}`, {
+        type: 'silentgear:salvaging',
+        ingredient: { item: `minecraft:${armour.name}` },
+        results: [{ count: 4, id: armour.material }, { count: 1, id: 'minecraft:leather' }]
+      })
     })
   })
 })()

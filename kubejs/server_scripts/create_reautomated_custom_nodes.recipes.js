@@ -399,4 +399,14 @@ ServerEvents.recipes(event => {
     ],
     results: [{ id: 'draconicevolution:draconium_ingot' }]
   }).id('kubejs:create_reautomated/mixing/draconium_ingot')
+
+  // Infused Obsidian, the Dislocator and the Potentiometer ask for the dust, which no other recipe
+  // gives: the ore does not generate and the Ender Dragon no longer drops it. One for one, because
+  // the dust smelts back into the ingot.
+  event.custom({
+    type: 'create:crushing',
+    ingredients: [{ item: 'draconicevolution:draconium_ingot' }],
+    processing_time: 250,
+    results: [{ id: 'draconicevolution:draconium_dust' }]
+  }).id('kubejs:create_reautomated/crushing/draconium_dust')
 })

@@ -118,6 +118,9 @@
 		}
 		{
 			dependencies: ["1AEDD5572795EFF4"]
+			icon: {
+				id: "aeronautics:levitite"
+			}
 			id: "3874BEA910D7EE63"
 			min_width: 300
 			quest_enhance_disable_scroll_paging: false
@@ -128,7 +131,7 @@
 			}]
 			tasks: [{
 				id: "359EC30701086CCD"
-				item: { count: 1, id: "aeronautics:levitite" }
+				item: { count: 1, id: "aeronautics:levitite_blend_bucket" }
 				type: "item"
 			}]
 			x: 4.0d
