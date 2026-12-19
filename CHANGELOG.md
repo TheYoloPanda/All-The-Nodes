@@ -1,5 +1,30 @@
 # Changelog
 
+## 2.0.1
+
+Fixes for quests that got stuck and for renewable things that still turned into limited
+resources, along with 39 mod updates. Worlds from 2.0.0-beta keep working.
+
+- **Quests that got stuck.** The Mysterious Cube asks for any of the four inscriber presses
+  instead of the cube itself. A Dragon Egg takes an egg of any colour, and The Dragonforge the
+  core and bricks of any element. Levitite asks for a bucket of Levitite Blend.
+- **Draconium Dust** no longer drops from the Ender Dragon: crush a Draconium Ingot instead.
+- **Trial spawners.** The ones in the Catacombs give no gold or diamonds, and Ancient Knights drop
+  no netherite scrap.
+- **The Prowler and The Watcher** cannot be captured, and Drygmies no longer copy their drops.
+- **Recycling.** Slag n' Embers melts a Diamond or Emerald Shard into a ninth of a gem, not a
+  quarter, and refuses empty maps, golden carrots and the Tablet of Disintegration. The Salvager
+  gets four ingots or gems out of horse armour, not six.
+- **Trades and mobs.** The Apothecarist no longer sells redstone or glistering melon slices, and
+  mobs that wear a backpack carry no loot in it.
+- **Infuser.** It has no recipe for now: with the current Apothic Enchanting it fails as soon as it
+  is placed. If there is one in your world, break it and put it away. Infusions at the enchanting
+  table are not affected.
+- **Updated mods,** among them Ars Nouveau, Occultism, Silent Gear, Ice and Fire CE, Ender IO, FTB
+  Quests, Sophisticated Backpacks and Storage, Truly Modular and FancyMenu.
+- **Servers** need the whole new server pack, configs included. Quest Enhance now depends on a new
+  library, hpslib.
+
 ## 2.0.0-beta
 
 First public beta of version 2, a new pack for Minecraft 1.21.1 and NeoForge. It keeps the idea
