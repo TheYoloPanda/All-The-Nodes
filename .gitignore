@@ -28,6 +28,7 @@
 !config/defaultoptions-common.toml
 !config/defaultoptions/
 !config/defaultoptions/*.txt
+!config/defaultoptions/servers.dat
 
 # Main menu and loading screens
 !config/fancymenu/

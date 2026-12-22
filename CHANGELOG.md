@@ -20,6 +20,8 @@ resources, along with 39 mod updates. Worlds from 2.0.0-beta keep working.
 - **Infuser.** It has no recipe for now: with the current Apothic Enchanting it fails as soon as it
   is placed. If there is one in your world, break it and put it away. Infusions at the enchanting
   table are not affected.
+- **Community server.** `allthenodes.bh-games.com` is already in the multiplayer list of a new
+  install. A list you already have is left as it is.
 - **Updated mods,** among them Ars Nouveau, Occultism, Silent Gear, Ice and Fire CE, Ender IO, FTB
   Quests, Sophisticated Backpacks and Storage, Truly Modular and FancyMenu.
 - **Servers** need the whole new server pack, configs included. Quest Enhance now depends on a new
