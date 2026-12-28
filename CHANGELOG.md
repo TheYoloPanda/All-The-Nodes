@@ -22,6 +22,8 @@ resources, along with 39 mod updates. Worlds from 2.0.0-beta keep working.
   table are not affected.
 - **Community server.** `allthenodes.bh-games.com` is already in the multiplayer list of a new
   install. A list you already have is left as it is.
+- **Your settings.** The pack now ships only the config files it changes, so updating it leaves your
+  own settings in the others alone.
 - **Updated mods,** among them Ars Nouveau, Occultism, Silent Gear, Ice and Fire CE, Ender IO, FTB
   Quests, Sophisticated Backpacks and Storage, Truly Modular and FancyMenu.
 - **Servers** need the whole new server pack, configs included. Quest Enhance now depends on a new
